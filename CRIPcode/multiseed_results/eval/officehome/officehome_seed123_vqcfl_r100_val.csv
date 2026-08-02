@@ -1,0 +1,5 @@
+﻿method,seed,target_id,domain,split,match_mode,topk,alpha,align_mean_std,inject_layers,planned_bn_layers,acc_base,acc_fused,delta,rounds,local_epochs,num_clusters,num_codewords,cluster_id
+VQCFL,123,0,Art,val,vqcfl,0,0.1,False,,0,0.6502057613168725,0.6008230452674898,-0.04938271604938271,100,1,2,16,0
+VQCFL,123,1,Clipart,val,vqcfl,0,0.1,False,,0,0.6422018348623854,0.6720183486238532,0.029816513761467878,100,1,2,16,0
+VQCFL,123,2,Product,val,vqcfl,0,0.1,False,,0,0.831081081081081,0.8085585585585585,-0.022522522522522515,100,1,2,16,1
+VQCFL,123,3,Real World,val,vqcfl,0,0.1,False,,0,0.786697247706422,0.7522935779816514,-0.0344036697247706,100,1,2,16,1

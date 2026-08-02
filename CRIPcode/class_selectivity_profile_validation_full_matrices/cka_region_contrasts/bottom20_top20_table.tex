@@ -1,0 +1,112 @@
+\begin{table*}[t]
+\centering
+\caption{
+Comparison between the Bottom 20% and Top 20% CKA regions.
+For each experimental unit, channel pairs are selected according to their CKA scores.
+Results are reported as mean $\pm$ standard deviation across experimental units.
+}
+\label{tab:cka_region_bottom20_top20}
+
+\setlength{\tabcolsep}{8pt}
+\renewcommand{\arraystretch}{1.12}
+
+\begin{tabular}{llcccc}
+\toprule
+\multirow{2}{*}{Dataset}
+& \multirow{2}{*}{Metric}
+& \multicolumn{2}{c}{CKA Region}
+& \multicolumn{2}{c}{Statistical Comparison} \\
+\cmidrule(lr){3-4}
+\cmidrule(lr){5-6}
+&
+& Bottom 20%
+& Top 20%
+& Top--Bottom
+& $p$-value \\
+\midrule
+
+\multirow{3}{*}{DomainNet}
+& Profile similarity
+& $-0.0019 \pm 0.0046$
+& $0.0255 \pm 0.0138$
+& $0.0274$
+& $3.13 \times 10^{-29}$ \\
+
+& Pearson $r$
+& $0.0013 \pm 0.0057$
+& $0.0793 \pm 0.0485$
+& $0.0780$
+& $4.36 \times 10^{-27}$ \\
+
+& Spearman $\rho$
+& $0.0011 \pm 0.0055$
+& $0.0544 \pm 0.0316$
+& $0.0533$
+& $2.17 \times 10^{-28}$ \\
+
+\midrule
+
+\multirow{3}{*}{PACS}
+& Profile similarity
+& $0.0022 \pm 0.0095$
+& $0.0233 \pm 0.0186$
+& $0.0211$
+& $3.23 \times 10^{-8}$ \\
+
+& Pearson $r$
+& $0.0002 \pm 0.0053$
+& $0.0693 \pm 0.0557$
+& $0.0692$
+& $2.80 \times 10^{-9}$ \\
+
+& Spearman $\rho$
+& $0.0004 \pm 0.0049$
+& $0.0401 \pm 0.0304$
+& $0.0397$
+& $7.39 \times 10^{-10}$ \\
+
+\midrule
+
+\multirow{3}{*}{OfficeHome}
+& Profile similarity
+& $-0.0058 \pm 0.0021$
+& $0.0544 \pm 0.0088$
+& $0.0602$
+& $2.47 \times 10^{-30}$ \\
+
+& Pearson $r$
+& $0.0034 \pm 0.0038$
+& $0.2837 \pm 0.0209$
+& $0.2803$
+& $7.11 \times 10^{-41}$ \\
+
+& Spearman $\rho$
+& $0.0024 \pm 0.0040$
+& $0.1858 \pm 0.0296$
+& $0.1833$
+& $2.03 \times 10^{-29}$ \\
+
+\midrule
+
+\multirow{3}{*}{Overall}
+& Profile similarity
+& $-0.0019 \pm 0.0063$
+& $0.0314 \pm 0.0187$
+& $0.0333$
+& $5.80 \times 10^{-46}$ \\
+
+& Pearson $r$
+& $0.0015 \pm 0.0053$
+& $0.1225 \pm 0.0978$
+& $0.1210$
+& $3.09 \times 10^{-35}$ \\
+
+& Spearman $\rho$
+& $0.0012 \pm 0.0051$
+& $0.0804 \pm 0.0646$
+& $0.0792$
+& $9.31 \times 10^{-35}$ \\
+
+\bottomrule
+\end{tabular}
+\end{table*}

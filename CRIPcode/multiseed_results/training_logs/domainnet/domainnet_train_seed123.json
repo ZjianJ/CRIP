@@ -1,0 +1,313 @@
+{
+  "dataset": "DomainNet",
+  "seed": 123,
+  "num_clients": 30,
+  "num_classes": 10,
+  "batch_size": 128,
+  "max_epochs": 500,
+  "patience": 30,
+  "n_per_class": 16,
+  "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123",
+  "results": [
+    {
+      "seed": 123,
+      "client_id": 0,
+      "domain": "clipart",
+      "best_val_acc": 0.875,
+      "test_acc": 0.49149034038638456,
+      "epochs_trained": 41,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 1,
+      "domain": "infograph",
+      "best_val_acc": 0.6875,
+      "test_acc": 0.3567157313707452,
+      "epochs_trained": 48,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 2,
+      "domain": "painting",
+      "best_val_acc": 0.875,
+      "test_acc": 0.500459981600736,
+      "epochs_trained": 45,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 3,
+      "domain": "quickdraw",
+      "best_val_acc": 0.9375,
+      "test_acc": 0.3971941122355106,
+      "epochs_trained": 59,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 4,
+      "domain": "real",
+      "best_val_acc": 1.0,
+      "test_acc": 0.46021159153633856,
+      "epochs_trained": 35,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 5,
+      "domain": "sketch",
+      "best_val_acc": 0.9375,
+      "test_acc": 0.374885004599816,
+      "epochs_trained": 56,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 6,
+      "domain": "clipart",
+      "best_val_acc": 0.9375,
+      "test_acc": 0.47125114995400186,
+      "epochs_trained": 46,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 7,
+      "domain": "infograph",
+      "best_val_acc": 0.8125,
+      "test_acc": 0.35257589696412145,
+      "epochs_trained": 47,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 8,
+      "domain": "painting",
+      "best_val_acc": 0.75,
+      "test_acc": 0.5193192272309107,
+      "epochs_trained": 47,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 9,
+      "domain": "quickdraw",
+      "best_val_acc": 0.75,
+      "test_acc": 0.3988040478380865,
+      "epochs_trained": 63,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 10,
+      "domain": "real",
+      "best_val_acc": 1.0,
+      "test_acc": 0.44917203311867526,
+      "epochs_trained": 34,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 11,
+      "domain": "sketch",
+      "best_val_acc": 0.875,
+      "test_acc": 0.5379484820607175,
+      "epochs_trained": 42,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 12,
+      "domain": "clipart",
+      "best_val_acc": 1.0,
+      "test_acc": 0.5,
+      "epochs_trained": 44,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 13,
+      "domain": "infograph",
+      "best_val_acc": 0.8125,
+      "test_acc": 0.3659153633854646,
+      "epochs_trained": 44,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 14,
+      "domain": "painting",
+      "best_val_acc": 0.75,
+      "test_acc": 0.45699172033118673,
+      "epochs_trained": 37,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 15,
+      "domain": "quickdraw",
+      "best_val_acc": 0.875,
+      "test_acc": 0.4733210671573137,
+      "epochs_trained": 44,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 16,
+      "domain": "real",
+      "best_val_acc": 0.9375,
+      "test_acc": 0.46734130634774607,
+      "epochs_trained": 66,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 17,
+      "domain": "sketch",
+      "best_val_acc": 0.9375,
+      "test_acc": 0.49770009199632015,
+      "epochs_trained": 48,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 18,
+      "domain": "clipart",
+      "best_val_acc": 0.9375,
+      "test_acc": 0.4565317387304508,
+      "epochs_trained": 43,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 19,
+      "domain": "infograph",
+      "best_val_acc": 0.9375,
+      "test_acc": 0.34452621895124197,
+      "epochs_trained": 61,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 20,
+      "domain": "painting",
+      "best_val_acc": 0.8125,
+      "test_acc": 0.4878104875804968,
+      "epochs_trained": 54,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 21,
+      "domain": "quickdraw",
+      "best_val_acc": 1.0,
+      "test_acc": 0.45561177552897886,
+      "epochs_trained": 60,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 22,
+      "domain": "real",
+      "best_val_acc": 1.0,
+      "test_acc": 0.40225390984360626,
+      "epochs_trained": 33,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 23,
+      "domain": "sketch",
+      "best_val_acc": 0.9375,
+      "test_acc": 0.41329346826126956,
+      "epochs_trained": 66,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 24,
+      "domain": "clipart",
+      "best_val_acc": 0.875,
+      "test_acc": 0.5216191352345906,
+      "epochs_trained": 35,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 25,
+      "domain": "infograph",
+      "best_val_acc": 0.6875,
+      "test_acc": 0.3003679852805888,
+      "epochs_trained": 37,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 26,
+      "domain": "painting",
+      "best_val_acc": 0.75,
+      "test_acc": 0.44641214351425945,
+      "epochs_trained": 36,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 27,
+      "domain": "quickdraw",
+      "best_val_acc": 0.9375,
+      "test_acc": 0.3622355105795768,
+      "epochs_trained": 40,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 28,
+      "domain": "real",
+      "best_val_acc": 1.0,
+      "test_acc": 0.452851885924563,
+      "epochs_trained": 33,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    },
+    {
+      "seed": 123,
+      "client_id": 29,
+      "domain": "sketch",
+      "best_val_acc": 1.0,
+      "test_acc": 0.5020699172033118,
+      "epochs_trained": 42,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123"
+    }
+  ]
+}

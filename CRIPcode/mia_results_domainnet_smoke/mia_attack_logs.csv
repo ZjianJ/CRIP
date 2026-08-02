@@ -1,0 +1,4 @@
+﻿dataset,target_domain,seed,client_id,epoch,shadow_train_loss,shadow_train_acc,attack_train_loss,attack_val_auc
+domainnet,clipart,42,0,1.0,2.3894019812753755,0.0684931506849315,,
+domainnet,clipart,42,0,1.0,,,0.7258531714344884,0.503968253968254
+domainnet,clipart,42,0,2.0,,,0.6988472793553326,0.5251322751322751

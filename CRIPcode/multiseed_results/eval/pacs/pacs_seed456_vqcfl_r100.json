@@ -1,0 +1,2014 @@
+{
+  "dataset": "pacs",
+  "method": "VQCFL",
+  "seed": 456,
+  "ckpt_dir": "./multiseed_results\\checkpoints\\pacs\\seed_456",
+  "init_from_ckpt": false,
+  "rounds": 100,
+  "local_epochs": 1,
+  "num_clusters": 2,
+  "num_codewords": 16,
+  "feature_fusion": "mean",
+  "cluster_interval": 10,
+  "vq_beta": 0.25,
+  "vq_loss_weight": 0.03,
+  "vq_loss_decay": 0.99,
+  "quant_loss_gamma": 1.0,
+  "dictionary_loss_zeta": 1.0,
+  "anchor_loss_weight": 0.003,
+  "anchor_loss_decay": 0.99,
+  "anchor_delta": 0.1,
+  "anchor_momentum": 0.9,
+  "anchor_align_alpha": 0.1,
+  "normalize_classifier_weights": true,
+  "round_history": [
+    {
+      "round": 1,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 3,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 4,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 5,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 6,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 7,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 8,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 9,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 10,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 11,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 12,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 13,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 14,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 15,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 16,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 17,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 18,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 19,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 20,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 21,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 22,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 23,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 24,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 25,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 26,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 27,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 28,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 29,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 30,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 31,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 32,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 33,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 34,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 35,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 36,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 37,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 38,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 39,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 40,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 41,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 42,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 43,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 44,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 45,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 46,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 47,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 48,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 49,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 50,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 51,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 52,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 53,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 54,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 55,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 56,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 57,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 58,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 59,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 60,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 61,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 62,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 63,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 64,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 65,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 66,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 67,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 68,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 69,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 70,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 71,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 72,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 73,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 74,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 75,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 76,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 77,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 78,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 79,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 80,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 81,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 82,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 83,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 84,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 85,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 86,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 87,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 88,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 89,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 90,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 91,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 92,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 93,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 94,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 95,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 96,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 97,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 98,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 99,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    },
+    {
+      "round": 100,
+      "clusters": {
+        "0": [
+          "art_painting",
+          "cartoon"
+        ],
+        "1": [
+          "photo",
+          "sketch"
+        ]
+      }
+    }
+  ],
+  "round_metrics": [
+    {
+      "round": 5,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.2236328125
+    },
+    {
+      "round": 5,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.22525597269624573
+    },
+    {
+      "round": 5,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.4748502994011976
+    },
+    {
+      "round": 5,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.13056757444642403
+    },
+    {
+      "round": 5,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.26357666476096686
+    },
+    {
+      "round": 10,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.34375
+    },
+    {
+      "round": 10,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.3348976109215017
+    },
+    {
+      "round": 10,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.5868263473053892
+    },
+    {
+      "round": 10,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.1677271570374141
+    },
+    {
+      "round": 10,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.35830027881607623
+    },
+    {
+      "round": 15,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.408203125
+    },
+    {
+      "round": 15,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.4023037542662116
+    },
+    {
+      "round": 15,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.6730538922155689
+    },
+    {
+      "round": 15,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.2094680580300331
+    },
+    {
+      "round": 15,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.42325720737795336
+    },
+    {
+      "round": 20,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.455078125
+    },
+    {
+      "round": 20,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.4475255972696246
+    },
+    {
+      "round": 20,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.7191616766467066
+    },
+    {
+      "round": 20,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.23899210995164163
+    },
+    {
+      "round": 20,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.4651893772169932
+    },
+    {
+      "round": 25,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.48681640625
+    },
+    {
+      "round": 25,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.48165529010238906
+    },
+    {
+      "round": 25,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.7485029940119761
+    },
+    {
+      "round": 25,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.25273606515652836
+    },
+    {
+      "round": 25,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.49242768888022337
+    },
+    {
+      "round": 30,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.51513671875
+    },
+    {
+      "round": 30,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.5055460750853242
+    },
+    {
+      "round": 30,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.774251497005988
+    },
+    {
+      "round": 30,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.2618987019597862
+    },
+    {
+      "round": 30,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.5142082482002747
+    },
+    {
+      "round": 35,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.53466796875
+    },
+    {
+      "round": 35,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.5285836177474402
+    },
+    {
+      "round": 35,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.7862275449101797
+    },
+    {
+      "round": 35,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.2705523033850853
+    },
+    {
+      "round": 35,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.5300078586981762
+    },
+    {
+      "round": 40,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.54736328125
+    },
+    {
+      "round": 40,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.5469283276450512
+    },
+    {
+      "round": 40,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.8017964071856287
+    },
+    {
+      "round": 40,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.27564265716467296
+    },
+    {
+      "round": 40,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.5429326683113382
+    },
+    {
+      "round": 45,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.5654296875
+    },
+    {
+      "round": 45,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.5622866894197952
+    },
+    {
+      "round": 45,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.8077844311377246
+    },
+    {
+      "round": 45,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.28709595316874525
+    },
+    {
+      "round": 45,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.5556491903065662
+    },
+    {
+      "round": 50,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.57568359375
+    },
+    {
+      "round": 50,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.5733788395904437
+    },
+    {
+      "round": 50,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.8143712574850299
+    },
+    {
+      "round": 50,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.294222448460168
+    },
+    {
+      "round": 50,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.5644140348214104
+    },
+    {
+      "round": 55,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.5849609375
+    },
+    {
+      "round": 55,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.5857508532423208
+    },
+    {
+      "round": 55,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.8233532934131736
+    },
+    {
+      "round": 55,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.3013489437515907
+    },
+    {
+      "round": 55,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.5738535069767713
+    },
+    {
+      "round": 60,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.59375
+    },
+    {
+      "round": 60,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.5968430034129693
+    },
+    {
+      "round": 60,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.8311377245508982
+    },
+    {
+      "round": 60,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.30745736828709597
+    },
+    {
+      "round": 60,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.5822970240627409
+    },
+    {
+      "round": 65,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.599609375
+    },
+    {
+      "round": 65,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.6075085324232082
+    },
+    {
+      "round": 65,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.8347305389221557
+    },
+    {
+      "round": 65,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.3133112751336218
+    },
+    {
+      "round": 65,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.5887899303697465
+    },
+    {
+      "round": 70,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.60498046875
+    },
+    {
+      "round": 70,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.6160409556313993
+    },
+    {
+      "round": 70,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.8389221556886227
+    },
+    {
+      "round": 70,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.322728429625859
+    },
+    {
+      "round": 70,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.5956680024239702
+    },
+    {
+      "round": 75,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.6162109375
+    },
+    {
+      "round": 75,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.6279863481228669
+    },
+    {
+      "round": 75,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.8467065868263473
+    },
+    {
+      "round": 75,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.3301094426062611
+    },
+    {
+      "round": 75,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.6052533287638688
+    },
+    {
+      "round": 80,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.61962890625
+    },
+    {
+      "round": 80,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.6377986348122867
+    },
+    {
+      "round": 80,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.8467065868263473
+    },
+    {
+      "round": 80,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.3354543140748282
+    },
+    {
+      "round": 80,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.6098971104908656
+    },
+    {
+      "round": 85,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.626953125
+    },
+    {
+      "round": 85,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.6412116040955631
+    },
+    {
+      "round": 85,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.8514970059880239
+    },
+    {
+      "round": 85,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.3387630440315602
+    },
+    {
+      "round": 85,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.6146061947787869
+    },
+    {
+      "round": 90,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.634765625
+    },
+    {
+      "round": 90,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.6471843003412969
+    },
+    {
+      "round": 90,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.8544910179640719
+    },
+    {
+      "round": 90,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.3466530923899211
+    },
+    {
+      "round": 90,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.6207735089238224
+    },
+    {
+      "round": 95,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.640625
+    },
+    {
+      "round": 95,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.6501706484641638
+    },
+    {
+      "round": 95,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.8574850299401198
+    },
+    {
+      "round": 95,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.35123441079155
+    },
+    {
+      "round": 95,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.6248787722989584
+    },
+    {
+      "round": 100,
+      "domain": "art_painting",
+      "cluster_id": 0,
+      "acc": 0.6455078125
+    },
+    {
+      "round": 100,
+      "domain": "cartoon",
+      "cluster_id": 0,
+      "acc": 0.6565699658703071
+    },
+    {
+      "round": 100,
+      "domain": "photo",
+      "cluster_id": 1,
+      "acc": 0.8604790419161676
+    },
+    {
+      "round": 100,
+      "domain": "sketch",
+      "cluster_id": 1,
+      "acc": 0.35581572919317894
+    },
+    {
+      "round": 100,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.6295931373699134
+    }
+  ],
+  "results": [
+    {
+      "method": "VQCFL",
+      "seed": 456,
+      "target_id": 0,
+      "domain": "art_painting",
+      "split": "test",
+      "match_mode": "vqcfl",
+      "topk": 0,
+      "alpha": 0.1,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.802734375,
+      "acc_fused": 0.6455078125,
+      "delta": -0.1572265625,
+      "rounds": 100,
+      "local_epochs": 1,
+      "num_clusters": 2,
+      "num_codewords": 16,
+      "cluster_id": 0
+    },
+    {
+      "method": "VQCFL",
+      "seed": 456,
+      "target_id": 1,
+      "domain": "cartoon",
+      "split": "test",
+      "match_mode": "vqcfl",
+      "topk": 0,
+      "alpha": 0.1,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.8020477815699659,
+      "acc_fused": 0.6565699658703071,
+      "delta": -0.14547781569965879,
+      "rounds": 100,
+      "local_epochs": 1,
+      "num_clusters": 2,
+      "num_codewords": 16,
+      "cluster_id": 0
+    },
+    {
+      "method": "VQCFL",
+      "seed": 456,
+      "target_id": 2,
+      "domain": "photo",
+      "split": "test",
+      "match_mode": "vqcfl",
+      "topk": 0,
+      "alpha": 0.1,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.9544910179640719,
+      "acc_fused": 0.8604790419161676,
+      "delta": -0.09401197604790423,
+      "rounds": 100,
+      "local_epochs": 1,
+      "num_clusters": 2,
+      "num_codewords": 16,
+      "cluster_id": 1
+    },
+    {
+      "method": "VQCFL",
+      "seed": 456,
+      "target_id": 3,
+      "domain": "sketch",
+      "split": "test",
+      "match_mode": "vqcfl",
+      "topk": 0,
+      "alpha": 0.1,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.7536268770679562,
+      "acc_fused": 0.35581572919317894,
+      "delta": -0.3978111478747772,
+      "rounds": 100,
+      "local_epochs": 1,
+      "num_clusters": 2,
+      "num_codewords": 16,
+      "cluster_id": 1
+    }
+  ]
+}

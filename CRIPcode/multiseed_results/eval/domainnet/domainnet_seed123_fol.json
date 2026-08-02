@@ -1,0 +1,1243 @@
+{
+  "dataset": "domainnet",
+  "method": "FOL",
+  "seed": 123,
+  "ckpt_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123",
+  "top_k": 10,
+  "candidate_limit": 0,
+  "val_fraction": 0.2,
+  "ft_epochs": 200,
+  "ft_patience": 50,
+  "prune_epochs": 50,
+  "prune_lambda_reg": 0.1,
+  "prune_gamma_shared": 0.05,
+  "prune_gamma_unshared": 0.02,
+  "post_ft_epochs": 200,
+  "ensemble_epochs": 200,
+  "distill_epochs": 200,
+  "temperature": 2.0,
+  "distill_lambda_reg": 0.01,
+  "apply_gates": true,
+  "target_logs": [
+    {
+      "target_id": 0,
+      "target_domain": "clipart",
+      "candidate_logs": [
+        {
+          "initial_ft": {
+            "best_acc": 0.7076923076923077,
+            "epochs_run": 57
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 328.84136962890625
+          },
+          "post_ft": {
+            "best_acc": 0.9846153846153847,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_1_to_0",
+          "source_id": 1,
+          "source_domain": "infograph",
+          "val_acc": 0.7333333333333333,
+          "cosine_to_local": 0.9955266714096069
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.8384615384615385,
+            "epochs_run": 55
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 326.74072265625
+          },
+          "post_ft": {
+            "best_acc": 0.9923076923076923,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_2_to_0",
+          "source_id": 2,
+          "source_domain": "painting",
+          "val_acc": 0.8666666666666667,
+          "cosine_to_local": 1.0001388788223267
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.7769230769230769,
+            "epochs_run": 56
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 326.9582824707031
+          },
+          "post_ft": {
+            "best_acc": 0.9923076923076923,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_3_to_0",
+          "source_id": 3,
+          "source_domain": "quickdraw",
+          "val_acc": 0.6666666666666666,
+          "cosine_to_local": 0.9984561800956726
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.8307692307692308,
+            "epochs_run": 60
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 326.9945983886719
+          },
+          "post_ft": {
+            "best_acc": 0.9923076923076923,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_4_to_0",
+          "source_id": 4,
+          "source_domain": "real",
+          "val_acc": 0.8666666666666667,
+          "cosine_to_local": 0.9994739294052124
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.7923076923076923,
+            "epochs_run": 52
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 326.01490783691406
+          },
+          "post_ft": {
+            "best_acc": 0.9923076923076923,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_5_to_0",
+          "source_id": 5,
+          "source_domain": "sketch",
+          "val_acc": 0.9333333333333333,
+          "cosine_to_local": 1.0001612901687622
+        }
+      ],
+      "local_val_acc": 0.9666666666666667,
+      "selected": [
+        {
+          "name": "local_0",
+          "source_id": 0,
+          "source_domain": "clipart",
+          "val_acc": 0.9666666666666667,
+          "cosine_to_local": 1.0,
+          "is_local": true
+        },
+        {
+          "name": "adapted_5_to_0",
+          "source_id": 5,
+          "source_domain": "sketch",
+          "val_acc": 0.9333333333333333,
+          "cosine_to_local": 1.0001612901687622,
+          "is_local": false
+        },
+        {
+          "name": "adapted_2_to_0",
+          "source_id": 2,
+          "source_domain": "painting",
+          "val_acc": 0.8666666666666667,
+          "cosine_to_local": 1.0001388788223267,
+          "is_local": false
+        },
+        {
+          "name": "adapted_4_to_0",
+          "source_id": 4,
+          "source_domain": "real",
+          "val_acc": 0.8666666666666667,
+          "cosine_to_local": 0.9994739294052124,
+          "is_local": false
+        },
+        {
+          "name": "adapted_1_to_0",
+          "source_id": 1,
+          "source_domain": "infograph",
+          "val_acc": 0.7333333333333333,
+          "cosine_to_local": 0.9955266714096069,
+          "is_local": false
+        },
+        {
+          "name": "adapted_3_to_0",
+          "source_id": 3,
+          "source_domain": "quickdraw",
+          "val_acc": 0.6666666666666666,
+          "cosine_to_local": 0.9984561800956726,
+          "is_local": false
+        }
+      ],
+      "ensemble": {
+        "best_acc": 1.0,
+        "epochs_run": 21,
+        "weights": [
+          0.1666632443666458,
+          0.16667138040065765,
+          0.16666856408119202,
+          0.1666710376739502,
+          0.16666078567504883,
+          0.1666649430990219
+        ]
+      },
+      "distillation": {
+        "best_acc": 0.9692307692307692,
+        "epochs_run": 21
+      }
+    },
+    {
+      "target_id": 1,
+      "target_domain": "infograph",
+      "candidate_logs": [
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 58
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 330.79150390625
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_0_to_1",
+          "source_id": 0,
+          "source_domain": "clipart",
+          "val_acc": 0.6896551724137931,
+          "cosine_to_local": 1.0006707906723022
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 57
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 330.7625427246094
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_2_to_1",
+          "source_id": 2,
+          "source_domain": "painting",
+          "val_acc": 0.7586206896551724,
+          "cosine_to_local": 1.0005203485488892
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 58
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 330.4096984863281
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_3_to_1",
+          "source_id": 3,
+          "source_domain": "quickdraw",
+          "val_acc": 0.4827586206896552,
+          "cosine_to_local": 0.9998415112495422
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 59
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 330.8539733886719
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_4_to_1",
+          "source_id": 4,
+          "source_domain": "real",
+          "val_acc": 0.6896551724137931,
+          "cosine_to_local": 1.0008823871612549
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 57
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 330.5727233886719
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_5_to_1",
+          "source_id": 5,
+          "source_domain": "sketch",
+          "val_acc": 0.6896551724137931,
+          "cosine_to_local": 0.9999412894248962
+        }
+      ],
+      "local_val_acc": 0.8620689655172413,
+      "selected": [
+        {
+          "name": "local_1",
+          "source_id": 1,
+          "source_domain": "infograph",
+          "val_acc": 0.8620689655172413,
+          "cosine_to_local": 1.0,
+          "is_local": true
+        },
+        {
+          "name": "adapted_2_to_1",
+          "source_id": 2,
+          "source_domain": "painting",
+          "val_acc": 0.7586206896551724,
+          "cosine_to_local": 1.0005203485488892,
+          "is_local": false
+        },
+        {
+          "name": "adapted_4_to_1",
+          "source_id": 4,
+          "source_domain": "real",
+          "val_acc": 0.6896551724137931,
+          "cosine_to_local": 1.0008823871612549,
+          "is_local": false
+        },
+        {
+          "name": "adapted_0_to_1",
+          "source_id": 0,
+          "source_domain": "clipart",
+          "val_acc": 0.6896551724137931,
+          "cosine_to_local": 1.0006707906723022,
+          "is_local": false
+        },
+        {
+          "name": "adapted_5_to_1",
+          "source_id": 5,
+          "source_domain": "sketch",
+          "val_acc": 0.6896551724137931,
+          "cosine_to_local": 0.9999412894248962,
+          "is_local": false
+        },
+        {
+          "name": "adapted_3_to_1",
+          "source_id": 3,
+          "source_domain": "quickdraw",
+          "val_acc": 0.4827586206896552,
+          "cosine_to_local": 0.9998415112495422,
+          "is_local": false
+        }
+      ],
+      "ensemble": {
+        "best_acc": 1.0,
+        "epochs_run": 21,
+        "weights": [
+          0.16663649678230286,
+          0.1666748821735382,
+          0.16666261851787567,
+          0.16667160391807556,
+          0.16667674481868744,
+          0.16667760908603668
+        ]
+      },
+      "distillation": {
+        "best_acc": 1.0,
+        "epochs_run": 26
+      }
+    },
+    {
+      "target_id": 2,
+      "target_domain": "painting",
+      "candidate_logs": [
+        {
+          "initial_ft": {
+            "best_acc": 0.823076923076923,
+            "epochs_run": 53
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 327.4551086425781
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_0_to_2",
+          "source_id": 0,
+          "source_domain": "clipart",
+          "val_acc": 0.5333333333333333,
+          "cosine_to_local": 1.000657558441162
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.7846153846153846,
+            "epochs_run": 58
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 328.5732727050781
+          },
+          "post_ft": {
+            "best_acc": 0.9923076923076923,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_1_to_2",
+          "source_id": 1,
+          "source_domain": "infograph",
+          "val_acc": 0.4,
+          "cosine_to_local": 0.9974502325057983
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.5923076923076923,
+            "epochs_run": 53
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 328.8437805175781
+          },
+          "post_ft": {
+            "best_acc": 0.9923076923076923,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_3_to_2",
+          "source_id": 3,
+          "source_domain": "quickdraw",
+          "val_acc": 0.43333333333333335,
+          "cosine_to_local": 0.9992889165878296
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.7461538461538462,
+            "epochs_run": 59
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 327.9205322265625
+          },
+          "post_ft": {
+            "best_acc": 0.9923076923076923,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_4_to_2",
+          "source_id": 4,
+          "source_domain": "real",
+          "val_acc": 0.5666666666666667,
+          "cosine_to_local": 1.0000100135803223
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.7,
+            "epochs_run": 52
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 327.9393310546875
+          },
+          "post_ft": {
+            "best_acc": 0.9923076923076923,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_5_to_2",
+          "source_id": 5,
+          "source_domain": "sketch",
+          "val_acc": 0.6333333333333333,
+          "cosine_to_local": 1.0000097751617432
+        }
+      ],
+      "local_val_acc": 0.7333333333333333,
+      "selected": [
+        {
+          "name": "local_2",
+          "source_id": 2,
+          "source_domain": "painting",
+          "val_acc": 0.7333333333333333,
+          "cosine_to_local": 1.0,
+          "is_local": true
+        },
+        {
+          "name": "adapted_5_to_2",
+          "source_id": 5,
+          "source_domain": "sketch",
+          "val_acc": 0.6333333333333333,
+          "cosine_to_local": 1.0000097751617432,
+          "is_local": false
+        },
+        {
+          "name": "adapted_4_to_2",
+          "source_id": 4,
+          "source_domain": "real",
+          "val_acc": 0.5666666666666667,
+          "cosine_to_local": 1.0000100135803223,
+          "is_local": false
+        },
+        {
+          "name": "adapted_0_to_2",
+          "source_id": 0,
+          "source_domain": "clipart",
+          "val_acc": 0.5333333333333333,
+          "cosine_to_local": 1.000657558441162,
+          "is_local": false
+        },
+        {
+          "name": "adapted_3_to_2",
+          "source_id": 3,
+          "source_domain": "quickdraw",
+          "val_acc": 0.43333333333333335,
+          "cosine_to_local": 0.9992889165878296,
+          "is_local": false
+        },
+        {
+          "name": "adapted_1_to_2",
+          "source_id": 1,
+          "source_domain": "infograph",
+          "val_acc": 0.4,
+          "cosine_to_local": 0.9974502325057983,
+          "is_local": false
+        }
+      ],
+      "ensemble": {
+        "best_acc": 0.9846153846153847,
+        "epochs_run": 21,
+        "weights": [
+          0.16648069024085999,
+          0.16674575209617615,
+          0.1667611002922058,
+          0.16666005551815033,
+          0.16671207547187805,
+          0.16664037108421326
+        ]
+      },
+      "distillation": {
+        "best_acc": 0.8153846153846154,
+        "epochs_run": 21
+      }
+    },
+    {
+      "target_id": 3,
+      "target_domain": "quickdraw",
+      "candidate_logs": [
+        {
+          "initial_ft": {
+            "best_acc": 0.8307692307692308,
+            "epochs_run": 64
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 328.97557067871094
+          },
+          "post_ft": {
+            "best_acc": 0.9923076923076923,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_0_to_3",
+          "source_id": 0,
+          "source_domain": "clipart",
+          "val_acc": 0.6333333333333333,
+          "cosine_to_local": 0.9939026236534119
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.7615384615384615,
+            "epochs_run": 114
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 331.7583770751953
+          },
+          "post_ft": {
+            "best_acc": 0.9461538461538461,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_1_to_3",
+          "source_id": 1,
+          "source_domain": "infograph",
+          "val_acc": 0.5666666666666667,
+          "cosine_to_local": 0.9654049277305603
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.6076923076923076,
+            "epochs_run": 59
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 328.91534423828125
+          },
+          "post_ft": {
+            "best_acc": 0.9846153846153847,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_2_to_3",
+          "source_id": 2,
+          "source_domain": "painting",
+          "val_acc": 0.5666666666666667,
+          "cosine_to_local": 0.9968485832214355
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.7,
+            "epochs_run": 59
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 327.36167907714844
+          },
+          "post_ft": {
+            "best_acc": 0.9923076923076923,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_4_to_3",
+          "source_id": 4,
+          "source_domain": "real",
+          "val_acc": 0.7666666666666667,
+          "cosine_to_local": 0.9990360140800476
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.6923076923076923,
+            "epochs_run": 78
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 330.5592041015625
+          },
+          "post_ft": {
+            "best_acc": 0.9307692307692308,
+            "epochs_run": 52
+          },
+          "candidate": "adapted_5_to_3",
+          "source_id": 5,
+          "source_domain": "sketch",
+          "val_acc": 0.5,
+          "cosine_to_local": 0.9823862910270691
+        }
+      ],
+      "local_val_acc": 0.6,
+      "selected": [
+        {
+          "name": "adapted_4_to_3",
+          "source_id": 4,
+          "source_domain": "real",
+          "val_acc": 0.7666666666666667,
+          "cosine_to_local": 0.9990360140800476,
+          "is_local": false
+        },
+        {
+          "name": "adapted_0_to_3",
+          "source_id": 0,
+          "source_domain": "clipart",
+          "val_acc": 0.6333333333333333,
+          "cosine_to_local": 0.9939026236534119,
+          "is_local": false
+        },
+        {
+          "name": "local_3",
+          "source_id": 3,
+          "source_domain": "quickdraw",
+          "val_acc": 0.6,
+          "cosine_to_local": 1.0,
+          "is_local": true
+        },
+        {
+          "name": "adapted_2_to_3",
+          "source_id": 2,
+          "source_domain": "painting",
+          "val_acc": 0.5666666666666667,
+          "cosine_to_local": 0.9968485832214355,
+          "is_local": false
+        },
+        {
+          "name": "adapted_1_to_3",
+          "source_id": 1,
+          "source_domain": "infograph",
+          "val_acc": 0.5666666666666667,
+          "cosine_to_local": 0.9654049277305603,
+          "is_local": false
+        },
+        {
+          "name": "adapted_5_to_3",
+          "source_id": 5,
+          "source_domain": "sketch",
+          "val_acc": 0.5,
+          "cosine_to_local": 0.9823862910270691,
+          "is_local": false
+        }
+      ],
+      "ensemble": {
+        "best_acc": 0.9923076923076923,
+        "epochs_run": 21,
+        "weights": [
+          0.16668806970119476,
+          0.16670173406600952,
+          0.16662950813770294,
+          0.1666884571313858,
+          0.16665120422840118,
+          0.16664107143878937
+        ]
+      },
+      "distillation": {
+        "best_acc": 0.8,
+        "epochs_run": 21
+      }
+    },
+    {
+      "target_id": 4,
+      "target_domain": "real",
+      "candidate_logs": [
+        {
+          "initial_ft": {
+            "best_acc": 0.9,
+            "epochs_run": 52
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 325.2805633544922
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_0_to_4",
+          "source_id": 0,
+          "source_domain": "clipart",
+          "val_acc": 0.9,
+          "cosine_to_local": 1.0010647773742676
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.8076923076923077,
+            "epochs_run": 54
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 325.93690490722656
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_1_to_4",
+          "source_id": 1,
+          "source_domain": "infograph",
+          "val_acc": 0.9666666666666667,
+          "cosine_to_local": 1.0004521608352661
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.9230769230769231,
+            "epochs_run": 52
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 325.79844665527344
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_2_to_4",
+          "source_id": 2,
+          "source_domain": "painting",
+          "val_acc": 0.9333333333333333,
+          "cosine_to_local": 1.0009015798568726
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.6615384615384615,
+            "epochs_run": 52
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 327.2332000732422
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_3_to_4",
+          "source_id": 3,
+          "source_domain": "quickdraw",
+          "val_acc": 0.9333333333333333,
+          "cosine_to_local": 1.0001837015151978
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.9307692307692308,
+            "epochs_run": 53
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 326.2064208984375
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_5_to_4",
+          "source_id": 5,
+          "source_domain": "sketch",
+          "val_acc": 0.9333333333333333,
+          "cosine_to_local": 1.000248670578003
+        }
+      ],
+      "local_val_acc": 0.9666666666666667,
+      "selected": [
+        {
+          "name": "adapted_1_to_4",
+          "source_id": 1,
+          "source_domain": "infograph",
+          "val_acc": 0.9666666666666667,
+          "cosine_to_local": 1.0004521608352661,
+          "is_local": false
+        },
+        {
+          "name": "local_4",
+          "source_id": 4,
+          "source_domain": "real",
+          "val_acc": 0.9666666666666667,
+          "cosine_to_local": 1.0,
+          "is_local": true
+        },
+        {
+          "name": "adapted_2_to_4",
+          "source_id": 2,
+          "source_domain": "painting",
+          "val_acc": 0.9333333333333333,
+          "cosine_to_local": 1.0009015798568726,
+          "is_local": false
+        },
+        {
+          "name": "adapted_5_to_4",
+          "source_id": 5,
+          "source_domain": "sketch",
+          "val_acc": 0.9333333333333333,
+          "cosine_to_local": 1.000248670578003,
+          "is_local": false
+        },
+        {
+          "name": "adapted_3_to_4",
+          "source_id": 3,
+          "source_domain": "quickdraw",
+          "val_acc": 0.9333333333333333,
+          "cosine_to_local": 1.0001837015151978,
+          "is_local": false
+        },
+        {
+          "name": "adapted_0_to_4",
+          "source_id": 0,
+          "source_domain": "clipart",
+          "val_acc": 0.9,
+          "cosine_to_local": 1.0010647773742676,
+          "is_local": false
+        }
+      ],
+      "ensemble": {
+        "best_acc": 1.0,
+        "epochs_run": 21,
+        "weights": [
+          0.16667486727237701,
+          0.16665039956569672,
+          0.16666445136070251,
+          0.1666785627603531,
+          0.1666690707206726,
+          0.16666272282600403
+        ]
+      },
+      "distillation": {
+        "best_acc": 0.9384615384615385,
+        "epochs_run": 21
+      }
+    },
+    {
+      "target_id": 5,
+      "target_domain": "sketch",
+      "candidate_logs": [
+        {
+          "initial_ft": {
+            "best_acc": 0.7846153846153846,
+            "epochs_run": 59
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 328.1520690917969
+          },
+          "post_ft": {
+            "best_acc": 0.9846153846153847,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_0_to_5",
+          "source_id": 0,
+          "source_domain": "clipart",
+          "val_acc": 0.6666666666666666,
+          "cosine_to_local": 0.9979384541511536
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.7076923076923077,
+            "epochs_run": 56
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 328.4155731201172
+          },
+          "post_ft": {
+            "best_acc": 0.9923076923076923,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_1_to_5",
+          "source_id": 1,
+          "source_domain": "infograph",
+          "val_acc": 0.6333333333333333,
+          "cosine_to_local": 0.9987378120422363
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.8076923076923077,
+            "epochs_run": 52
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 326.2270050048828
+          },
+          "post_ft": {
+            "best_acc": 0.9923076923076923,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_2_to_5",
+          "source_id": 2,
+          "source_domain": "painting",
+          "val_acc": 0.7666666666666667,
+          "cosine_to_local": 1.0001063346862793
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.9076923076923077,
+            "epochs_run": 54
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 326.0753479003906
+          },
+          "post_ft": {
+            "best_acc": 0.9923076923076923,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_3_to_5",
+          "source_id": 3,
+          "source_domain": "quickdraw",
+          "val_acc": 0.5666666666666667,
+          "cosine_to_local": 0.9991887807846069
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.7769230769230769,
+            "epochs_run": 61
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 329.4586944580078
+          },
+          "post_ft": {
+            "best_acc": 0.9923076923076923,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_4_to_5",
+          "source_id": 4,
+          "source_domain": "real",
+          "val_acc": 0.7333333333333333,
+          "cosine_to_local": 0.9989104866981506
+        }
+      ],
+      "local_val_acc": 0.7333333333333333,
+      "selected": [
+        {
+          "name": "adapted_2_to_5",
+          "source_id": 2,
+          "source_domain": "painting",
+          "val_acc": 0.7666666666666667,
+          "cosine_to_local": 1.0001063346862793,
+          "is_local": false
+        },
+        {
+          "name": "local_5",
+          "source_id": 5,
+          "source_domain": "sketch",
+          "val_acc": 0.7333333333333333,
+          "cosine_to_local": 1.0,
+          "is_local": true
+        },
+        {
+          "name": "adapted_4_to_5",
+          "source_id": 4,
+          "source_domain": "real",
+          "val_acc": 0.7333333333333333,
+          "cosine_to_local": 0.9989104866981506,
+          "is_local": false
+        },
+        {
+          "name": "adapted_0_to_5",
+          "source_id": 0,
+          "source_domain": "clipart",
+          "val_acc": 0.6666666666666666,
+          "cosine_to_local": 0.9979384541511536,
+          "is_local": false
+        },
+        {
+          "name": "adapted_1_to_5",
+          "source_id": 1,
+          "source_domain": "infograph",
+          "val_acc": 0.6333333333333333,
+          "cosine_to_local": 0.9987378120422363,
+          "is_local": false
+        },
+        {
+          "name": "adapted_3_to_5",
+          "source_id": 3,
+          "source_domain": "quickdraw",
+          "val_acc": 0.5666666666666667,
+          "cosine_to_local": 0.9991887807846069,
+          "is_local": false
+        }
+      ],
+      "ensemble": {
+        "best_acc": 1.0,
+        "epochs_run": 21,
+        "weights": [
+          0.16669350862503052,
+          0.1665833294391632,
+          0.16669878363609314,
+          0.16667480766773224,
+          0.16667614877223969,
+          0.16667340695858002
+        ]
+      },
+      "distillation": {
+        "best_acc": 0.7461538461538462,
+        "epochs_run": 21
+      }
+    }
+  ],
+  "results": [
+    {
+      "method": "FOL",
+      "seed": 123,
+      "target_id": 0,
+      "domain": "clipart",
+      "split": "test",
+      "match_mode": "fol",
+      "topk": 6,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.827922077922078,
+      "acc_fused": 0.6071428571428571,
+      "delta": -0.22077922077922085,
+      "selected_models": "local_0;adapted_5_to_0;adapted_2_to_0;adapted_4_to_0;adapted_1_to_0;adapted_3_to_0",
+      "selected_domains": "clipart;sketch;painting;real;infograph;quickdraw",
+      "ensemble_weights": "0.16666324;0.16667138;0.16666856;0.16667104;0.16666079;0.16666494",
+      "ft_epochs": 200,
+      "prune_epochs": 50,
+      "post_ft_epochs": 200,
+      "ensemble_epochs": 200,
+      "distill_epochs": 200,
+      "temperature": 2.0
+    },
+    {
+      "method": "FOL",
+      "seed": 123,
+      "target_id": 1,
+      "domain": "infograph",
+      "split": "test",
+      "match_mode": "fol",
+      "topk": 6,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.6724137931034483,
+      "acc_fused": 0.5287356321839081,
+      "delta": -0.14367816091954022,
+      "selected_models": "local_1;adapted_2_to_1;adapted_4_to_1;adapted_0_to_1;adapted_5_to_1;adapted_3_to_1",
+      "selected_domains": "infograph;painting;real;clipart;sketch;quickdraw",
+      "ensemble_weights": "0.16663650;0.16667488;0.16666262;0.16667160;0.16667674;0.16667761",
+      "ft_epochs": 200,
+      "prune_epochs": 50,
+      "post_ft_epochs": 200,
+      "ensemble_epochs": 200,
+      "distill_epochs": 200,
+      "temperature": 2.0
+    },
+    {
+      "method": "FOL",
+      "seed": 123,
+      "target_id": 2,
+      "domain": "painting",
+      "split": "test",
+      "match_mode": "fol",
+      "topk": 6,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.7645011600928074,
+      "acc_fused": 0.4396751740139211,
+      "delta": -0.32482598607888635,
+      "selected_models": "local_2;adapted_5_to_2;adapted_4_to_2;adapted_0_to_2;adapted_3_to_2;adapted_1_to_2",
+      "selected_domains": "painting;sketch;real;clipart;quickdraw;infograph",
+      "ensemble_weights": "0.16648069;0.16674575;0.16676110;0.16666006;0.16671208;0.16664037",
+      "ft_epochs": 200,
+      "prune_epochs": 50,
+      "post_ft_epochs": 200,
+      "ensemble_epochs": 200,
+      "distill_epochs": 200,
+      "temperature": 2.0
+    },
+    {
+      "method": "FOL",
+      "seed": 123,
+      "target_id": 3,
+      "domain": "quickdraw",
+      "split": "test",
+      "match_mode": "fol",
+      "topk": 6,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.746,
+      "acc_fused": 0.35133333333333333,
+      "delta": -0.39466666666666667,
+      "selected_models": "adapted_4_to_3;adapted_0_to_3;local_3;adapted_2_to_3;adapted_1_to_3;adapted_5_to_3",
+      "selected_domains": "real;clipart;quickdraw;painting;infograph;sketch",
+      "ensemble_weights": "0.16668807;0.16670173;0.16662951;0.16668846;0.16665120;0.16664107",
+      "ft_epochs": 200,
+      "prune_epochs": 50,
+      "post_ft_epochs": 200,
+      "ensemble_epochs": 200,
+      "distill_epochs": 200,
+      "temperature": 2.0
+    },
+    {
+      "method": "FOL",
+      "seed": 123,
+      "target_id": 4,
+      "domain": "real",
+      "split": "test",
+      "match_mode": "fol",
+      "topk": 6,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.919917864476386,
+      "acc_fused": 0.3870636550308008,
+      "delta": -0.5328542094455853,
+      "selected_models": "adapted_1_to_4;local_4;adapted_2_to_4;adapted_5_to_4;adapted_3_to_4;adapted_0_to_4",
+      "selected_domains": "infograph;real;painting;sketch;quickdraw;clipart",
+      "ensemble_weights": "0.16667487;0.16665040;0.16666445;0.16667856;0.16666907;0.16666272",
+      "ft_epochs": 200,
+      "prune_epochs": 50,
+      "post_ft_epochs": 200,
+      "ensemble_epochs": 200,
+      "distill_epochs": 200,
+      "temperature": 2.0
+    },
+    {
+      "method": "FOL",
+      "seed": 123,
+      "target_id": 5,
+      "domain": "sketch",
+      "split": "test",
+      "match_mode": "fol",
+      "topk": 6,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.6811320754716981,
+      "acc_fused": 0.28867924528301886,
+      "delta": -0.3924528301886792,
+      "selected_models": "adapted_2_to_5;local_5;adapted_4_to_5;adapted_0_to_5;adapted_1_to_5;adapted_3_to_5",
+      "selected_domains": "painting;sketch;real;clipart;infograph;quickdraw",
+      "ensemble_weights": "0.16669351;0.16658333;0.16669878;0.16667481;0.16667615;0.16667341",
+      "ft_epochs": 200,
+      "prune_epochs": 50,
+      "post_ft_epochs": 200,
+      "ensemble_epochs": 200,
+      "distill_epochs": 200,
+      "temperature": 2.0
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+﻿dataset,method,n_units,mean_attack_acc,std_attack_acc,mean_auc,std_auc,mean_tpr_at_1fpr,std_tpr_at_1fpr,mean_advantage,std_advantage
+pacs,CRIP,1,0.5178571428571429,0.0,0.5250717474489796,0.0,0.044642857142857144,0.0,0.05014349489795911,0.0

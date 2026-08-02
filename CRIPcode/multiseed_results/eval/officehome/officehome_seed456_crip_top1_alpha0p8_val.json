@@ -1,0 +1,68 @@
+{
+  "dataset": "OfficeHome",
+  "seed": 456,
+  "ckpt_dir": "./multiseed_results\\checkpoints\\officehome\\seed_456",
+  "out_name": "officehome_seed456_crip_top1_alpha0p8_val",
+  "results": [
+    {
+      "seed": 456,
+      "target_id": 0,
+      "domain": "Art",
+      "split": "val",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.6502057613168725,
+      "acc_fused": 0.6255144032921811,
+      "delta": -0.024691358024691357
+    },
+    {
+      "seed": 456,
+      "target_id": 1,
+      "domain": "Clipart",
+      "split": "val",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.6811926605504587,
+      "acc_fused": 0.6284403669724771,
+      "delta": -0.05275229357798161
+    },
+    {
+      "seed": 456,
+      "target_id": 2,
+      "domain": "Product",
+      "split": "val",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.8513513513513513,
+      "acc_fused": 0.8220720720720721,
+      "delta": -0.029279279279279202
+    },
+    {
+      "seed": 456,
+      "target_id": 3,
+      "domain": "Real World",
+      "split": "val",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.7844036697247706,
+      "acc_fused": 0.7798165137614679,
+      "delta": -0.004587155963302725
+    }
+  ]
+}

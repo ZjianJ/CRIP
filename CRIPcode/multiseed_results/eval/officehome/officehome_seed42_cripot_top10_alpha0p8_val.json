@@ -1,0 +1,73 @@
+{
+  "dataset": "OfficeHome",
+  "method": "CRIPot",
+  "seed": 42,
+  "ckpt_dir": "./multiseed_results\\checkpoints\\officehome\\seed_42",
+  "out_name": "officehome_seed42_cripot_top10_alpha0p8_val",
+  "results": [
+    {
+      "method": "CRIPot",
+      "seed": 42,
+      "target_id": 0,
+      "domain": "Art",
+      "split": "val",
+      "match_mode": "ot",
+      "topk": 10,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.6584362139917695,
+      "acc_fused": 0.5761316872427984,
+      "delta": -0.08230452674897115
+    },
+    {
+      "method": "CRIPot",
+      "seed": 42,
+      "target_id": 1,
+      "domain": "Clipart",
+      "split": "val",
+      "match_mode": "ot",
+      "topk": 10,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.6605504587155964,
+      "acc_fused": 0.5619266055045872,
+      "delta": -0.0986238532110092
+    },
+    {
+      "method": "CRIPot",
+      "seed": 42,
+      "target_id": 2,
+      "domain": "Product",
+      "split": "val",
+      "match_mode": "ot",
+      "topk": 10,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.8333333333333334,
+      "acc_fused": 0.7635135135135135,
+      "delta": -0.06981981981981988
+    },
+    {
+      "method": "CRIPot",
+      "seed": 42,
+      "target_id": 3,
+      "domain": "Real World",
+      "split": "val",
+      "match_mode": "ot",
+      "topk": 10,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.8027522935779816,
+      "acc_fused": 0.7293577981651376,
+      "delta": -0.07339449541284404
+    }
+  ]
+}

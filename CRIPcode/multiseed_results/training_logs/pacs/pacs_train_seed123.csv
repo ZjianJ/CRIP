@@ -1,0 +1,5 @@
+﻿seed,client_id,domain,best_val_acc,test_local_acc,test_global_acc,epochs_trained,k_shot,save_dir
+123,0,art_painting,0.7836538461538461,0.80419921875,0.5007506756080472,215,16,./multiseed_results\checkpoints\pacs\seed_123
+123,1,cartoon,0.7932489451476793,0.806740614334471,0.5996396757081374,152,16,./multiseed_results\checkpoints\pacs\seed_123
+123,2,photo,0.9707602339181286,0.9712574850299401,0.4115704133720348,67,16,./multiseed_results\checkpoints\pacs\seed_123
+123,3,sketch,0.7336683417085427,0.7414100279969458,0.4377940146131518,186,16,./multiseed_results\checkpoints\pacs\seed_123

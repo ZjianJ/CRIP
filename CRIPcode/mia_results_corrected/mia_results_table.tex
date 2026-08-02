@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering
+\caption{Membership inference attack results. Lower values indicate lower privacy leakage. Membership advantage defined as $\max_\tau[\mathrm{TPR}(\tau)-\mathrm{FPR}(\tau)]$.}
+\label{tab:mia_results}
+\begin{tabular}{llcccc}
+\toprule
+Dataset & Method & Attack Acc. $\downarrow$ & AUC $\downarrow$ & TPR@1\%FPR $\downarrow$ & Memb. Adv. $\downarrow$ \\
+\midrule
+domainnet & CRIP & $0.4983 \pm 0.0346$ & $0.5036 \pm 0.0296$ & $0.0108 \pm 0.0121$ & $0.0620 \pm 0.0337$ \\
+officehome & CRIP & $0.5765 \pm 0.0432$ & $0.5250 \pm 0.0139$ & $0.0168 \pm 0.0081$ & $0.0618 \pm 0.0179$ \\
+pacs & CRIP & $0.5097 \pm 0.0425$ & $0.5104 \pm 0.0465$ & $0.0231 \pm 0.0140$ & $0.0923 \pm 0.0490$ \\
+\bottomrule
+\end{tabular}
+\end{table}

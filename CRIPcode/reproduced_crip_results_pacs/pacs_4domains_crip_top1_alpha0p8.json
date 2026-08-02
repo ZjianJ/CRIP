@@ -1,0 +1,60 @@
+{
+  "results": [
+    {
+      "target_id": 0,
+      "domain": "art_painting",
+      "split": "test",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.74267578125,
+      "acc_fused": 0.88525390625,
+      "delta": 0.142578125
+    },
+    {
+      "target_id": 1,
+      "domain": "cartoon",
+      "split": "test",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.6241467576791809,
+      "acc_fused": 0.6049488054607508,
+      "delta": -0.019197952218430125
+    },
+    {
+      "target_id": 2,
+      "domain": "photo",
+      "split": "test",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.9,
+      "acc_fused": 0.9598802395209581,
+      "delta": 0.05988023952095811
+    },
+    {
+      "target_id": 3,
+      "domain": "sketch",
+      "split": "test",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.6049885467039959,
+      "acc_fused": 0.6357851870705014,
+      "delta": 0.030796640366505423
+    }
+  ]
+}

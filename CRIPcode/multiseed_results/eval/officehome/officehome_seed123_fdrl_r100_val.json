@@ -1,0 +1,2209 @@
+{
+  "dataset": "officehome",
+  "method": "FDRL",
+  "seed": 123,
+  "ckpt_dir": "./multiseed_results\\checkpoints\\officehome\\seed_123",
+  "init_from_ckpt": false,
+  "pretrained": true,
+  "rounds": 100,
+  "local_epochs": 1,
+  "local_lr": 0.003,
+  "lr_decay": 0.99,
+  "weight_decay": 0.0001,
+  "alpha_model": 0.01,
+  "beta_rep": 0.0001,
+  "model_sigma": 1.0,
+  "participation_rate": 1.0,
+  "aggregation_weighting": "uniform",
+  "train_classifier_only": false,
+  "round_history": [
+    {
+      "round": 1,
+      "lr": 0.003,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 2,
+      "lr": 0.00297,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 3,
+      "lr": 0.0029403,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 4,
+      "lr": 0.002910897,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 5,
+      "lr": 0.00288178803,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 6,
+      "lr": 0.0028529701496999996,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 7,
+      "lr": 0.002824440448203,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 8,
+      "lr": 0.00279619604372097,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 9,
+      "lr": 0.00276823408328376,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 10,
+      "lr": 0.0027405517424509227,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 11,
+      "lr": 0.0027131462250264133,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 12,
+      "lr": 0.002686014762776149,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 13,
+      "lr": 0.002659154615148388,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 14,
+      "lr": 0.0026325630689969038,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 15,
+      "lr": 0.0026062374383069345,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 16,
+      "lr": 0.0025801750639238654,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 17,
+      "lr": 0.0025543733132846265,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 18,
+      "lr": 0.00252882958015178,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 19,
+      "lr": 0.0025035412843502627,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 20,
+      "lr": 0.00247850587150676,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 21,
+      "lr": 0.0024537208127916924,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 22,
+      "lr": 0.0024291836046637753,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 23,
+      "lr": 0.0024048917686171375,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 24,
+      "lr": 0.002380842850930966,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 25,
+      "lr": 0.0023570344224216563,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 26,
+      "lr": 0.00233346407819744,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 27,
+      "lr": 0.002310129437415465,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 28,
+      "lr": 0.0022870281430413105,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 29,
+      "lr": 0.002264157861610898,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 30,
+      "lr": 0.0022415162829947884,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 31,
+      "lr": 0.0022191011201648406,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 32,
+      "lr": 0.0021969101089631925,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 33,
+      "lr": 0.00217494100787356,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 34,
+      "lr": 0.002153191597794825,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 35,
+      "lr": 0.002131659681816876,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 36,
+      "lr": 0.0021103430849987075,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 37,
+      "lr": 0.0020892396541487205,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 38,
+      "lr": 0.002068347257607233,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 39,
+      "lr": 0.002047663785031161,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 40,
+      "lr": 0.0020271871471808493,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 41,
+      "lr": 0.002006915275709041,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 42,
+      "lr": 0.0019868461229519503,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 43,
+      "lr": 0.0019669776617224307,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 44,
+      "lr": 0.0019473078851052065,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 45,
+      "lr": 0.0019278348062541544,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 46,
+      "lr": 0.0019085564581916127,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 47,
+      "lr": 0.0018894708936096967,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 48,
+      "lr": 0.0018705761846735999,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 49,
+      "lr": 0.0018518704228268638,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 50,
+      "lr": 0.0018333517185985951,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 51,
+      "lr": 0.001815018201412609,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 52,
+      "lr": 0.001796868019398483,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 53,
+      "lr": 0.0017788993392044983,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 54,
+      "lr": 0.0017611103458124533,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 55,
+      "lr": 0.0017434992423543286,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 56,
+      "lr": 0.0017260642499307855,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 57,
+      "lr": 0.0017088036074314776,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 58,
+      "lr": 0.0016917155713571626,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 59,
+      "lr": 0.001674798415643591,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 60,
+      "lr": 0.0016580504314871554,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 61,
+      "lr": 0.0016414699271722836,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 62,
+      "lr": 0.0016250552279005607,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 63,
+      "lr": 0.001608804675621555,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 64,
+      "lr": 0.0015927166288653395,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 65,
+      "lr": 0.001576789462576686,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 66,
+      "lr": 0.0015610215679509193,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 67,
+      "lr": 0.00154541135227141,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 68,
+      "lr": 0.001529957238748696,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 69,
+      "lr": 0.001514657666361209,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 70,
+      "lr": 0.0014995110896975968,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 71,
+      "lr": 0.001484515978800621,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 72,
+      "lr": 0.0014696708190126146,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 73,
+      "lr": 0.0014549741108224885,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 74,
+      "lr": 0.0014404243697142636,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 75,
+      "lr": 0.0014260201260171208,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 76,
+      "lr": 0.0014117599247569497,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 77,
+      "lr": 0.0013976423255093802,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 78,
+      "lr": 0.0013836659022542863,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 79,
+      "lr": 0.0013698292432317435,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 80,
+      "lr": 0.001356130950799426,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 81,
+      "lr": 0.001342569641291432,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 82,
+      "lr": 0.0013291439448785175,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 83,
+      "lr": 0.0013158525054297323,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 84,
+      "lr": 0.0013026939803754349,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 85,
+      "lr": 0.0012896670405716805,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 86,
+      "lr": 0.0012767703701659638,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 87,
+      "lr": 0.001264002666464304,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 88,
+      "lr": 0.001251362639799661,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 89,
+      "lr": 0.0012388490134016645,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 90,
+      "lr": 0.0012264605232676477,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 91,
+      "lr": 0.0012141959180349713,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 92,
+      "lr": 0.0012020539588546216,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 93,
+      "lr": 0.0011900334192660753,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 94,
+      "lr": 0.0011781330850734145,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 95,
+      "lr": 0.0011663517542226803,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 96,
+      "lr": 0.0011546882366804537,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 97,
+      "lr": 0.001143141354313649,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 98,
+      "lr": 0.0011317099407705125,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 99,
+      "lr": 0.0011203928413628076,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    },
+    {
+      "round": 100,
+      "lr": 0.0011091889129491792,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "Art",
+        "Clipart",
+        "Product",
+        "Real World"
+      ]
+    }
+  ],
+  "round_metrics": [
+    {
+      "round": 5,
+      "domain": "Art",
+      "acc": 0.5308641975308642
+    },
+    {
+      "round": 5,
+      "domain": "Clipart",
+      "acc": 0.5665137614678899
+    },
+    {
+      "round": 5,
+      "domain": "Product",
+      "acc": 0.7657657657657657
+    },
+    {
+      "round": 5,
+      "domain": "Real World",
+      "acc": 0.7178899082568807
+    },
+    {
+      "round": 5,
+      "domain": "OVERALL",
+      "acc": 0.6452584082553501
+    },
+    {
+      "round": 10,
+      "domain": "Art",
+      "acc": 0.5802469135802469
+    },
+    {
+      "round": 10,
+      "domain": "Clipart",
+      "acc": 0.6009174311926605
+    },
+    {
+      "round": 10,
+      "domain": "Product",
+      "acc": 0.8108108108108109
+    },
+    {
+      "round": 10,
+      "domain": "Real World",
+      "acc": 0.75
+    },
+    {
+      "round": 10,
+      "domain": "OVERALL",
+      "acc": 0.6854937888959296
+    },
+    {
+      "round": 15,
+      "domain": "Art",
+      "acc": 0.5925925925925926
+    },
+    {
+      "round": 15,
+      "domain": "Clipart",
+      "acc": 0.6123853211009175
+    },
+    {
+      "round": 15,
+      "domain": "Product",
+      "acc": 0.8175675675675675
+    },
+    {
+      "round": 15,
+      "domain": "Real World",
+      "acc": 0.7545871559633027
+    },
+    {
+      "round": 15,
+      "domain": "OVERALL",
+      "acc": 0.6942831593060951
+    },
+    {
+      "round": 20,
+      "domain": "Art",
+      "acc": 0.6008230452674898
+    },
+    {
+      "round": 20,
+      "domain": "Clipart",
+      "acc": 0.6238532110091743
+    },
+    {
+      "round": 20,
+      "domain": "Product",
+      "acc": 0.8243243243243243
+    },
+    {
+      "round": 20,
+      "domain": "Real World",
+      "acc": 0.7545871559633027
+    },
+    {
+      "round": 20,
+      "domain": "OVERALL",
+      "acc": 0.7008969341410727
+    },
+    {
+      "round": 25,
+      "domain": "Art",
+      "acc": 0.6213991769547325
+    },
+    {
+      "round": 25,
+      "domain": "Clipart",
+      "acc": 0.6261467889908257
+    },
+    {
+      "round": 25,
+      "domain": "Product",
+      "acc": 0.8243243243243243
+    },
+    {
+      "round": 25,
+      "domain": "Real World",
+      "acc": 0.7545871559633027
+    },
+    {
+      "round": 25,
+      "domain": "OVERALL",
+      "acc": 0.7066143615582963
+    },
+    {
+      "round": 30,
+      "domain": "Art",
+      "acc": 0.6213991769547325
+    },
+    {
+      "round": 30,
+      "domain": "Clipart",
+      "acc": 0.6238532110091743
+    },
+    {
+      "round": 30,
+      "domain": "Product",
+      "acc": 0.8243243243243243
+    },
+    {
+      "round": 30,
+      "domain": "Real World",
+      "acc": 0.7568807339449541
+    },
+    {
+      "round": 30,
+      "domain": "OVERALL",
+      "acc": 0.7066143615582963
+    },
+    {
+      "round": 35,
+      "domain": "Art",
+      "acc": 0.6296296296296297
+    },
+    {
+      "round": 35,
+      "domain": "Clipart",
+      "acc": 0.6261467889908257
+    },
+    {
+      "round": 35,
+      "domain": "Product",
+      "acc": 0.8265765765765766
+    },
+    {
+      "round": 35,
+      "domain": "Real World",
+      "acc": 0.7637614678899083
+    },
+    {
+      "round": 35,
+      "domain": "OVERALL",
+      "acc": 0.711528615771735
+    },
+    {
+      "round": 40,
+      "domain": "Art",
+      "acc": 0.6296296296296297
+    },
+    {
+      "round": 40,
+      "domain": "Clipart",
+      "acc": 0.6261467889908257
+    },
+    {
+      "round": 40,
+      "domain": "Product",
+      "acc": 0.8265765765765766
+    },
+    {
+      "round": 40,
+      "domain": "Real World",
+      "acc": 0.768348623853211
+    },
+    {
+      "round": 40,
+      "domain": "OVERALL",
+      "acc": 0.7126754047625606
+    },
+    {
+      "round": 45,
+      "domain": "Art",
+      "acc": 0.6296296296296297
+    },
+    {
+      "round": 45,
+      "domain": "Clipart",
+      "acc": 0.6261467889908257
+    },
+    {
+      "round": 45,
+      "domain": "Product",
+      "acc": 0.8265765765765766
+    },
+    {
+      "round": 45,
+      "domain": "Real World",
+      "acc": 0.7729357798165137
+    },
+    {
+      "round": 45,
+      "domain": "OVERALL",
+      "acc": 0.7138221937533864
+    },
+    {
+      "round": 50,
+      "domain": "Art",
+      "acc": 0.6296296296296297
+    },
+    {
+      "round": 50,
+      "domain": "Clipart",
+      "acc": 0.6284403669724771
+    },
+    {
+      "round": 50,
+      "domain": "Product",
+      "acc": 0.8265765765765766
+    },
+    {
+      "round": 50,
+      "domain": "Real World",
+      "acc": 0.7752293577981652
+    },
+    {
+      "round": 50,
+      "domain": "OVERALL",
+      "acc": 0.7149689827442122
+    },
+    {
+      "round": 55,
+      "domain": "Art",
+      "acc": 0.6337448559670782
+    },
+    {
+      "round": 55,
+      "domain": "Clipart",
+      "acc": 0.6307339449541285
+    },
+    {
+      "round": 55,
+      "domain": "Product",
+      "acc": 0.8288288288288288
+    },
+    {
+      "round": 55,
+      "domain": "Real World",
+      "acc": 0.7752293577981652
+    },
+    {
+      "round": 55,
+      "domain": "OVERALL",
+      "acc": 0.7171342468870502
+    },
+    {
+      "round": 60,
+      "domain": "Art",
+      "acc": 0.6337448559670782
+    },
+    {
+      "round": 60,
+      "domain": "Clipart",
+      "acc": 0.6376146788990825
+    },
+    {
+      "round": 60,
+      "domain": "Product",
+      "acc": 0.8288288288288288
+    },
+    {
+      "round": 60,
+      "domain": "Real World",
+      "acc": 0.7752293577981652
+    },
+    {
+      "round": 60,
+      "domain": "OVERALL",
+      "acc": 0.7188544303732887
+    },
+    {
+      "round": 65,
+      "domain": "Art",
+      "acc": 0.6337448559670782
+    },
+    {
+      "round": 65,
+      "domain": "Clipart",
+      "acc": 0.6399082568807339
+    },
+    {
+      "round": 65,
+      "domain": "Product",
+      "acc": 0.8288288288288288
+    },
+    {
+      "round": 65,
+      "domain": "Real World",
+      "acc": 0.7729357798165137
+    },
+    {
+      "round": 65,
+      "domain": "OVERALL",
+      "acc": 0.7188544303732887
+    },
+    {
+      "round": 70,
+      "domain": "Art",
+      "acc": 0.6337448559670782
+    },
+    {
+      "round": 70,
+      "domain": "Clipart",
+      "acc": 0.6422018348623854
+    },
+    {
+      "round": 70,
+      "domain": "Product",
+      "acc": 0.831081081081081
+    },
+    {
+      "round": 70,
+      "domain": "Real World",
+      "acc": 0.7706422018348624
+    },
+    {
+      "round": 70,
+      "domain": "OVERALL",
+      "acc": 0.7194174934363518
+    },
+    {
+      "round": 75,
+      "domain": "Art",
+      "acc": 0.6337448559670782
+    },
+    {
+      "round": 75,
+      "domain": "Clipart",
+      "acc": 0.6444954128440367
+    },
+    {
+      "round": 75,
+      "domain": "Product",
+      "acc": 0.831081081081081
+    },
+    {
+      "round": 75,
+      "domain": "Real World",
+      "acc": 0.7706422018348624
+    },
+    {
+      "round": 75,
+      "domain": "OVERALL",
+      "acc": 0.7199908879317647
+    },
+    {
+      "round": 80,
+      "domain": "Art",
+      "acc": 0.6337448559670782
+    },
+    {
+      "round": 80,
+      "domain": "Clipart",
+      "acc": 0.6444954128440367
+    },
+    {
+      "round": 80,
+      "domain": "Product",
+      "acc": 0.8378378378378378
+    },
+    {
+      "round": 80,
+      "domain": "Real World",
+      "acc": 0.768348623853211
+    },
+    {
+      "round": 80,
+      "domain": "OVERALL",
+      "acc": 0.7211066826255409
+    },
+    {
+      "round": 85,
+      "domain": "Art",
+      "acc": 0.6337448559670782
+    },
+    {
+      "round": 85,
+      "domain": "Clipart",
+      "acc": 0.6444954128440367
+    },
+    {
+      "round": 85,
+      "domain": "Product",
+      "acc": 0.8400900900900901
+    },
+    {
+      "round": 85,
+      "domain": "Real World",
+      "acc": 0.768348623853211
+    },
+    {
+      "round": 85,
+      "domain": "OVERALL",
+      "acc": 0.721669745688604
+    },
+    {
+      "round": 90,
+      "domain": "Art",
+      "acc": 0.6378600823045267
+    },
+    {
+      "round": 90,
+      "domain": "Clipart",
+      "acc": 0.6467889908256881
+    },
+    {
+      "round": 90,
+      "domain": "Product",
+      "acc": 0.8400900900900901
+    },
+    {
+      "round": 90,
+      "domain": "Real World",
+      "acc": 0.768348623853211
+    },
+    {
+      "round": 90,
+      "domain": "OVERALL",
+      "acc": 0.7232719467683789
+    },
+    {
+      "round": 95,
+      "domain": "Art",
+      "acc": 0.6378600823045267
+    },
+    {
+      "round": 95,
+      "domain": "Clipart",
+      "acc": 0.6467889908256881
+    },
+    {
+      "round": 95,
+      "domain": "Product",
+      "acc": 0.8378378378378378
+    },
+    {
+      "round": 95,
+      "domain": "Real World",
+      "acc": 0.7706422018348624
+    },
+    {
+      "round": 95,
+      "domain": "OVERALL",
+      "acc": 0.7232822782007287
+    },
+    {
+      "round": 100,
+      "domain": "Art",
+      "acc": 0.6378600823045267
+    },
+    {
+      "round": 100,
+      "domain": "Clipart",
+      "acc": 0.6490825688073395
+    },
+    {
+      "round": 100,
+      "domain": "Product",
+      "acc": 0.8400900900900901
+    },
+    {
+      "round": 100,
+      "domain": "Real World",
+      "acc": 0.7706422018348624
+    },
+    {
+      "round": 100,
+      "domain": "OVERALL",
+      "acc": 0.7244187357592047
+    }
+  ],
+  "results": [
+    {
+      "method": "FDRL",
+      "seed": 123,
+      "target_id": 0,
+      "domain": "Art",
+      "split": "val",
+      "match_mode": "fdrl",
+      "topk": 0,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.6502057613168725,
+      "acc_fused": 0.6378600823045267,
+      "delta": -0.012345679012345734,
+      "rounds": 100,
+      "local_epochs": 1,
+      "alpha_model": 0.01,
+      "beta_rep": 0.0001,
+      "participation_rate": 1.0
+    },
+    {
+      "method": "FDRL",
+      "seed": 123,
+      "target_id": 1,
+      "domain": "Clipart",
+      "split": "val",
+      "match_mode": "fdrl",
+      "topk": 0,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.6422018348623854,
+      "acc_fused": 0.6490825688073395,
+      "delta": 0.006880733944954143,
+      "rounds": 100,
+      "local_epochs": 1,
+      "alpha_model": 0.01,
+      "beta_rep": 0.0001,
+      "participation_rate": 1.0
+    },
+    {
+      "method": "FDRL",
+      "seed": 123,
+      "target_id": 2,
+      "domain": "Product",
+      "split": "val",
+      "match_mode": "fdrl",
+      "topk": 0,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.831081081081081,
+      "acc_fused": 0.8400900900900901,
+      "delta": 0.009009009009009028,
+      "rounds": 100,
+      "local_epochs": 1,
+      "alpha_model": 0.01,
+      "beta_rep": 0.0001,
+      "participation_rate": 1.0
+    },
+    {
+      "method": "FDRL",
+      "seed": 123,
+      "target_id": 3,
+      "domain": "Real World",
+      "split": "val",
+      "match_mode": "fdrl",
+      "topk": 0,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.786697247706422,
+      "acc_fused": 0.7706422018348624,
+      "delta": -0.016055045871559592,
+      "rounds": 100,
+      "local_epochs": 1,
+      "alpha_model": 0.01,
+      "beta_rep": 0.0001,
+      "participation_rate": 1.0
+    }
+  ]
+}

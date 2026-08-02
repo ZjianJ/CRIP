@@ -1,0 +1,6 @@
+﻿group,n,seeds,base_mean,base_std,fused_mean,fused_std,delta_mean,delta_std,delta_ci95_low,delta_ci95_high,paired_t,paired_t_p,paired_t_p_bonferroni,signflip_p,signflip_p_bonferroni,cohen_dz
+PACS/CRIP:art_painting,1,0,0.74267578125,nan,0.88525390625,nan,0.142578125,nan,nan,nan,nan,,,1.0,1.0,nan
+PACS/CRIP:cartoon,1,0,0.6241467576791809,nan,0.6049488054607508,nan,-0.019197952218430125,nan,nan,nan,nan,,,1.0,1.0,nan
+PACS/CRIP:photo,1,0,0.9,nan,0.9598802395209581,nan,0.05988023952095811,nan,nan,nan,nan,,,1.0,1.0,nan
+PACS/CRIP:sketch,1,0,0.6049885467039959,nan,0.6357851870705014,nan,0.030796640366505423,nan,nan,nan,nan,,,1.0,1.0,nan
+PACS/CRIP:OVERALL,1,0,0.7179527714082942,nan,0.7714670345755525,nan,0.05351426316725838,nan,nan,nan,nan,,,1.0,1.0,nan

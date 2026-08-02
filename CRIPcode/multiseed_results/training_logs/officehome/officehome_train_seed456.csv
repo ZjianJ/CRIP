@@ -1,0 +1,5 @@
+﻿seed,client_id,domain,best_val_acc,test_local_acc,test_global_acc,epochs_trained,k_shot,save_dir
+456,0,Art,0.6502057613168725,0.5843621399176955,0.517948717948718,104,16,./multiseed_results\checkpoints\officehome\seed_456
+456,1,Clipart,0.6811926605504587,0.6567505720823799,0.5173076923076924,124,16,./multiseed_results\checkpoints\officehome\seed_456
+456,2,Product,0.8513513513513513,0.8558558558558559,0.558974358974359,133,16,./multiseed_results\checkpoints\officehome\seed_456
+456,3,Real World,0.7844036697247706,0.7614678899082569,0.5814102564102565,109,16,./multiseed_results\checkpoints\officehome\seed_456

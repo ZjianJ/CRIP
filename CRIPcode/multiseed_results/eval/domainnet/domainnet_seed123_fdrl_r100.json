@@ -1,0 +1,2851 @@
+{
+  "dataset": "domainnet",
+  "method": "FDRL",
+  "seed": 123,
+  "ckpt_dir": "./multiseed_results\\checkpoints\\domainnet\\seed_123",
+  "init_from_ckpt": false,
+  "pretrained": true,
+  "rounds": 100,
+  "local_epochs": 1,
+  "local_lr": 0.003,
+  "lr_decay": 0.99,
+  "weight_decay": 0.0001,
+  "alpha_model": 0.01,
+  "beta_rep": 0.0001,
+  "model_sigma": 1.0,
+  "participation_rate": 1.0,
+  "aggregation_weighting": "uniform",
+  "train_classifier_only": false,
+  "round_history": [
+    {
+      "round": 1,
+      "lr": 0.003,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 2,
+      "lr": 0.00297,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 3,
+      "lr": 0.0029403,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 4,
+      "lr": 0.002910897,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 5,
+      "lr": 0.00288178803,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 6,
+      "lr": 0.0028529701496999996,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 7,
+      "lr": 0.002824440448203,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 8,
+      "lr": 0.00279619604372097,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 9,
+      "lr": 0.00276823408328376,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 10,
+      "lr": 0.0027405517424509227,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 11,
+      "lr": 0.0027131462250264133,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 12,
+      "lr": 0.002686014762776149,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 13,
+      "lr": 0.002659154615148388,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 14,
+      "lr": 0.0026325630689969038,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 15,
+      "lr": 0.0026062374383069345,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 16,
+      "lr": 0.0025801750639238654,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 17,
+      "lr": 0.0025543733132846265,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 18,
+      "lr": 0.00252882958015178,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 19,
+      "lr": 0.0025035412843502627,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 20,
+      "lr": 0.00247850587150676,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 21,
+      "lr": 0.0024537208127916924,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 22,
+      "lr": 0.0024291836046637753,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 23,
+      "lr": 0.0024048917686171375,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 24,
+      "lr": 0.002380842850930966,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 25,
+      "lr": 0.0023570344224216563,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 26,
+      "lr": 0.00233346407819744,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 27,
+      "lr": 0.002310129437415465,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 28,
+      "lr": 0.0022870281430413105,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 29,
+      "lr": 0.002264157861610898,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 30,
+      "lr": 0.0022415162829947884,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 31,
+      "lr": 0.0022191011201648406,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 32,
+      "lr": 0.0021969101089631925,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 33,
+      "lr": 0.00217494100787356,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 34,
+      "lr": 0.002153191597794825,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 35,
+      "lr": 0.002131659681816876,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 36,
+      "lr": 0.0021103430849987075,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 37,
+      "lr": 0.0020892396541487205,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 38,
+      "lr": 0.002068347257607233,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 39,
+      "lr": 0.002047663785031161,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 40,
+      "lr": 0.0020271871471808493,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 41,
+      "lr": 0.002006915275709041,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 42,
+      "lr": 0.0019868461229519503,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 43,
+      "lr": 0.0019669776617224307,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 44,
+      "lr": 0.0019473078851052065,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 45,
+      "lr": 0.0019278348062541544,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 46,
+      "lr": 0.0019085564581916127,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 47,
+      "lr": 0.0018894708936096967,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 48,
+      "lr": 0.0018705761846735999,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 49,
+      "lr": 0.0018518704228268638,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 50,
+      "lr": 0.0018333517185985951,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 51,
+      "lr": 0.001815018201412609,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 52,
+      "lr": 0.001796868019398483,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 53,
+      "lr": 0.0017788993392044983,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 54,
+      "lr": 0.0017611103458124533,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 55,
+      "lr": 0.0017434992423543286,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 56,
+      "lr": 0.0017260642499307855,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 57,
+      "lr": 0.0017088036074314776,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 58,
+      "lr": 0.0016917155713571626,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 59,
+      "lr": 0.001674798415643591,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 60,
+      "lr": 0.0016580504314871554,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 61,
+      "lr": 0.0016414699271722836,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 62,
+      "lr": 0.0016250552279005607,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 63,
+      "lr": 0.001608804675621555,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 64,
+      "lr": 0.0015927166288653395,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 65,
+      "lr": 0.001576789462576686,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 66,
+      "lr": 0.0015610215679509193,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 67,
+      "lr": 0.00154541135227141,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 68,
+      "lr": 0.001529957238748696,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 69,
+      "lr": 0.001514657666361209,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 70,
+      "lr": 0.0014995110896975968,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 71,
+      "lr": 0.001484515978800621,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 72,
+      "lr": 0.0014696708190126146,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 73,
+      "lr": 0.0014549741108224885,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 74,
+      "lr": 0.0014404243697142636,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 75,
+      "lr": 0.0014260201260171208,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 76,
+      "lr": 0.0014117599247569497,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 77,
+      "lr": 0.0013976423255093802,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 78,
+      "lr": 0.0013836659022542863,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 79,
+      "lr": 0.0013698292432317435,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 80,
+      "lr": 0.001356130950799426,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 81,
+      "lr": 0.001342569641291432,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 82,
+      "lr": 0.0013291439448785175,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 83,
+      "lr": 0.0013158525054297323,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 84,
+      "lr": 0.0013026939803754349,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 85,
+      "lr": 0.0012896670405716805,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 86,
+      "lr": 0.0012767703701659638,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 87,
+      "lr": 0.001264002666464304,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 88,
+      "lr": 0.001251362639799661,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 89,
+      "lr": 0.0012388490134016645,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 90,
+      "lr": 0.0012264605232676477,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 91,
+      "lr": 0.0012141959180349713,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 92,
+      "lr": 0.0012020539588546216,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 93,
+      "lr": 0.0011900334192660753,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 94,
+      "lr": 0.0011781330850734145,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 95,
+      "lr": 0.0011663517542226803,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 96,
+      "lr": 0.0011546882366804537,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 97,
+      "lr": 0.001143141354313649,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 98,
+      "lr": 0.0011317099407705125,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 99,
+      "lr": 0.0011203928413628076,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    },
+    {
+      "round": 100,
+      "lr": 0.0011091889129491792,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_domains": [
+        "clipart",
+        "infograph",
+        "painting",
+        "quickdraw",
+        "real",
+        "sketch"
+      ]
+    }
+  ],
+  "round_metrics": [
+    {
+      "round": 5,
+      "domain": "clipart",
+      "acc": 0.5584415584415584
+    },
+    {
+      "round": 5,
+      "domain": "infograph",
+      "acc": 0.3390804597701149
+    },
+    {
+      "round": 5,
+      "domain": "painting",
+      "acc": 0.42923433874709976
+    },
+    {
+      "round": 5,
+      "domain": "quickdraw",
+      "acc": 0.282
+    },
+    {
+      "round": 5,
+      "domain": "real",
+      "acc": 0.8983572895277208
+    },
+    {
+      "round": 5,
+      "domain": "sketch",
+      "acc": 0.5132075471698113
+    },
+    {
+      "round": 5,
+      "domain": "OVERALL",
+      "acc": 0.5033868656093842
+    },
+    {
+      "round": 10,
+      "domain": "clipart",
+      "acc": 0.7077922077922078
+    },
+    {
+      "round": 10,
+      "domain": "infograph",
+      "acc": 0.41954022988505746
+    },
+    {
+      "round": 10,
+      "domain": "painting",
+      "acc": 0.58584686774942
+    },
+    {
+      "round": 10,
+      "domain": "quickdraw",
+      "acc": 0.4653333333333333
+    },
+    {
+      "round": 10,
+      "domain": "real",
+      "acc": 0.9353182751540041
+    },
+    {
+      "round": 10,
+      "domain": "sketch",
+      "acc": 0.620754716981132
+    },
+    {
+      "round": 10,
+      "domain": "OVERALL",
+      "acc": 0.6224309384825257
+    },
+    {
+      "round": 15,
+      "domain": "clipart",
+      "acc": 0.7532467532467533
+    },
+    {
+      "round": 15,
+      "domain": "infograph",
+      "acc": 0.46551724137931033
+    },
+    {
+      "round": 15,
+      "domain": "painting",
+      "acc": 0.6403712296983759
+    },
+    {
+      "round": 15,
+      "domain": "quickdraw",
+      "acc": 0.602
+    },
+    {
+      "round": 15,
+      "domain": "real",
+      "acc": 0.9455852156057495
+    },
+    {
+      "round": 15,
+      "domain": "sketch",
+      "acc": 0.6849056603773584
+    },
+    {
+      "round": 15,
+      "domain": "OVERALL",
+      "acc": 0.6819376833845913
+    },
+    {
+      "round": 20,
+      "domain": "clipart",
+      "acc": 0.775974025974026
+    },
+    {
+      "round": 20,
+      "domain": "infograph",
+      "acc": 0.4885057471264368
+    },
+    {
+      "round": 20,
+      "domain": "painting",
+      "acc": 0.6589327146171694
+    },
+    {
+      "round": 20,
+      "domain": "quickdraw",
+      "acc": 0.654
+    },
+    {
+      "round": 20,
+      "domain": "real",
+      "acc": 0.9517453798767967
+    },
+    {
+      "round": 20,
+      "domain": "sketch",
+      "acc": 0.7132075471698113
+    },
+    {
+      "round": 20,
+      "domain": "OVERALL",
+      "acc": 0.7070609024607067
+    },
+    {
+      "round": 25,
+      "domain": "clipart",
+      "acc": 0.7857142857142857
+    },
+    {
+      "round": 25,
+      "domain": "infograph",
+      "acc": 0.4942528735632184
+    },
+    {
+      "round": 25,
+      "domain": "painting",
+      "acc": 0.6809744779582366
+    },
+    {
+      "round": 25,
+      "domain": "quickdraw",
+      "acc": 0.6786666666666666
+    },
+    {
+      "round": 25,
+      "domain": "real",
+      "acc": 0.9527720739219713
+    },
+    {
+      "round": 25,
+      "domain": "sketch",
+      "acc": 0.730188679245283
+    },
+    {
+      "round": 25,
+      "domain": "OVERALL",
+      "acc": 0.7204281761782769
+    },
+    {
+      "round": 30,
+      "domain": "clipart",
+      "acc": 0.7922077922077922
+    },
+    {
+      "round": 30,
+      "domain": "infograph",
+      "acc": 0.5057471264367817
+    },
+    {
+      "round": 30,
+      "domain": "painting",
+      "acc": 0.6960556844547564
+    },
+    {
+      "round": 30,
+      "domain": "quickdraw",
+      "acc": 0.692
+    },
+    {
+      "round": 30,
+      "domain": "real",
+      "acc": 0.9558521560574949
+    },
+    {
+      "round": 30,
+      "domain": "sketch",
+      "acc": 0.7320754716981132
+    },
+    {
+      "round": 30,
+      "domain": "OVERALL",
+      "acc": 0.7289897051424897
+    },
+    {
+      "round": 35,
+      "domain": "clipart",
+      "acc": 0.7987012987012987
+    },
+    {
+      "round": 35,
+      "domain": "infograph",
+      "acc": 0.5057471264367817
+    },
+    {
+      "round": 35,
+      "domain": "painting",
+      "acc": 0.7018561484918794
+    },
+    {
+      "round": 35,
+      "domain": "quickdraw",
+      "acc": 0.6966666666666667
+    },
+    {
+      "round": 35,
+      "domain": "real",
+      "acc": 0.9558521560574949
+    },
+    {
+      "round": 35,
+      "domain": "sketch",
+      "acc": 0.7415094339622641
+    },
+    {
+      "round": 35,
+      "domain": "OVERALL",
+      "acc": 0.7333888050527309
+    },
+    {
+      "round": 40,
+      "domain": "clipart",
+      "acc": 0.7987012987012987
+    },
+    {
+      "round": 40,
+      "domain": "infograph",
+      "acc": 0.5229885057471264
+    },
+    {
+      "round": 40,
+      "domain": "painting",
+      "acc": 0.7076566125290024
+    },
+    {
+      "round": 40,
+      "domain": "quickdraw",
+      "acc": 0.7053333333333334
+    },
+    {
+      "round": 40,
+      "domain": "real",
+      "acc": 0.9558521560574949
+    },
+    {
+      "round": 40,
+      "domain": "sketch",
+      "acc": 0.7471698113207547
+    },
+    {
+      "round": 40,
+      "domain": "OVERALL",
+      "acc": 0.7396169529481685
+    },
+    {
+      "round": 45,
+      "domain": "clipart",
+      "acc": 0.8051948051948052
+    },
+    {
+      "round": 45,
+      "domain": "infograph",
+      "acc": 0.5344827586206896
+    },
+    {
+      "round": 45,
+      "domain": "painting",
+      "acc": 0.7146171693735499
+    },
+    {
+      "round": 45,
+      "domain": "quickdraw",
+      "acc": 0.7086666666666667
+    },
+    {
+      "round": 45,
+      "domain": "real",
+      "acc": 0.9568788501026694
+    },
+    {
+      "round": 45,
+      "domain": "sketch",
+      "acc": 0.7509433962264151
+    },
+    {
+      "round": 45,
+      "domain": "OVERALL",
+      "acc": 0.7451306076974659
+    },
+    {
+      "round": 50,
+      "domain": "clipart",
+      "acc": 0.8051948051948052
+    },
+    {
+      "round": 50,
+      "domain": "infograph",
+      "acc": 0.5402298850574713
+    },
+    {
+      "round": 50,
+      "domain": "painting",
+      "acc": 0.7157772621809745
+    },
+    {
+      "round": 50,
+      "domain": "quickdraw",
+      "acc": 0.7113333333333334
+    },
+    {
+      "round": 50,
+      "domain": "real",
+      "acc": 0.9568788501026694
+    },
+    {
+      "round": 50,
+      "domain": "sketch",
+      "acc": 0.7528301886792453
+    },
+    {
+      "round": 50,
+      "domain": "OVERALL",
+      "acc": 0.7470407207580831
+    },
+    {
+      "round": 55,
+      "domain": "clipart",
+      "acc": 0.8051948051948052
+    },
+    {
+      "round": 55,
+      "domain": "infograph",
+      "acc": 0.5459770114942529
+    },
+    {
+      "round": 55,
+      "domain": "painting",
+      "acc": 0.7204176334106729
+    },
+    {
+      "round": 55,
+      "domain": "quickdraw",
+      "acc": 0.7146666666666667
+    },
+    {
+      "round": 55,
+      "domain": "real",
+      "acc": 0.9568788501026694
+    },
+    {
+      "round": 55,
+      "domain": "sketch",
+      "acc": 0.7509433962264151
+    },
+    {
+      "round": 55,
+      "domain": "OVERALL",
+      "acc": 0.7490130605159138
+    },
+    {
+      "round": 60,
+      "domain": "clipart",
+      "acc": 0.8051948051948052
+    },
+    {
+      "round": 60,
+      "domain": "infograph",
+      "acc": 0.5517241379310345
+    },
+    {
+      "round": 60,
+      "domain": "painting",
+      "acc": 0.7204176334106729
+    },
+    {
+      "round": 60,
+      "domain": "quickdraw",
+      "acc": 0.7173333333333334
+    },
+    {
+      "round": 60,
+      "domain": "real",
+      "acc": 0.9579055441478439
+    },
+    {
+      "round": 60,
+      "domain": "sketch",
+      "acc": 0.7509433962264151
+    },
+    {
+      "round": 60,
+      "domain": "OVERALL",
+      "acc": 0.7505864750406842
+    },
+    {
+      "round": 65,
+      "domain": "clipart",
+      "acc": 0.8051948051948052
+    },
+    {
+      "round": 65,
+      "domain": "infograph",
+      "acc": 0.5517241379310345
+    },
+    {
+      "round": 65,
+      "domain": "painting",
+      "acc": 0.7192575406032483
+    },
+    {
+      "round": 65,
+      "domain": "quickdraw",
+      "acc": 0.722
+    },
+    {
+      "round": 65,
+      "domain": "real",
+      "acc": 0.9599589322381931
+    },
+    {
+      "round": 65,
+      "domain": "sketch",
+      "acc": 0.7528301886792453
+    },
+    {
+      "round": 65,
+      "domain": "OVERALL",
+      "acc": 0.751827600774421
+    },
+    {
+      "round": 70,
+      "domain": "clipart",
+      "acc": 0.8051948051948052
+    },
+    {
+      "round": 70,
+      "domain": "infograph",
+      "acc": 0.5517241379310345
+    },
+    {
+      "round": 70,
+      "domain": "painting",
+      "acc": 0.7204176334106729
+    },
+    {
+      "round": 70,
+      "domain": "quickdraw",
+      "acc": 0.7246666666666667
+    },
+    {
+      "round": 70,
+      "domain": "real",
+      "acc": 0.9609856262833676
+    },
+    {
+      "round": 70,
+      "domain": "sketch",
+      "acc": 0.7547169811320755
+    },
+    {
+      "round": 70,
+      "domain": "OVERALL",
+      "acc": 0.7529509751031037
+    },
+    {
+      "round": 75,
+      "domain": "clipart",
+      "acc": 0.8051948051948052
+    },
+    {
+      "round": 75,
+      "domain": "infograph",
+      "acc": 0.5517241379310345
+    },
+    {
+      "round": 75,
+      "domain": "painting",
+      "acc": 0.7215777262180975
+    },
+    {
+      "round": 75,
+      "domain": "quickdraw",
+      "acc": 0.7253333333333334
+    },
+    {
+      "round": 75,
+      "domain": "real",
+      "acc": 0.9620123203285421
+    },
+    {
+      "round": 75,
+      "domain": "sketch",
+      "acc": 0.7547169811320755
+    },
+    {
+      "round": 75,
+      "domain": "OVERALL",
+      "acc": 0.7534265506896479
+    },
+    {
+      "round": 80,
+      "domain": "clipart",
+      "acc": 0.8084415584415584
+    },
+    {
+      "round": 80,
+      "domain": "infograph",
+      "acc": 0.5632183908045977
+    },
+    {
+      "round": 80,
+      "domain": "painting",
+      "acc": 0.722737819025522
+    },
+    {
+      "round": 80,
+      "domain": "quickdraw",
+      "acc": 0.7253333333333334
+    },
+    {
+      "round": 80,
+      "domain": "real",
+      "acc": 0.9620123203285421
+    },
+    {
+      "round": 80,
+      "domain": "sketch",
+      "acc": 0.7547169811320755
+    },
+    {
+      "round": 80,
+      "domain": "OVERALL",
+      "acc": 0.7560767338442714
+    },
+    {
+      "round": 85,
+      "domain": "clipart",
+      "acc": 0.8116883116883117
+    },
+    {
+      "round": 85,
+      "domain": "infograph",
+      "acc": 0.5632183908045977
+    },
+    {
+      "round": 85,
+      "domain": "painting",
+      "acc": 0.722737819025522
+    },
+    {
+      "round": 85,
+      "domain": "quickdraw",
+      "acc": 0.7273333333333334
+    },
+    {
+      "round": 85,
+      "domain": "real",
+      "acc": 0.9620123203285421
+    },
+    {
+      "round": 85,
+      "domain": "sketch",
+      "acc": 0.7566037735849057
+    },
+    {
+      "round": 85,
+      "domain": "OVERALL",
+      "acc": 0.7572656581275354
+    },
+    {
+      "round": 90,
+      "domain": "clipart",
+      "acc": 0.8084415584415584
+    },
+    {
+      "round": 90,
+      "domain": "infograph",
+      "acc": 0.5632183908045977
+    },
+    {
+      "round": 90,
+      "domain": "painting",
+      "acc": 0.7238979118329466
+    },
+    {
+      "round": 90,
+      "domain": "quickdraw",
+      "acc": 0.7306666666666667
+    },
+    {
+      "round": 90,
+      "domain": "real",
+      "acc": 0.9620123203285421
+    },
+    {
+      "round": 90,
+      "domain": "sketch",
+      "acc": 0.7566037735849057
+    },
+    {
+      "round": 90,
+      "domain": "OVERALL",
+      "acc": 0.7574734369432029
+    },
+    {
+      "round": 95,
+      "domain": "clipart",
+      "acc": 0.8084415584415584
+    },
+    {
+      "round": 95,
+      "domain": "infograph",
+      "acc": 0.5574712643678161
+    },
+    {
+      "round": 95,
+      "domain": "painting",
+      "acc": 0.7238979118329466
+    },
+    {
+      "round": 95,
+      "domain": "quickdraw",
+      "acc": 0.7306666666666667
+    },
+    {
+      "round": 95,
+      "domain": "real",
+      "acc": 0.9620123203285421
+    },
+    {
+      "round": 95,
+      "domain": "sketch",
+      "acc": 0.7566037735849057
+    },
+    {
+      "round": 95,
+      "domain": "OVERALL",
+      "acc": 0.7565155825370726
+    },
+    {
+      "round": 100,
+      "domain": "clipart",
+      "acc": 0.8084415584415584
+    },
+    {
+      "round": 100,
+      "domain": "infograph",
+      "acc": 0.5574712643678161
+    },
+    {
+      "round": 100,
+      "domain": "painting",
+      "acc": 0.7250580046403712
+    },
+    {
+      "round": 100,
+      "domain": "quickdraw",
+      "acc": 0.732
+    },
+    {
+      "round": 100,
+      "domain": "real",
+      "acc": 0.9630390143737166
+    },
+    {
+      "round": 100,
+      "domain": "sketch",
+      "acc": 0.7566037735849057
+    },
+    {
+      "round": 100,
+      "domain": "OVERALL",
+      "acc": 0.757102269234728
+    }
+  ],
+  "results": [
+    {
+      "method": "FDRL",
+      "seed": 123,
+      "target_id": 0,
+      "domain": "clipart",
+      "split": "test",
+      "match_mode": "fdrl",
+      "topk": 0,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.827922077922078,
+      "acc_fused": 0.8084415584415584,
+      "delta": -0.019480519480519543,
+      "rounds": 100,
+      "local_epochs": 1,
+      "alpha_model": 0.01,
+      "beta_rep": 0.0001,
+      "participation_rate": 1.0
+    },
+    {
+      "method": "FDRL",
+      "seed": 123,
+      "target_id": 1,
+      "domain": "infograph",
+      "split": "test",
+      "match_mode": "fdrl",
+      "topk": 0,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.6724137931034483,
+      "acc_fused": 0.5574712643678161,
+      "delta": -0.11494252873563215,
+      "rounds": 100,
+      "local_epochs": 1,
+      "alpha_model": 0.01,
+      "beta_rep": 0.0001,
+      "participation_rate": 1.0
+    },
+    {
+      "method": "FDRL",
+      "seed": 123,
+      "target_id": 2,
+      "domain": "painting",
+      "split": "test",
+      "match_mode": "fdrl",
+      "topk": 0,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.7645011600928074,
+      "acc_fused": 0.7250580046403712,
+      "delta": -0.03944315545243626,
+      "rounds": 100,
+      "local_epochs": 1,
+      "alpha_model": 0.01,
+      "beta_rep": 0.0001,
+      "participation_rate": 1.0
+    },
+    {
+      "method": "FDRL",
+      "seed": 123,
+      "target_id": 3,
+      "domain": "quickdraw",
+      "split": "test",
+      "match_mode": "fdrl",
+      "topk": 0,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.746,
+      "acc_fused": 0.732,
+      "delta": -0.014000000000000012,
+      "rounds": 100,
+      "local_epochs": 1,
+      "alpha_model": 0.01,
+      "beta_rep": 0.0001,
+      "participation_rate": 1.0
+    },
+    {
+      "method": "FDRL",
+      "seed": 123,
+      "target_id": 4,
+      "domain": "real",
+      "split": "test",
+      "match_mode": "fdrl",
+      "topk": 0,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.919917864476386,
+      "acc_fused": 0.9630390143737166,
+      "delta": 0.043121149897330624,
+      "rounds": 100,
+      "local_epochs": 1,
+      "alpha_model": 0.01,
+      "beta_rep": 0.0001,
+      "participation_rate": 1.0
+    },
+    {
+      "method": "FDRL",
+      "seed": 123,
+      "target_id": 5,
+      "domain": "sketch",
+      "split": "test",
+      "match_mode": "fdrl",
+      "topk": 0,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.6811320754716981,
+      "acc_fused": 0.7566037735849057,
+      "delta": 0.07547169811320764,
+      "rounds": 100,
+      "local_epochs": 1,
+      "alpha_model": 0.01,
+      "beta_rep": 0.0001,
+      "participation_rate": 1.0
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\caption{Inference overhead of CRIP compared to the single-model baseline (mean $\pm$ std over targets and seeds).  FLOPs measured with batch size 1 via \texttt{torch.utils.flop\_counter.FlopCounterMode}; latency via \texttt{torch.cuda.Event}.}
+\label{tab:inference_overhead}
+\begin{tabular}{llrrrc}
+\toprule
+Dataset & Method & Latency (ms) & FLOPs (G) & Peak Mem. (MB) & Overhead \\
+\midrule
+    domainnet & Baseline & $3.1 \pm 1.1$ & $3.63 \pm 0.00$ & $1165$ & $1.0\times$ \\
+    domainnet & CRIP ($K$=1) & $7.1 \pm 2.5$ & $7.25 \pm 0.00$ & $1178$ & $2.3\times$ \\
+    domainnet & CRIP ($K$=2) & $11.3 \pm 3.8$ & $10.88 \pm 0.00$ & $1190$ & $3.6\times$ \\
+    domainnet & CRIP ($K$=3) & $14.1 \pm 5.2$ & $14.51 \pm 0.00$ & $1202$ & $4.5\times$ \\
+    domainnet & CRIP ($K$=4) & $17.4 \pm 6.6$ & $18.14 \pm 0.00$ & $1214$ & $5.5\times$ \\
+    domainnet & CRIP ($K$=5) & $20.8 \pm 7.7$ & $21.76 \pm 0.00$ & $1227$ & $6.7\times$ \\
+    officehome & Baseline & $2.6 \pm 0.6$ & $3.63 \pm 0.00$ & $1295$ & $1.0\times$ \\
+    officehome & CRIP ($K$=1) & $5.6 \pm 1.4$ & $7.25 \pm 0.00$ & $1307$ & $2.2\times$ \\
+    officehome & CRIP ($K$=2) & $8.9 \pm 2.3$ & $10.88 \pm 0.00$ & $1319$ & $3.4\times$ \\
+    officehome & CRIP ($K$=3) & $10.9 \pm 2.5$ & $14.51 \pm 0.00$ & $1332$ & $4.2\times$ \\
+    pacs & Baseline & $2.4 \pm 0.4$ & $3.63 \pm 0.00$ & $1186$ & $1.0\times$ \\
+    pacs & CRIP ($K$=1) & $5.0 \pm 0.3$ & $7.25 \pm 0.00$ & $1199$ & $2.1\times$ \\
+    pacs & CRIP ($K$=2) & $8.1 \pm 1.3$ & $10.88 \pm 0.00$ & $1211$ & $3.3\times$ \\
+    pacs & CRIP ($K$=3) & $10.5 \pm 1.7$ & $14.51 \pm 0.00$ & $1223$ & $4.3\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}

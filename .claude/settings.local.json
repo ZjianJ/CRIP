@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:cloud.tencent.com.cn)",
+      "Bash(ls -la /c/Users/LENOVO/.claude/skills/ 2>/dev/null || echo \"Directory does not exist\")",
+      "Read(//c/Users/LENOVO/.claude/**)",
+      "Bash(git clone *)",
+      "Bash(ls /c/Users/LENOVO/repos/superpowers/)",
+      "Read(//c/Users/LENOVO/repos/superpowers//**)",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"$env:USERPROFILE\\\\.claude\\\\skills\")",
+      "PowerShell(Get-ChildItem -Directory \"C:\\\\Users\\\\LENOVO\\\\repos\\\\superpowers\\\\skills\" | ForEach-Object { $target = $_.FullName; $link = \"C:\\\\Users\\\\LENOVO\\\\.claude\\\\skills\\\\$\\($_.Name\\)\"; if \\(-not \\(Test-Path $link\\)\\) { New-Item -ItemType Junction -Path $link -Target $target -Force }; Write-Output \"Linked: $\\($_.Name\\)\" })",
+      "PowerShell(Get-Command bash -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-ChildItem \"C:\\\\Program Files\\\\Git\\\\bin\\\\bash.exe\" -ErrorAction SilentlyContinue; Get-ChildItem \"C:\\\\Program Files \\(x86\\)\\\\Git\\\\bin\\\\bash.exe\" -ErrorAction SilentlyContinue; Get-ChildItem \"$env:LOCALAPPDATA\\\\Programs\\\\Git\\\\bin\\\\bash.exe\" -ErrorAction SilentlyContinue; Get-ChildItem \"C:\\\\msys64\\\\usr\\\\bin\\\\bash.exe\" -ErrorAction SilentlyContinue)",
+      "Bash(bash --version)",
+      "Bash(cygpath -w /usr/bin/bash)",
+      "Read(//usr/bin/**)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\LENOVO\\.claude"
+    ]
+  }
+}

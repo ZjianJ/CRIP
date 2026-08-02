@@ -1,0 +1,597 @@
+{
+  "dataset": "pacs",
+  "method": "FOL",
+  "seed": 456,
+  "ckpt_dir": "./multiseed_results\\checkpoints\\pacs\\seed_456",
+  "top_k": 10,
+  "candidate_limit": 0,
+  "val_fraction": 0.2,
+  "ft_epochs": 200,
+  "ft_patience": 50,
+  "prune_epochs": 50,
+  "prune_lambda_reg": 0.1,
+  "prune_gamma_shared": 0.05,
+  "prune_gamma_unshared": 0.02,
+  "post_ft_epochs": 200,
+  "ensemble_epochs": 200,
+  "distill_epochs": 200,
+  "temperature": 2.0,
+  "distill_lambda_reg": 0.01,
+  "apply_gates": true,
+  "target_logs": [
+    {
+      "target_id": 0,
+      "target_domain": "art_painting",
+      "candidate_logs": [
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 56
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 330.6626892089844
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_1_to_0",
+          "source_id": 1,
+          "source_domain": "cartoon",
+          "val_acc": 0.7142857142857143,
+          "cosine_to_local": 1.0012569427490234
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 56
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 330.91015625
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_2_to_0",
+          "source_id": 2,
+          "source_domain": "photo",
+          "val_acc": 0.7142857142857143,
+          "cosine_to_local": 1.0013446807861328
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 57
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 330.6544189453125
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_3_to_0",
+          "source_id": 3,
+          "source_domain": "sketch",
+          "val_acc": 0.7619047619047619,
+          "cosine_to_local": 1.0012295246124268
+        }
+      ],
+      "local_val_acc": 1.0,
+      "selected": [
+        {
+          "name": "local_0",
+          "source_id": 0,
+          "source_domain": "art_painting",
+          "val_acc": 1.0,
+          "cosine_to_local": 1.0,
+          "is_local": true
+        },
+        {
+          "name": "adapted_3_to_0",
+          "source_id": 3,
+          "source_domain": "sketch",
+          "val_acc": 0.7619047619047619,
+          "cosine_to_local": 1.0012295246124268,
+          "is_local": false
+        },
+        {
+          "name": "adapted_2_to_0",
+          "source_id": 2,
+          "source_domain": "photo",
+          "val_acc": 0.7142857142857143,
+          "cosine_to_local": 1.0013446807861328,
+          "is_local": false
+        },
+        {
+          "name": "adapted_1_to_0",
+          "source_id": 1,
+          "source_domain": "cartoon",
+          "val_acc": 0.7142857142857143,
+          "cosine_to_local": 1.0012569427490234,
+          "is_local": false
+        }
+      ],
+      "ensemble": {
+        "best_acc": 1.0,
+        "epochs_run": 21,
+        "weights": [
+          0.24997302889823914,
+          0.2500227391719818,
+          0.24998264014720917,
+          0.2500216066837311
+        ]
+      },
+      "distillation": {
+        "best_acc": 1.0,
+        "epochs_run": 21
+      }
+    },
+    {
+      "target_id": 1,
+      "target_domain": "cartoon",
+      "candidate_logs": [
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 56
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 330.78118896484375
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_0_to_1",
+          "source_id": 0,
+          "source_domain": "art_painting",
+          "val_acc": 0.7142857142857143,
+          "cosine_to_local": 1.0012701749801636
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 56
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 330.93170166015625
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_2_to_1",
+          "source_id": 2,
+          "source_domain": "photo",
+          "val_acc": 0.8571428571428571,
+          "cosine_to_local": 1.001313328742981
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 56
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 330.7050476074219
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_3_to_1",
+          "source_id": 3,
+          "source_domain": "sketch",
+          "val_acc": 0.6666666666666666,
+          "cosine_to_local": 1.0012295246124268
+        }
+      ],
+      "local_val_acc": 1.0,
+      "selected": [
+        {
+          "name": "local_1",
+          "source_id": 1,
+          "source_domain": "cartoon",
+          "val_acc": 1.0,
+          "cosine_to_local": 1.0,
+          "is_local": true
+        },
+        {
+          "name": "adapted_2_to_1",
+          "source_id": 2,
+          "source_domain": "photo",
+          "val_acc": 0.8571428571428571,
+          "cosine_to_local": 1.001313328742981,
+          "is_local": false
+        },
+        {
+          "name": "adapted_0_to_1",
+          "source_id": 0,
+          "source_domain": "art_painting",
+          "val_acc": 0.7142857142857143,
+          "cosine_to_local": 1.0012701749801636,
+          "is_local": false
+        },
+        {
+          "name": "adapted_3_to_1",
+          "source_id": 3,
+          "source_domain": "sketch",
+          "val_acc": 0.6666666666666666,
+          "cosine_to_local": 1.0012295246124268,
+          "is_local": false
+        }
+      ],
+      "ensemble": {
+        "best_acc": 1.0,
+        "epochs_run": 21,
+        "weights": [
+          0.2500201463699341,
+          0.2499762922525406,
+          0.24999937415122986,
+          0.25000420212745667
+        ]
+      },
+      "distillation": {
+        "best_acc": 1.0,
+        "epochs_run": 21
+      }
+    },
+    {
+      "target_id": 2,
+      "target_domain": "photo",
+      "candidate_logs": [
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 56
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 330.729736328125
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_0_to_2",
+          "source_id": 0,
+          "source_domain": "art_painting",
+          "val_acc": 0.9523809523809523,
+          "cosine_to_local": 1.0013303756713867
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 56
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 330.6443786621094
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_1_to_2",
+          "source_id": 1,
+          "source_domain": "cartoon",
+          "val_acc": 1.0,
+          "cosine_to_local": 1.0012818574905396
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 55
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 330.71728515625
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_3_to_2",
+          "source_id": 3,
+          "source_domain": "sketch",
+          "val_acc": 0.8571428571428571,
+          "cosine_to_local": 1.0012751817703247
+        }
+      ],
+      "local_val_acc": 1.0,
+      "selected": [
+        {
+          "name": "adapted_1_to_2",
+          "source_id": 1,
+          "source_domain": "cartoon",
+          "val_acc": 1.0,
+          "cosine_to_local": 1.0012818574905396,
+          "is_local": false
+        },
+        {
+          "name": "local_2",
+          "source_id": 2,
+          "source_domain": "photo",
+          "val_acc": 1.0,
+          "cosine_to_local": 1.0,
+          "is_local": true
+        },
+        {
+          "name": "adapted_0_to_2",
+          "source_id": 0,
+          "source_domain": "art_painting",
+          "val_acc": 0.9523809523809523,
+          "cosine_to_local": 1.0013303756713867,
+          "is_local": false
+        },
+        {
+          "name": "adapted_3_to_2",
+          "source_id": 3,
+          "source_domain": "sketch",
+          "val_acc": 0.8571428571428571,
+          "cosine_to_local": 1.0012751817703247,
+          "is_local": false
+        }
+      ],
+      "ensemble": {
+        "best_acc": 1.0,
+        "epochs_run": 21,
+        "weights": [
+          0.25003281235694885,
+          0.24993035197257996,
+          0.25001955032348633,
+          0.25001728534698486
+        ]
+      },
+      "distillation": {
+        "best_acc": 1.0,
+        "epochs_run": 24
+      }
+    },
+    {
+      "target_id": 3,
+      "target_domain": "sketch",
+      "candidate_logs": [
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 56
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 330.7809143066406
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_0_to_3",
+          "source_id": 0,
+          "source_domain": "art_painting",
+          "val_acc": 0.8571428571428571,
+          "cosine_to_local": 1.0012233257293701
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 55
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 330.7264099121094
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_1_to_3",
+          "source_id": 1,
+          "source_domain": "cartoon",
+          "val_acc": 0.8571428571428571,
+          "cosine_to_local": 1.0012245178222656
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 58
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 330.8293762207031
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_2_to_3",
+          "source_id": 2,
+          "source_domain": "photo",
+          "val_acc": 0.9047619047619048,
+          "cosine_to_local": 1.0012702941894531
+        }
+      ],
+      "local_val_acc": 1.0,
+      "selected": [
+        {
+          "name": "local_3",
+          "source_id": 3,
+          "source_domain": "sketch",
+          "val_acc": 1.0,
+          "cosine_to_local": 1.0,
+          "is_local": true
+        },
+        {
+          "name": "adapted_2_to_3",
+          "source_id": 2,
+          "source_domain": "photo",
+          "val_acc": 0.9047619047619048,
+          "cosine_to_local": 1.0012702941894531,
+          "is_local": false
+        },
+        {
+          "name": "adapted_1_to_3",
+          "source_id": 1,
+          "source_domain": "cartoon",
+          "val_acc": 0.8571428571428571,
+          "cosine_to_local": 1.0012245178222656,
+          "is_local": false
+        },
+        {
+          "name": "adapted_0_to_3",
+          "source_id": 0,
+          "source_domain": "art_painting",
+          "val_acc": 0.8571428571428571,
+          "cosine_to_local": 1.0012233257293701,
+          "is_local": false
+        }
+      ],
+      "ensemble": {
+        "best_acc": 1.0,
+        "epochs_run": 21,
+        "weights": [
+          0.24999059736728668,
+          0.24999341368675232,
+          0.2500106394290924,
+          0.2500053346157074
+        ]
+      },
+      "distillation": {
+        "best_acc": 1.0,
+        "epochs_run": 21
+      }
+    }
+  ],
+  "results": [
+    {
+      "method": "FOL",
+      "seed": 456,
+      "target_id": 0,
+      "domain": "art_painting",
+      "split": "test",
+      "match_mode": "fol",
+      "topk": 4,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.802734375,
+      "acc_fused": 0.8017578125,
+      "delta": -0.0009765625,
+      "selected_models": "local_0;adapted_3_to_0;adapted_2_to_0;adapted_1_to_0",
+      "selected_domains": "art_painting;sketch;photo;cartoon",
+      "ensemble_weights": "0.24997303;0.25002274;0.24998264;0.25002161",
+      "ft_epochs": 200,
+      "prune_epochs": 50,
+      "post_ft_epochs": 200,
+      "ensemble_epochs": 200,
+      "distill_epochs": 200,
+      "temperature": 2.0
+    },
+    {
+      "method": "FOL",
+      "seed": 456,
+      "target_id": 1,
+      "domain": "cartoon",
+      "split": "test",
+      "match_mode": "fol",
+      "topk": 4,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.8020477815699659,
+      "acc_fused": 0.8058873720136519,
+      "delta": 0.0038395904436859807,
+      "selected_models": "local_1;adapted_2_to_1;adapted_0_to_1;adapted_3_to_1",
+      "selected_domains": "cartoon;photo;art_painting;sketch",
+      "ensemble_weights": "0.25002015;0.24997629;0.24999937;0.25000420",
+      "ft_epochs": 200,
+      "prune_epochs": 50,
+      "post_ft_epochs": 200,
+      "ensemble_epochs": 200,
+      "distill_epochs": 200,
+      "temperature": 2.0
+    },
+    {
+      "method": "FOL",
+      "seed": 456,
+      "target_id": 2,
+      "domain": "photo",
+      "split": "test",
+      "match_mode": "fol",
+      "topk": 4,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.9544910179640719,
+      "acc_fused": 0.9634730538922156,
+      "delta": 0.008982035928143728,
+      "selected_models": "adapted_1_to_2;local_2;adapted_0_to_2;adapted_3_to_2",
+      "selected_domains": "cartoon;photo;art_painting;sketch",
+      "ensemble_weights": "0.25003281;0.24993035;0.25001955;0.25001729",
+      "ft_epochs": 200,
+      "prune_epochs": 50,
+      "post_ft_epochs": 200,
+      "ensemble_epochs": 200,
+      "distill_epochs": 200,
+      "temperature": 2.0
+    },
+    {
+      "method": "FOL",
+      "seed": 456,
+      "target_id": 3,
+      "domain": "sketch",
+      "split": "test",
+      "match_mode": "fol",
+      "topk": 4,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.7536268770679562,
+      "acc_fused": 0.7556630185797913,
+      "delta": 0.0020361415118351767,
+      "selected_models": "local_3;adapted_2_to_3;adapted_1_to_3;adapted_0_to_3",
+      "selected_domains": "sketch;photo;cartoon;art_painting",
+      "ensemble_weights": "0.24999060;0.24999341;0.25001064;0.25000533",
+      "ft_epochs": 200,
+      "prune_epochs": 50,
+      "post_ft_epochs": 200,
+      "ensemble_epochs": 200,
+      "distill_epochs": 200,
+      "temperature": 2.0
+    }
+  ]
+}

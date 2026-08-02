@@ -1,0 +1,976 @@
+﻿class_label,available,cka_count,profile_count,used,reason,dataset,seed,target_domain
+0,2,0,0,False,insufficient_profile_samples,domainnet,42,clipart
+1,35,4,8,True,,domainnet,42,clipart
+2,49,4,8,True,,domainnet,42,clipart
+3,40,4,8,True,,domainnet,42,clipart
+4,99,4,8,True,,domainnet,42,clipart
+5,147,4,8,True,,domainnet,42,clipart
+6,40,4,8,True,,domainnet,42,clipart
+7,69,4,8,True,,domainnet,42,clipart
+8,45,4,8,True,,domainnet,42,clipart
+9,19,4,8,True,,domainnet,42,clipart
+0,45,4,8,True,,domainnet,42,infograph
+1,27,4,8,True,,domainnet,42,infograph
+5,31,4,8,True,,domainnet,42,infograph
+6,27,4,8,True,,domainnet,42,infograph
+8,36,4,8,True,,domainnet,42,infograph
+9,74,4,8,True,,domainnet,42,infograph
+0,77,4,8,True,,domainnet,42,painting
+1,128,4,8,True,,domainnet,42,painting
+2,42,4,8,True,,domainnet,42,painting
+3,35,4,8,True,,domainnet,42,painting
+4,336,4,8,True,,domainnet,42,painting
+5,400,4,8,True,,domainnet,42,painting
+6,148,4,8,True,,domainnet,42,painting
+7,89,4,8,True,,domainnet,42,painting
+8,295,4,8,True,,domainnet,42,painting
+9,279,4,8,True,,domainnet,42,painting
+0,334,4,8,True,,domainnet,42,quickdraw
+1,334,4,8,True,,domainnet,42,quickdraw
+2,334,4,8,True,,domainnet,42,quickdraw
+3,334,4,8,True,,domainnet,42,quickdraw
+4,334,4,8,True,,domainnet,42,quickdraw
+5,334,4,8,True,,domainnet,42,quickdraw
+6,334,4,8,True,,domainnet,42,quickdraw
+7,334,4,8,True,,domainnet,42,quickdraw
+8,334,4,8,True,,domainnet,42,quickdraw
+9,334,4,8,True,,domainnet,42,quickdraw
+0,257,4,8,True,,domainnet,42,real
+1,136,4,8,True,,domainnet,42,real
+2,348,4,8,True,,domainnet,42,real
+3,420,4,8,True,,domainnet,42,real
+4,5,1,4,True,,domainnet,42,real
+5,294,4,8,True,,domainnet,42,real
+6,250,4,8,True,,domainnet,42,real
+7,216,4,8,True,,domainnet,42,real
+8,21,4,8,True,,domainnet,42,real
+9,148,4,8,True,,domainnet,42,real
+0,28,4,8,True,,domainnet,42,sketch
+1,215,4,8,True,,domainnet,42,sketch
+2,125,4,8,True,,domainnet,42,sketch
+3,64,4,8,True,,domainnet,42,sketch
+4,192,4,8,True,,domainnet,42,sketch
+5,61,4,8,True,,domainnet,42,sketch
+6,61,4,8,True,,domainnet,42,sketch
+7,46,4,8,True,,domainnet,42,sketch
+8,110,4,8,True,,domainnet,42,sketch
+9,158,4,8,True,,domainnet,42,sketch
+0,2,0,0,False,insufficient_profile_samples,domainnet,123,clipart
+1,35,4,8,True,,domainnet,123,clipart
+2,49,4,8,True,,domainnet,123,clipart
+3,40,4,8,True,,domainnet,123,clipart
+4,99,4,8,True,,domainnet,123,clipart
+5,147,4,8,True,,domainnet,123,clipart
+6,40,4,8,True,,domainnet,123,clipart
+7,69,4,8,True,,domainnet,123,clipart
+8,45,4,8,True,,domainnet,123,clipart
+9,19,4,8,True,,domainnet,123,clipart
+0,45,4,8,True,,domainnet,123,infograph
+1,27,4,8,True,,domainnet,123,infograph
+5,31,4,8,True,,domainnet,123,infograph
+6,27,4,8,True,,domainnet,123,infograph
+8,36,4,8,True,,domainnet,123,infograph
+9,74,4,8,True,,domainnet,123,infograph
+0,77,4,8,True,,domainnet,123,painting
+1,128,4,8,True,,domainnet,123,painting
+2,42,4,8,True,,domainnet,123,painting
+3,35,4,8,True,,domainnet,123,painting
+4,336,4,8,True,,domainnet,123,painting
+5,400,4,8,True,,domainnet,123,painting
+6,148,4,8,True,,domainnet,123,painting
+7,89,4,8,True,,domainnet,123,painting
+8,295,4,8,True,,domainnet,123,painting
+9,279,4,8,True,,domainnet,123,painting
+0,334,4,8,True,,domainnet,123,quickdraw
+1,334,4,8,True,,domainnet,123,quickdraw
+2,334,4,8,True,,domainnet,123,quickdraw
+3,334,4,8,True,,domainnet,123,quickdraw
+4,334,4,8,True,,domainnet,123,quickdraw
+5,334,4,8,True,,domainnet,123,quickdraw
+6,334,4,8,True,,domainnet,123,quickdraw
+7,334,4,8,True,,domainnet,123,quickdraw
+8,334,4,8,True,,domainnet,123,quickdraw
+9,334,4,8,True,,domainnet,123,quickdraw
+0,257,4,8,True,,domainnet,123,real
+1,136,4,8,True,,domainnet,123,real
+2,348,4,8,True,,domainnet,123,real
+3,420,4,8,True,,domainnet,123,real
+4,5,1,4,True,,domainnet,123,real
+5,294,4,8,True,,domainnet,123,real
+6,250,4,8,True,,domainnet,123,real
+7,216,4,8,True,,domainnet,123,real
+8,21,4,8,True,,domainnet,123,real
+9,148,4,8,True,,domainnet,123,real
+0,28,4,8,True,,domainnet,123,sketch
+1,215,4,8,True,,domainnet,123,sketch
+2,125,4,8,True,,domainnet,123,sketch
+3,64,4,8,True,,domainnet,123,sketch
+4,192,4,8,True,,domainnet,123,sketch
+5,61,4,8,True,,domainnet,123,sketch
+6,61,4,8,True,,domainnet,123,sketch
+7,46,4,8,True,,domainnet,123,sketch
+8,110,4,8,True,,domainnet,123,sketch
+9,158,4,8,True,,domainnet,123,sketch
+0,2,0,0,False,insufficient_profile_samples,domainnet,456,clipart
+1,35,4,8,True,,domainnet,456,clipart
+2,49,4,8,True,,domainnet,456,clipart
+3,40,4,8,True,,domainnet,456,clipart
+4,99,4,8,True,,domainnet,456,clipart
+5,147,4,8,True,,domainnet,456,clipart
+6,40,4,8,True,,domainnet,456,clipart
+7,69,4,8,True,,domainnet,456,clipart
+8,45,4,8,True,,domainnet,456,clipart
+9,19,4,8,True,,domainnet,456,clipart
+0,45,4,8,True,,domainnet,456,infograph
+1,27,4,8,True,,domainnet,456,infograph
+5,31,4,8,True,,domainnet,456,infograph
+6,27,4,8,True,,domainnet,456,infograph
+8,36,4,8,True,,domainnet,456,infograph
+9,74,4,8,True,,domainnet,456,infograph
+0,77,4,8,True,,domainnet,456,painting
+1,128,4,8,True,,domainnet,456,painting
+2,42,4,8,True,,domainnet,456,painting
+3,35,4,8,True,,domainnet,456,painting
+4,336,4,8,True,,domainnet,456,painting
+5,400,4,8,True,,domainnet,456,painting
+6,148,4,8,True,,domainnet,456,painting
+7,89,4,8,True,,domainnet,456,painting
+8,295,4,8,True,,domainnet,456,painting
+9,279,4,8,True,,domainnet,456,painting
+0,334,4,8,True,,domainnet,456,quickdraw
+1,334,4,8,True,,domainnet,456,quickdraw
+2,334,4,8,True,,domainnet,456,quickdraw
+3,334,4,8,True,,domainnet,456,quickdraw
+4,334,4,8,True,,domainnet,456,quickdraw
+5,334,4,8,True,,domainnet,456,quickdraw
+6,334,4,8,True,,domainnet,456,quickdraw
+7,334,4,8,True,,domainnet,456,quickdraw
+8,334,4,8,True,,domainnet,456,quickdraw
+9,334,4,8,True,,domainnet,456,quickdraw
+0,257,4,8,True,,domainnet,456,real
+1,136,4,8,True,,domainnet,456,real
+2,348,4,8,True,,domainnet,456,real
+3,420,4,8,True,,domainnet,456,real
+4,5,1,4,True,,domainnet,456,real
+5,294,4,8,True,,domainnet,456,real
+6,250,4,8,True,,domainnet,456,real
+7,216,4,8,True,,domainnet,456,real
+8,21,4,8,True,,domainnet,456,real
+9,148,4,8,True,,domainnet,456,real
+0,28,4,8,True,,domainnet,456,sketch
+1,215,4,8,True,,domainnet,456,sketch
+2,125,4,8,True,,domainnet,456,sketch
+3,64,4,8,True,,domainnet,456,sketch
+4,192,4,8,True,,domainnet,456,sketch
+5,61,4,8,True,,domainnet,456,sketch
+6,61,4,8,True,,domainnet,456,sketch
+7,46,4,8,True,,domainnet,456,sketch
+8,110,4,8,True,,domainnet,456,sketch
+9,158,4,8,True,,domainnet,456,sketch
+0,325,4,8,True,,pacs,42,art_painting
+1,213,4,8,True,,pacs,42,art_painting
+2,240,4,8,True,,pacs,42,art_painting
+3,149,4,8,True,,pacs,42,art_painting
+4,164,4,8,True,,pacs,42,art_painting
+5,249,4,8,True,,pacs,42,art_painting
+6,388,4,8,True,,pacs,42,art_painting
+0,334,4,8,True,,pacs,42,cartoon
+1,395,4,8,True,,pacs,42,cartoon
+2,295,4,8,True,,pacs,42,cartoon
+3,105,4,8,True,,pacs,42,cartoon
+4,275,4,8,True,,pacs,42,cartoon
+5,243,4,8,True,,pacs,42,cartoon
+6,348,4,8,True,,pacs,42,cartoon
+0,154,4,8,True,,pacs,42,photo
+1,165,4,8,True,,pacs,42,photo
+2,147,4,8,True,,pacs,42,photo
+3,151,4,8,True,,pacs,42,photo
+4,163,4,8,True,,pacs,42,photo
+5,235,4,8,True,,pacs,42,photo
+6,372,4,8,True,,pacs,42,photo
+0,678,4,8,True,,pacs,42,sketch
+1,649,4,8,True,,pacs,42,sketch
+2,661,4,8,True,,pacs,42,sketch
+3,531,4,8,True,,pacs,42,sketch
+4,718,4,8,True,,pacs,42,sketch
+5,55,4,8,True,,pacs,42,sketch
+6,127,4,8,True,,pacs,42,sketch
+0,325,4,8,True,,pacs,123,art_painting
+1,213,4,8,True,,pacs,123,art_painting
+2,240,4,8,True,,pacs,123,art_painting
+3,149,4,8,True,,pacs,123,art_painting
+4,164,4,8,True,,pacs,123,art_painting
+5,249,4,8,True,,pacs,123,art_painting
+6,388,4,8,True,,pacs,123,art_painting
+0,334,4,8,True,,pacs,123,cartoon
+1,395,4,8,True,,pacs,123,cartoon
+2,295,4,8,True,,pacs,123,cartoon
+3,105,4,8,True,,pacs,123,cartoon
+4,275,4,8,True,,pacs,123,cartoon
+5,243,4,8,True,,pacs,123,cartoon
+6,348,4,8,True,,pacs,123,cartoon
+0,154,4,8,True,,pacs,123,photo
+1,165,4,8,True,,pacs,123,photo
+2,147,4,8,True,,pacs,123,photo
+3,151,4,8,True,,pacs,123,photo
+4,163,4,8,True,,pacs,123,photo
+5,235,4,8,True,,pacs,123,photo
+6,372,4,8,True,,pacs,123,photo
+0,678,4,8,True,,pacs,123,sketch
+1,649,4,8,True,,pacs,123,sketch
+2,661,4,8,True,,pacs,123,sketch
+3,531,4,8,True,,pacs,123,sketch
+4,718,4,8,True,,pacs,123,sketch
+5,55,4,8,True,,pacs,123,sketch
+6,127,4,8,True,,pacs,123,sketch
+0,325,4,8,True,,pacs,456,art_painting
+1,213,4,8,True,,pacs,456,art_painting
+2,240,4,8,True,,pacs,456,art_painting
+3,149,4,8,True,,pacs,456,art_painting
+4,164,4,8,True,,pacs,456,art_painting
+5,249,4,8,True,,pacs,456,art_painting
+6,388,4,8,True,,pacs,456,art_painting
+0,334,4,8,True,,pacs,456,cartoon
+1,395,4,8,True,,pacs,456,cartoon
+2,295,4,8,True,,pacs,456,cartoon
+3,105,4,8,True,,pacs,456,cartoon
+4,275,4,8,True,,pacs,456,cartoon
+5,243,4,8,True,,pacs,456,cartoon
+6,348,4,8,True,,pacs,456,cartoon
+0,154,4,8,True,,pacs,456,photo
+1,165,4,8,True,,pacs,456,photo
+2,147,4,8,True,,pacs,456,photo
+3,151,4,8,True,,pacs,456,photo
+4,163,4,8,True,,pacs,456,photo
+5,235,4,8,True,,pacs,456,photo
+6,372,4,8,True,,pacs,456,photo
+0,678,4,8,True,,pacs,456,sketch
+1,649,4,8,True,,pacs,456,sketch
+2,661,4,8,True,,pacs,456,sketch
+3,531,4,8,True,,pacs,456,sketch
+4,718,4,8,True,,pacs,456,sketch
+5,55,4,8,True,,pacs,456,sketch
+6,127,4,8,True,,pacs,456,sketch
+0,43,4,8,True,,officehome,42,Art
+1,17,4,8,True,,officehome,42,Art
+2,6,2,4,True,,officehome,42,Art
+3,16,4,8,True,,officehome,42,Art
+4,44,4,8,True,,officehome,42,Art
+5,63,4,8,True,,officehome,42,Art
+6,16,4,8,True,,officehome,42,Art
+7,10,4,6,True,,officehome,42,Art
+9,45,4,8,True,,officehome,42,Art
+10,39,4,8,True,,officehome,42,Art
+11,4,0,4,True,,officehome,42,Art
+12,19,4,8,True,,officehome,42,Art
+13,16,4,8,True,,officehome,42,Art
+14,16,4,8,True,,officehome,42,Art
+15,2,0,0,False,insufficient_profile_samples,officehome,42,Art
+18,1,0,0,False,insufficient_profile_samples,officehome,42,Art
+19,20,4,8,True,,officehome,42,Art
+20,2,0,0,False,insufficient_profile_samples,officehome,42,Art
+21,21,4,8,True,,officehome,42,Art
+22,56,4,8,True,,officehome,42,Art
+24,21,4,8,True,,officehome,42,Art
+25,16,4,8,True,,officehome,42,Art
+26,16,4,8,True,,officehome,42,Art
+27,47,4,8,True,,officehome,42,Art
+28,21,4,8,True,,officehome,42,Art
+30,41,4,8,True,,officehome,42,Art
+31,23,4,8,True,,officehome,42,Art
+32,25,4,8,True,,officehome,42,Art
+34,18,4,8,True,,officehome,42,Art
+35,10,4,6,True,,officehome,42,Art
+37,23,4,8,True,,officehome,42,Art
+38,1,0,0,False,insufficient_profile_samples,officehome,42,Art
+43,5,1,4,True,,officehome,42,Art
+46,3,0,0,False,insufficient_profile_samples,officehome,42,Art
+47,22,4,8,True,,officehome,42,Art
+48,23,4,8,True,,officehome,42,Art
+51,8,4,4,True,,officehome,42,Art
+52,18,4,8,True,,officehome,42,Art
+53,17,4,8,True,,officehome,42,Art
+54,21,4,8,True,,officehome,42,Art
+55,16,4,8,True,,officehome,42,Art
+57,21,4,8,True,,officehome,42,Art
+58,16,4,8,True,,officehome,42,Art
+60,19,4,8,True,,officehome,42,Art
+61,18,4,8,True,,officehome,42,Art
+63,1,0,0,False,insufficient_profile_samples,officehome,42,Art
+0,32,4,8,True,,officehome,42,Clipart
+1,29,4,8,True,,officehome,42,Clipart
+2,35,4,8,True,,officehome,42,Clipart
+3,63,4,8,True,,officehome,42,Clipart
+4,63,4,8,True,,officehome,42,Clipart
+5,63,4,8,True,,officehome,42,Clipart
+6,42,4,8,True,,officehome,42,Clipart
+7,21,4,8,True,,officehome,42,Clipart
+8,46,4,8,True,,officehome,42,Clipart
+9,63,4,8,True,,officehome,42,Clipart
+10,63,4,8,True,,officehome,42,Clipart
+11,16,4,8,True,,officehome,42,Clipart
+12,63,4,8,True,,officehome,42,Clipart
+13,35,4,8,True,,officehome,42,Clipart
+14,18,4,8,True,,officehome,42,Clipart
+15,17,4,8,True,,officehome,42,Clipart
+16,23,4,8,True,,officehome,42,Clipart
+17,16,4,8,True,,officehome,42,Clipart
+18,17,4,8,True,,officehome,42,Clipart
+19,24,4,8,True,,officehome,42,Clipart
+20,16,4,8,True,,officehome,42,Clipart
+21,16,4,8,True,,officehome,42,Clipart
+22,63,4,8,True,,officehome,42,Clipart
+23,63,4,8,True,,officehome,42,Clipart
+24,33,4,8,True,,officehome,42,Clipart
+25,26,4,8,True,,officehome,42,Clipart
+26,63,4,8,True,,officehome,42,Clipart
+27,39,4,8,True,,officehome,42,Clipart
+28,16,4,8,True,,officehome,42,Clipart
+29,63,4,8,True,,officehome,42,Clipart
+30,26,4,8,True,,officehome,42,Clipart
+31,16,4,8,True,,officehome,42,Clipart
+32,63,4,8,True,,officehome,42,Clipart
+33,41,4,8,True,,officehome,42,Clipart
+34,63,4,8,True,,officehome,42,Clipart
+35,16,4,8,True,,officehome,42,Clipart
+36,45,4,8,True,,officehome,42,Clipart
+37,63,4,8,True,,officehome,42,Clipart
+38,51,4,8,True,,officehome,42,Clipart
+39,16,4,8,True,,officehome,42,Clipart
+40,25,4,8,True,,officehome,42,Clipart
+41,16,4,8,True,,officehome,42,Clipart
+42,63,4,8,True,,officehome,42,Clipart
+43,63,4,8,True,,officehome,42,Clipart
+44,17,4,8,True,,officehome,42,Clipart
+45,54,4,8,True,,officehome,42,Clipart
+46,16,4,8,True,,officehome,42,Clipart
+47,21,4,8,True,,officehome,42,Clipart
+48,16,4,8,True,,officehome,42,Clipart
+49,38,4,8,True,,officehome,42,Clipart
+50,63,4,8,True,,officehome,42,Clipart
+51,44,4,8,True,,officehome,42,Clipart
+52,18,4,8,True,,officehome,42,Clipart
+53,18,4,8,True,,officehome,42,Clipart
+54,18,4,8,True,,officehome,42,Clipart
+55,33,4,8,True,,officehome,42,Clipart
+56,56,4,8,True,,officehome,42,Clipart
+57,32,4,8,True,,officehome,42,Clipart
+58,63,4,8,True,,officehome,42,Clipart
+59,48,4,8,True,,officehome,42,Clipart
+60,63,4,8,True,,officehome,42,Clipart
+61,15,4,8,True,,officehome,42,Clipart
+62,63,4,8,True,,officehome,42,Clipart
+63,26,4,8,True,,officehome,42,Clipart
+64,16,4,8,True,,officehome,42,Clipart
+0,47,4,8,True,,officehome,42,Product
+1,63,4,8,True,,officehome,42,Product
+2,34,4,8,True,,officehome,42,Product
+3,18,4,8,True,,officehome,42,Product
+4,19,4,8,True,,officehome,42,Product
+5,34,4,8,True,,officehome,42,Product
+6,22,4,8,True,,officehome,42,Product
+7,49,4,8,True,,officehome,42,Product
+8,49,4,8,True,,officehome,42,Product
+9,29,4,8,True,,officehome,42,Product
+10,63,4,8,True,,officehome,42,Product
+11,36,4,8,True,,officehome,42,Product
+12,61,4,8,True,,officehome,42,Product
+13,54,4,8,True,,officehome,42,Product
+14,44,4,8,True,,officehome,42,Product
+15,50,4,8,True,,officehome,42,Product
+16,38,4,8,True,,officehome,42,Product
+17,17,4,8,True,,officehome,42,Product
+18,38,4,8,True,,officehome,42,Product
+19,30,4,8,True,,officehome,42,Product
+20,41,4,8,True,,officehome,42,Product
+21,63,4,8,True,,officehome,42,Product
+22,57,4,8,True,,officehome,42,Product
+23,56,4,8,True,,officehome,42,Product
+24,17,4,8,True,,officehome,42,Product
+25,38,4,8,True,,officehome,42,Product
+26,30,4,8,True,,officehome,42,Product
+27,56,4,8,True,,officehome,42,Product
+28,42,4,8,True,,officehome,42,Product
+29,63,4,8,True,,officehome,42,Product
+30,17,4,8,True,,officehome,42,Product
+31,27,4,8,True,,officehome,42,Product
+32,63,4,8,True,,officehome,42,Product
+33,29,4,8,True,,officehome,42,Product
+34,62,4,8,True,,officehome,42,Product
+35,42,4,8,True,,officehome,42,Product
+36,61,4,8,True,,officehome,42,Product
+37,17,4,8,True,,officehome,42,Product
+38,58,4,8,True,,officehome,42,Product
+39,38,4,8,True,,officehome,42,Product
+40,40,4,8,True,,officehome,42,Product
+41,22,4,8,True,,officehome,42,Product
+42,32,4,8,True,,officehome,42,Product
+43,16,4,8,True,,officehome,42,Product
+44,15,4,8,True,,officehome,42,Product
+45,63,4,8,True,,officehome,42,Product
+46,18,4,8,True,,officehome,42,Product
+47,18,4,8,True,,officehome,42,Product
+48,31,4,8,True,,officehome,42,Product
+49,30,4,8,True,,officehome,42,Product
+50,63,4,8,True,,officehome,42,Product
+51,16,4,8,True,,officehome,42,Product
+52,23,4,8,True,,officehome,42,Product
+53,21,4,8,True,,officehome,42,Product
+54,63,4,8,True,,officehome,42,Product
+55,18,4,8,True,,officehome,42,Product
+56,63,4,8,True,,officehome,42,Product
+57,22,4,8,True,,officehome,42,Product
+58,45,4,8,True,,officehome,42,Product
+59,32,4,8,True,,officehome,42,Product
+60,30,4,8,True,,officehome,42,Product
+61,18,4,8,True,,officehome,42,Product
+62,20,4,8,True,,officehome,42,Product
+63,58,4,8,True,,officehome,42,Product
+64,62,4,8,True,,officehome,42,Product
+0,53,4,8,True,,officehome,42,Real World
+1,63,4,8,True,,officehome,42,Real World
+2,35,4,8,True,,officehome,42,Real World
+3,50,4,8,True,,officehome,42,Real World
+4,63,4,8,True,,officehome,42,Real World
+5,46,4,8,True,,officehome,42,Real World
+6,48,4,8,True,,officehome,42,Real World
+7,42,4,8,True,,officehome,42,Real World
+8,38,4,8,True,,officehome,42,Real World
+9,63,4,8,True,,officehome,42,Real World
+10,61,4,8,True,,officehome,42,Real World
+11,36,4,8,True,,officehome,42,Real World
+12,35,4,8,True,,officehome,42,Real World
+13,45,4,8,True,,officehome,42,Real World
+14,42,4,8,True,,officehome,42,Real World
+15,34,4,8,True,,officehome,42,Real World
+16,25,4,8,True,,officehome,42,Real World
+17,18,4,8,True,,officehome,42,Real World
+18,49,4,8,True,,officehome,42,Real World
+19,32,4,8,True,,officehome,42,Real World
+20,30,4,8,True,,officehome,42,Real World
+21,52,4,8,True,,officehome,42,Real World
+22,44,4,8,True,,officehome,42,Real World
+23,30,4,8,True,,officehome,42,Real World
+24,13,4,8,True,,officehome,42,Real World
+25,32,4,8,True,,officehome,42,Real World
+26,26,4,8,True,,officehome,42,Real World
+27,32,4,8,True,,officehome,42,Real World
+28,42,4,8,True,,officehome,42,Real World
+29,44,4,8,True,,officehome,42,Real World
+30,50,4,8,True,,officehome,42,Real World
+31,46,4,8,True,,officehome,42,Real World
+32,38,4,8,True,,officehome,42,Real World
+33,3,0,0,False,insufficient_profile_samples,officehome,42,Real World
+34,41,4,8,True,,officehome,42,Real World
+35,21,4,8,True,,officehome,42,Real World
+36,32,4,8,True,,officehome,42,Real World
+37,30,4,8,True,,officehome,42,Real World
+38,38,4,8,True,,officehome,42,Real World
+39,35,4,8,True,,officehome,42,Real World
+40,8,4,4,True,,officehome,42,Real World
+41,38,4,8,True,,officehome,42,Real World
+42,36,4,8,True,,officehome,42,Real World
+43,31,4,8,True,,officehome,42,Real World
+44,38,4,8,True,,officehome,42,Real World
+45,26,4,8,True,,officehome,42,Real World
+46,26,4,8,True,,officehome,42,Real World
+47,37,4,8,True,,officehome,42,Real World
+48,44,4,8,True,,officehome,42,Real World
+49,17,4,8,True,,officehome,42,Real World
+50,46,4,8,True,,officehome,42,Real World
+51,25,4,8,True,,officehome,42,Real World
+52,37,4,8,True,,officehome,42,Real World
+53,46,4,8,True,,officehome,42,Real World
+54,54,4,8,True,,officehome,42,Real World
+55,34,4,8,True,,officehome,42,Real World
+56,49,4,8,True,,officehome,42,Real World
+57,27,4,8,True,,officehome,42,Real World
+58,26,4,8,True,,officehome,42,Real World
+59,31,4,8,True,,officehome,42,Real World
+60,50,4,8,True,,officehome,42,Real World
+61,52,4,8,True,,officehome,42,Real World
+62,38,4,8,True,,officehome,42,Real World
+63,49,4,8,True,,officehome,42,Real World
+64,23,4,8,True,,officehome,42,Real World
+0,43,4,8,True,,officehome,123,Art
+1,17,4,8,True,,officehome,123,Art
+2,6,2,4,True,,officehome,123,Art
+3,16,4,8,True,,officehome,123,Art
+4,44,4,8,True,,officehome,123,Art
+5,63,4,8,True,,officehome,123,Art
+6,16,4,8,True,,officehome,123,Art
+7,10,4,6,True,,officehome,123,Art
+9,45,4,8,True,,officehome,123,Art
+10,39,4,8,True,,officehome,123,Art
+11,4,0,4,True,,officehome,123,Art
+12,19,4,8,True,,officehome,123,Art
+13,16,4,8,True,,officehome,123,Art
+14,16,4,8,True,,officehome,123,Art
+15,2,0,0,False,insufficient_profile_samples,officehome,123,Art
+18,1,0,0,False,insufficient_profile_samples,officehome,123,Art
+19,20,4,8,True,,officehome,123,Art
+20,2,0,0,False,insufficient_profile_samples,officehome,123,Art
+21,21,4,8,True,,officehome,123,Art
+22,56,4,8,True,,officehome,123,Art
+24,21,4,8,True,,officehome,123,Art
+25,16,4,8,True,,officehome,123,Art
+26,16,4,8,True,,officehome,123,Art
+27,47,4,8,True,,officehome,123,Art
+28,21,4,8,True,,officehome,123,Art
+30,41,4,8,True,,officehome,123,Art
+31,23,4,8,True,,officehome,123,Art
+32,25,4,8,True,,officehome,123,Art
+34,18,4,8,True,,officehome,123,Art
+35,10,4,6,True,,officehome,123,Art
+37,23,4,8,True,,officehome,123,Art
+38,1,0,0,False,insufficient_profile_samples,officehome,123,Art
+43,5,1,4,True,,officehome,123,Art
+46,3,0,0,False,insufficient_profile_samples,officehome,123,Art
+47,22,4,8,True,,officehome,123,Art
+48,23,4,8,True,,officehome,123,Art
+51,8,4,4,True,,officehome,123,Art
+52,18,4,8,True,,officehome,123,Art
+53,17,4,8,True,,officehome,123,Art
+54,21,4,8,True,,officehome,123,Art
+55,16,4,8,True,,officehome,123,Art
+57,21,4,8,True,,officehome,123,Art
+58,16,4,8,True,,officehome,123,Art
+60,19,4,8,True,,officehome,123,Art
+61,18,4,8,True,,officehome,123,Art
+63,1,0,0,False,insufficient_profile_samples,officehome,123,Art
+0,32,4,8,True,,officehome,123,Clipart
+1,29,4,8,True,,officehome,123,Clipart
+2,35,4,8,True,,officehome,123,Clipart
+3,63,4,8,True,,officehome,123,Clipart
+4,63,4,8,True,,officehome,123,Clipart
+5,63,4,8,True,,officehome,123,Clipart
+6,42,4,8,True,,officehome,123,Clipart
+7,21,4,8,True,,officehome,123,Clipart
+8,46,4,8,True,,officehome,123,Clipart
+9,63,4,8,True,,officehome,123,Clipart
+10,63,4,8,True,,officehome,123,Clipart
+11,16,4,8,True,,officehome,123,Clipart
+12,63,4,8,True,,officehome,123,Clipart
+13,35,4,8,True,,officehome,123,Clipart
+14,18,4,8,True,,officehome,123,Clipart
+15,17,4,8,True,,officehome,123,Clipart
+16,23,4,8,True,,officehome,123,Clipart
+17,16,4,8,True,,officehome,123,Clipart
+18,17,4,8,True,,officehome,123,Clipart
+19,24,4,8,True,,officehome,123,Clipart
+20,16,4,8,True,,officehome,123,Clipart
+21,16,4,8,True,,officehome,123,Clipart
+22,63,4,8,True,,officehome,123,Clipart
+23,63,4,8,True,,officehome,123,Clipart
+24,33,4,8,True,,officehome,123,Clipart
+25,26,4,8,True,,officehome,123,Clipart
+26,63,4,8,True,,officehome,123,Clipart
+27,39,4,8,True,,officehome,123,Clipart
+28,16,4,8,True,,officehome,123,Clipart
+29,63,4,8,True,,officehome,123,Clipart
+30,26,4,8,True,,officehome,123,Clipart
+31,16,4,8,True,,officehome,123,Clipart
+32,63,4,8,True,,officehome,123,Clipart
+33,41,4,8,True,,officehome,123,Clipart
+34,63,4,8,True,,officehome,123,Clipart
+35,16,4,8,True,,officehome,123,Clipart
+36,45,4,8,True,,officehome,123,Clipart
+37,63,4,8,True,,officehome,123,Clipart
+38,51,4,8,True,,officehome,123,Clipart
+39,16,4,8,True,,officehome,123,Clipart
+40,25,4,8,True,,officehome,123,Clipart
+41,16,4,8,True,,officehome,123,Clipart
+42,63,4,8,True,,officehome,123,Clipart
+43,63,4,8,True,,officehome,123,Clipart
+44,17,4,8,True,,officehome,123,Clipart
+45,54,4,8,True,,officehome,123,Clipart
+46,16,4,8,True,,officehome,123,Clipart
+47,21,4,8,True,,officehome,123,Clipart
+48,16,4,8,True,,officehome,123,Clipart
+49,38,4,8,True,,officehome,123,Clipart
+50,63,4,8,True,,officehome,123,Clipart
+51,44,4,8,True,,officehome,123,Clipart
+52,18,4,8,True,,officehome,123,Clipart
+53,18,4,8,True,,officehome,123,Clipart
+54,18,4,8,True,,officehome,123,Clipart
+55,33,4,8,True,,officehome,123,Clipart
+56,56,4,8,True,,officehome,123,Clipart
+57,32,4,8,True,,officehome,123,Clipart
+58,63,4,8,True,,officehome,123,Clipart
+59,48,4,8,True,,officehome,123,Clipart
+60,63,4,8,True,,officehome,123,Clipart
+61,15,4,8,True,,officehome,123,Clipart
+62,63,4,8,True,,officehome,123,Clipart
+63,26,4,8,True,,officehome,123,Clipart
+64,16,4,8,True,,officehome,123,Clipart
+0,47,4,8,True,,officehome,123,Product
+1,63,4,8,True,,officehome,123,Product
+2,34,4,8,True,,officehome,123,Product
+3,18,4,8,True,,officehome,123,Product
+4,19,4,8,True,,officehome,123,Product
+5,34,4,8,True,,officehome,123,Product
+6,22,4,8,True,,officehome,123,Product
+7,49,4,8,True,,officehome,123,Product
+8,49,4,8,True,,officehome,123,Product
+9,29,4,8,True,,officehome,123,Product
+10,63,4,8,True,,officehome,123,Product
+11,36,4,8,True,,officehome,123,Product
+12,61,4,8,True,,officehome,123,Product
+13,54,4,8,True,,officehome,123,Product
+14,44,4,8,True,,officehome,123,Product
+15,50,4,8,True,,officehome,123,Product
+16,38,4,8,True,,officehome,123,Product
+17,17,4,8,True,,officehome,123,Product
+18,38,4,8,True,,officehome,123,Product
+19,30,4,8,True,,officehome,123,Product
+20,41,4,8,True,,officehome,123,Product
+21,63,4,8,True,,officehome,123,Product
+22,57,4,8,True,,officehome,123,Product
+23,56,4,8,True,,officehome,123,Product
+24,17,4,8,True,,officehome,123,Product
+25,38,4,8,True,,officehome,123,Product
+26,30,4,8,True,,officehome,123,Product
+27,56,4,8,True,,officehome,123,Product
+28,42,4,8,True,,officehome,123,Product
+29,63,4,8,True,,officehome,123,Product
+30,17,4,8,True,,officehome,123,Product
+31,27,4,8,True,,officehome,123,Product
+32,63,4,8,True,,officehome,123,Product
+33,29,4,8,True,,officehome,123,Product
+34,62,4,8,True,,officehome,123,Product
+35,42,4,8,True,,officehome,123,Product
+36,61,4,8,True,,officehome,123,Product
+37,17,4,8,True,,officehome,123,Product
+38,58,4,8,True,,officehome,123,Product
+39,38,4,8,True,,officehome,123,Product
+40,40,4,8,True,,officehome,123,Product
+41,22,4,8,True,,officehome,123,Product
+42,32,4,8,True,,officehome,123,Product
+43,16,4,8,True,,officehome,123,Product
+44,15,4,8,True,,officehome,123,Product
+45,63,4,8,True,,officehome,123,Product
+46,18,4,8,True,,officehome,123,Product
+47,18,4,8,True,,officehome,123,Product
+48,31,4,8,True,,officehome,123,Product
+49,30,4,8,True,,officehome,123,Product
+50,63,4,8,True,,officehome,123,Product
+51,16,4,8,True,,officehome,123,Product
+52,23,4,8,True,,officehome,123,Product
+53,21,4,8,True,,officehome,123,Product
+54,63,4,8,True,,officehome,123,Product
+55,18,4,8,True,,officehome,123,Product
+56,63,4,8,True,,officehome,123,Product
+57,22,4,8,True,,officehome,123,Product
+58,45,4,8,True,,officehome,123,Product
+59,32,4,8,True,,officehome,123,Product
+60,30,4,8,True,,officehome,123,Product
+61,18,4,8,True,,officehome,123,Product
+62,20,4,8,True,,officehome,123,Product
+63,58,4,8,True,,officehome,123,Product
+64,62,4,8,True,,officehome,123,Product
+0,53,4,8,True,,officehome,123,Real World
+1,63,4,8,True,,officehome,123,Real World
+2,35,4,8,True,,officehome,123,Real World
+3,50,4,8,True,,officehome,123,Real World
+4,63,4,8,True,,officehome,123,Real World
+5,46,4,8,True,,officehome,123,Real World
+6,48,4,8,True,,officehome,123,Real World
+7,42,4,8,True,,officehome,123,Real World
+8,38,4,8,True,,officehome,123,Real World
+9,63,4,8,True,,officehome,123,Real World
+10,61,4,8,True,,officehome,123,Real World
+11,36,4,8,True,,officehome,123,Real World
+12,35,4,8,True,,officehome,123,Real World
+13,45,4,8,True,,officehome,123,Real World
+14,42,4,8,True,,officehome,123,Real World
+15,34,4,8,True,,officehome,123,Real World
+16,25,4,8,True,,officehome,123,Real World
+17,18,4,8,True,,officehome,123,Real World
+18,49,4,8,True,,officehome,123,Real World
+19,32,4,8,True,,officehome,123,Real World
+20,30,4,8,True,,officehome,123,Real World
+21,52,4,8,True,,officehome,123,Real World
+22,44,4,8,True,,officehome,123,Real World
+23,30,4,8,True,,officehome,123,Real World
+24,13,4,8,True,,officehome,123,Real World
+25,32,4,8,True,,officehome,123,Real World
+26,26,4,8,True,,officehome,123,Real World
+27,32,4,8,True,,officehome,123,Real World
+28,42,4,8,True,,officehome,123,Real World
+29,44,4,8,True,,officehome,123,Real World
+30,50,4,8,True,,officehome,123,Real World
+31,46,4,8,True,,officehome,123,Real World
+32,38,4,8,True,,officehome,123,Real World
+33,3,0,0,False,insufficient_profile_samples,officehome,123,Real World
+34,41,4,8,True,,officehome,123,Real World
+35,21,4,8,True,,officehome,123,Real World
+36,32,4,8,True,,officehome,123,Real World
+37,30,4,8,True,,officehome,123,Real World
+38,38,4,8,True,,officehome,123,Real World
+39,35,4,8,True,,officehome,123,Real World
+40,8,4,4,True,,officehome,123,Real World
+41,38,4,8,True,,officehome,123,Real World
+42,36,4,8,True,,officehome,123,Real World
+43,31,4,8,True,,officehome,123,Real World
+44,38,4,8,True,,officehome,123,Real World
+45,26,4,8,True,,officehome,123,Real World
+46,26,4,8,True,,officehome,123,Real World
+47,37,4,8,True,,officehome,123,Real World
+48,44,4,8,True,,officehome,123,Real World
+49,17,4,8,True,,officehome,123,Real World
+50,46,4,8,True,,officehome,123,Real World
+51,25,4,8,True,,officehome,123,Real World
+52,37,4,8,True,,officehome,123,Real World
+53,46,4,8,True,,officehome,123,Real World
+54,54,4,8,True,,officehome,123,Real World
+55,34,4,8,True,,officehome,123,Real World
+56,49,4,8,True,,officehome,123,Real World
+57,27,4,8,True,,officehome,123,Real World
+58,26,4,8,True,,officehome,123,Real World
+59,31,4,8,True,,officehome,123,Real World
+60,50,4,8,True,,officehome,123,Real World
+61,52,4,8,True,,officehome,123,Real World
+62,38,4,8,True,,officehome,123,Real World
+63,49,4,8,True,,officehome,123,Real World
+64,23,4,8,True,,officehome,123,Real World
+0,43,4,8,True,,officehome,456,Art
+1,17,4,8,True,,officehome,456,Art
+2,6,2,4,True,,officehome,456,Art
+3,16,4,8,True,,officehome,456,Art
+4,44,4,8,True,,officehome,456,Art
+5,63,4,8,True,,officehome,456,Art
+6,16,4,8,True,,officehome,456,Art
+7,10,4,6,True,,officehome,456,Art
+9,45,4,8,True,,officehome,456,Art
+10,39,4,8,True,,officehome,456,Art
+11,4,0,4,True,,officehome,456,Art
+12,19,4,8,True,,officehome,456,Art
+13,16,4,8,True,,officehome,456,Art
+14,16,4,8,True,,officehome,456,Art
+15,2,0,0,False,insufficient_profile_samples,officehome,456,Art
+18,1,0,0,False,insufficient_profile_samples,officehome,456,Art
+19,20,4,8,True,,officehome,456,Art
+20,2,0,0,False,insufficient_profile_samples,officehome,456,Art
+21,21,4,8,True,,officehome,456,Art
+22,56,4,8,True,,officehome,456,Art
+24,21,4,8,True,,officehome,456,Art
+25,16,4,8,True,,officehome,456,Art
+26,16,4,8,True,,officehome,456,Art
+27,47,4,8,True,,officehome,456,Art
+28,21,4,8,True,,officehome,456,Art
+30,41,4,8,True,,officehome,456,Art
+31,23,4,8,True,,officehome,456,Art
+32,25,4,8,True,,officehome,456,Art
+34,18,4,8,True,,officehome,456,Art
+35,10,4,6,True,,officehome,456,Art
+37,23,4,8,True,,officehome,456,Art
+38,1,0,0,False,insufficient_profile_samples,officehome,456,Art
+43,5,1,4,True,,officehome,456,Art
+46,3,0,0,False,insufficient_profile_samples,officehome,456,Art
+47,22,4,8,True,,officehome,456,Art
+48,23,4,8,True,,officehome,456,Art
+51,8,4,4,True,,officehome,456,Art
+52,18,4,8,True,,officehome,456,Art
+53,17,4,8,True,,officehome,456,Art
+54,21,4,8,True,,officehome,456,Art
+55,16,4,8,True,,officehome,456,Art
+57,21,4,8,True,,officehome,456,Art
+58,16,4,8,True,,officehome,456,Art
+60,19,4,8,True,,officehome,456,Art
+61,18,4,8,True,,officehome,456,Art
+63,1,0,0,False,insufficient_profile_samples,officehome,456,Art
+0,32,4,8,True,,officehome,456,Clipart
+1,29,4,8,True,,officehome,456,Clipart
+2,35,4,8,True,,officehome,456,Clipart
+3,63,4,8,True,,officehome,456,Clipart
+4,63,4,8,True,,officehome,456,Clipart
+5,63,4,8,True,,officehome,456,Clipart
+6,42,4,8,True,,officehome,456,Clipart
+7,21,4,8,True,,officehome,456,Clipart
+8,46,4,8,True,,officehome,456,Clipart
+9,63,4,8,True,,officehome,456,Clipart
+10,63,4,8,True,,officehome,456,Clipart
+11,16,4,8,True,,officehome,456,Clipart
+12,63,4,8,True,,officehome,456,Clipart
+13,35,4,8,True,,officehome,456,Clipart
+14,18,4,8,True,,officehome,456,Clipart
+15,17,4,8,True,,officehome,456,Clipart
+16,23,4,8,True,,officehome,456,Clipart
+17,16,4,8,True,,officehome,456,Clipart
+18,17,4,8,True,,officehome,456,Clipart
+19,24,4,8,True,,officehome,456,Clipart
+20,16,4,8,True,,officehome,456,Clipart
+21,16,4,8,True,,officehome,456,Clipart
+22,63,4,8,True,,officehome,456,Clipart
+23,63,4,8,True,,officehome,456,Clipart
+24,33,4,8,True,,officehome,456,Clipart
+25,26,4,8,True,,officehome,456,Clipart
+26,63,4,8,True,,officehome,456,Clipart
+27,39,4,8,True,,officehome,456,Clipart
+28,16,4,8,True,,officehome,456,Clipart
+29,63,4,8,True,,officehome,456,Clipart
+30,26,4,8,True,,officehome,456,Clipart
+31,16,4,8,True,,officehome,456,Clipart
+32,63,4,8,True,,officehome,456,Clipart
+33,41,4,8,True,,officehome,456,Clipart
+34,63,4,8,True,,officehome,456,Clipart
+35,16,4,8,True,,officehome,456,Clipart
+36,45,4,8,True,,officehome,456,Clipart
+37,63,4,8,True,,officehome,456,Clipart
+38,51,4,8,True,,officehome,456,Clipart
+39,16,4,8,True,,officehome,456,Clipart
+40,25,4,8,True,,officehome,456,Clipart
+41,16,4,8,True,,officehome,456,Clipart
+42,63,4,8,True,,officehome,456,Clipart
+43,63,4,8,True,,officehome,456,Clipart
+44,17,4,8,True,,officehome,456,Clipart
+45,54,4,8,True,,officehome,456,Clipart
+46,16,4,8,True,,officehome,456,Clipart
+47,21,4,8,True,,officehome,456,Clipart
+48,16,4,8,True,,officehome,456,Clipart
+49,38,4,8,True,,officehome,456,Clipart
+50,63,4,8,True,,officehome,456,Clipart
+51,44,4,8,True,,officehome,456,Clipart
+52,18,4,8,True,,officehome,456,Clipart
+53,18,4,8,True,,officehome,456,Clipart
+54,18,4,8,True,,officehome,456,Clipart
+55,33,4,8,True,,officehome,456,Clipart
+56,56,4,8,True,,officehome,456,Clipart
+57,32,4,8,True,,officehome,456,Clipart
+58,63,4,8,True,,officehome,456,Clipart
+59,48,4,8,True,,officehome,456,Clipart
+60,63,4,8,True,,officehome,456,Clipart
+61,15,4,8,True,,officehome,456,Clipart
+62,63,4,8,True,,officehome,456,Clipart
+63,26,4,8,True,,officehome,456,Clipart
+64,16,4,8,True,,officehome,456,Clipart
+0,47,4,8,True,,officehome,456,Product
+1,63,4,8,True,,officehome,456,Product
+2,34,4,8,True,,officehome,456,Product
+3,18,4,8,True,,officehome,456,Product
+4,19,4,8,True,,officehome,456,Product
+5,34,4,8,True,,officehome,456,Product
+6,22,4,8,True,,officehome,456,Product
+7,49,4,8,True,,officehome,456,Product
+8,49,4,8,True,,officehome,456,Product
+9,29,4,8,True,,officehome,456,Product
+10,63,4,8,True,,officehome,456,Product
+11,36,4,8,True,,officehome,456,Product
+12,61,4,8,True,,officehome,456,Product
+13,54,4,8,True,,officehome,456,Product
+14,44,4,8,True,,officehome,456,Product
+15,50,4,8,True,,officehome,456,Product
+16,38,4,8,True,,officehome,456,Product
+17,17,4,8,True,,officehome,456,Product
+18,38,4,8,True,,officehome,456,Product
+19,30,4,8,True,,officehome,456,Product
+20,41,4,8,True,,officehome,456,Product
+21,63,4,8,True,,officehome,456,Product
+22,57,4,8,True,,officehome,456,Product
+23,56,4,8,True,,officehome,456,Product
+24,17,4,8,True,,officehome,456,Product
+25,38,4,8,True,,officehome,456,Product
+26,30,4,8,True,,officehome,456,Product
+27,56,4,8,True,,officehome,456,Product
+28,42,4,8,True,,officehome,456,Product
+29,63,4,8,True,,officehome,456,Product
+30,17,4,8,True,,officehome,456,Product
+31,27,4,8,True,,officehome,456,Product
+32,63,4,8,True,,officehome,456,Product
+33,29,4,8,True,,officehome,456,Product
+34,62,4,8,True,,officehome,456,Product
+35,42,4,8,True,,officehome,456,Product
+36,61,4,8,True,,officehome,456,Product
+37,17,4,8,True,,officehome,456,Product
+38,58,4,8,True,,officehome,456,Product
+39,38,4,8,True,,officehome,456,Product
+40,40,4,8,True,,officehome,456,Product
+41,22,4,8,True,,officehome,456,Product
+42,32,4,8,True,,officehome,456,Product
+43,16,4,8,True,,officehome,456,Product
+44,15,4,8,True,,officehome,456,Product
+45,63,4,8,True,,officehome,456,Product
+46,18,4,8,True,,officehome,456,Product
+47,18,4,8,True,,officehome,456,Product
+48,31,4,8,True,,officehome,456,Product
+49,30,4,8,True,,officehome,456,Product
+50,63,4,8,True,,officehome,456,Product
+51,16,4,8,True,,officehome,456,Product
+52,23,4,8,True,,officehome,456,Product
+53,21,4,8,True,,officehome,456,Product
+54,63,4,8,True,,officehome,456,Product
+55,18,4,8,True,,officehome,456,Product
+56,63,4,8,True,,officehome,456,Product
+57,22,4,8,True,,officehome,456,Product
+58,45,4,8,True,,officehome,456,Product
+59,32,4,8,True,,officehome,456,Product
+60,30,4,8,True,,officehome,456,Product
+61,18,4,8,True,,officehome,456,Product
+62,20,4,8,True,,officehome,456,Product
+63,58,4,8,True,,officehome,456,Product
+64,62,4,8,True,,officehome,456,Product
+0,53,4,8,True,,officehome,456,Real World
+1,63,4,8,True,,officehome,456,Real World
+2,35,4,8,True,,officehome,456,Real World
+3,50,4,8,True,,officehome,456,Real World
+4,63,4,8,True,,officehome,456,Real World
+5,46,4,8,True,,officehome,456,Real World
+6,48,4,8,True,,officehome,456,Real World
+7,42,4,8,True,,officehome,456,Real World
+8,38,4,8,True,,officehome,456,Real World
+9,63,4,8,True,,officehome,456,Real World
+10,61,4,8,True,,officehome,456,Real World
+11,36,4,8,True,,officehome,456,Real World
+12,35,4,8,True,,officehome,456,Real World
+13,45,4,8,True,,officehome,456,Real World
+14,42,4,8,True,,officehome,456,Real World
+15,34,4,8,True,,officehome,456,Real World
+16,25,4,8,True,,officehome,456,Real World
+17,18,4,8,True,,officehome,456,Real World
+18,49,4,8,True,,officehome,456,Real World
+19,32,4,8,True,,officehome,456,Real World
+20,30,4,8,True,,officehome,456,Real World
+21,52,4,8,True,,officehome,456,Real World
+22,44,4,8,True,,officehome,456,Real World
+23,30,4,8,True,,officehome,456,Real World
+24,13,4,8,True,,officehome,456,Real World
+25,32,4,8,True,,officehome,456,Real World
+26,26,4,8,True,,officehome,456,Real World
+27,32,4,8,True,,officehome,456,Real World
+28,42,4,8,True,,officehome,456,Real World
+29,44,4,8,True,,officehome,456,Real World
+30,50,4,8,True,,officehome,456,Real World
+31,46,4,8,True,,officehome,456,Real World
+32,38,4,8,True,,officehome,456,Real World
+33,3,0,0,False,insufficient_profile_samples,officehome,456,Real World
+34,41,4,8,True,,officehome,456,Real World
+35,21,4,8,True,,officehome,456,Real World
+36,32,4,8,True,,officehome,456,Real World
+37,30,4,8,True,,officehome,456,Real World
+38,38,4,8,True,,officehome,456,Real World
+39,35,4,8,True,,officehome,456,Real World
+40,8,4,4,True,,officehome,456,Real World
+41,38,4,8,True,,officehome,456,Real World
+42,36,4,8,True,,officehome,456,Real World
+43,31,4,8,True,,officehome,456,Real World
+44,38,4,8,True,,officehome,456,Real World
+45,26,4,8,True,,officehome,456,Real World
+46,26,4,8,True,,officehome,456,Real World
+47,37,4,8,True,,officehome,456,Real World
+48,44,4,8,True,,officehome,456,Real World
+49,17,4,8,True,,officehome,456,Real World
+50,46,4,8,True,,officehome,456,Real World
+51,25,4,8,True,,officehome,456,Real World
+52,37,4,8,True,,officehome,456,Real World
+53,46,4,8,True,,officehome,456,Real World
+54,54,4,8,True,,officehome,456,Real World
+55,34,4,8,True,,officehome,456,Real World
+56,49,4,8,True,,officehome,456,Real World
+57,27,4,8,True,,officehome,456,Real World
+58,26,4,8,True,,officehome,456,Real World
+59,31,4,8,True,,officehome,456,Real World
+60,50,4,8,True,,officehome,456,Real World
+61,52,4,8,True,,officehome,456,Real World
+62,38,4,8,True,,officehome,456,Real World
+63,49,4,8,True,,officehome,456,Real World
+64,23,4,8,True,,officehome,456,Real World

@@ -1,0 +1,7 @@
+﻿method,seed,target_id,domain,split,match_mode,topk,alpha,align_mean_std,inject_layers,planned_bn_layers,acc_base,acc_fused,delta,rounds,local_epochs,num_clusters,num_codewords,cluster_id
+VQCFL,456,0,clipart,test,vqcfl,0,0.1,False,,0,0.8733766233766234,0.8116883116883117,-0.06168831168831168,100,1,2,16,0
+VQCFL,456,1,infograph,test,vqcfl,0,0.1,False,,0,0.6206896551724138,0.5632183908045977,-0.05747126436781613,100,1,2,16,0
+VQCFL,456,2,painting,test,vqcfl,0,0.1,False,,0,0.7354988399071926,0.7470997679814385,0.011600928074245953,100,1,2,16,1
+VQCFL,456,3,quickdraw,test,vqcfl,0,0.1,False,,0,0.8226666666666667,0.23266666666666666,-0.59,100,1,2,16,1
+VQCFL,456,4,real,test,vqcfl,0,0.1,False,,0,0.9260780287474333,0.9383983572895277,0.012320328542094416,100,1,2,16,0
+VQCFL,456,5,sketch,test,vqcfl,0,0.1,False,,0,0.809433962264151,0.7396226415094339,-0.06981132075471708,100,1,2,16,1

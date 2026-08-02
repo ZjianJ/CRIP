@@ -1,0 +1,88 @@
+{
+  "results": [
+    {
+      "target_id": 0,
+      "domain": "clipart",
+      "split": "test",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.7435064935064936,
+      "acc_fused": 0.8116883116883117,
+      "delta": 0.06818181818181812
+    },
+    {
+      "target_id": 1,
+      "domain": "infograph",
+      "split": "test",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.6149425287356322,
+      "acc_fused": 0.6896551724137931,
+      "delta": 0.074712643678161
+    },
+    {
+      "target_id": 2,
+      "domain": "painting",
+      "split": "test",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.7587006960556845,
+      "acc_fused": 0.8723897911832946,
+      "delta": 0.11368909512761016
+    },
+    {
+      "target_id": 3,
+      "domain": "quickdraw",
+      "split": "test",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.84,
+      "acc_fused": 0.9146666666666666,
+      "delta": 0.07466666666666666
+    },
+    {
+      "target_id": 4,
+      "domain": "real",
+      "split": "test",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.9537987679671458,
+      "acc_fused": 0.9815195071868583,
+      "delta": 0.02772073921971252
+    },
+    {
+      "target_id": 5,
+      "domain": "sketch",
+      "split": "test",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.8169811320754717,
+      "acc_fused": 0.8566037735849057,
+      "delta": 0.03962264150943395
+    }
+  ]
+}

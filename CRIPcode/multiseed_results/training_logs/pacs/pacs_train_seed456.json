@@ -1,0 +1,57 @@
+{
+  "dataset": "PACS",
+  "seed": 456,
+  "num_clients": 4,
+  "num_classes": 7,
+  "batch_size": 128,
+  "max_epochs": 500,
+  "patience": 30,
+  "k_shot": 16,
+  "save_dir": "./multiseed_results\\checkpoints\\pacs\\seed_456",
+  "results": [
+    {
+      "seed": 456,
+      "client_id": 0,
+      "domain": "art_painting",
+      "best_val_acc": 0.7884615384615384,
+      "test_local_acc": 0.802734375,
+      "test_global_acc": 0.48123310979881895,
+      "epochs_trained": 122,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\pacs\\seed_456"
+    },
+    {
+      "seed": 456,
+      "client_id": 1,
+      "domain": "cartoon",
+      "best_val_acc": 0.810126582278481,
+      "test_local_acc": 0.8020477815699659,
+      "test_global_acc": 0.5455910319287358,
+      "epochs_trained": 182,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\pacs\\seed_456"
+    },
+    {
+      "seed": 456,
+      "client_id": 2,
+      "domain": "photo",
+      "best_val_acc": 0.9532163742690059,
+      "test_local_acc": 0.9544910179640719,
+      "test_global_acc": 0.36903212891602444,
+      "epochs_trained": 66,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\pacs\\seed_456"
+    },
+    {
+      "seed": 456,
+      "client_id": 3,
+      "domain": "sketch",
+      "best_val_acc": 0.7487437185929648,
+      "test_local_acc": 0.7536268770679562,
+      "test_global_acc": 0.39805825242718446,
+      "epochs_trained": 170,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\pacs\\seed_456"
+    }
+  ]
+}

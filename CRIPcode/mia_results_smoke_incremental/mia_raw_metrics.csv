@@ -1,0 +1,2 @@
+﻿dataset,target_domain,seed,client_id,method,layer,target_member_samples,target_nonmember_samples,proxy_in_samples,proxy_out_samples,attack_acc,auc,tpr_at_1fpr,advantage
+pacs,art_painting,42,0,CRIP,layer4.1.conv2,112,112,112,112,0.5178571428571429,0.5250717474489796,0.044642857142857144,0.05014349489795911

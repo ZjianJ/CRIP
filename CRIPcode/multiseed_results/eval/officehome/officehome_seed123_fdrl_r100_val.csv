@@ -1,0 +1,5 @@
+﻿method,seed,target_id,domain,split,match_mode,topk,alpha,align_mean_std,inject_layers,planned_bn_layers,acc_base,acc_fused,delta,rounds,local_epochs,alpha_model,beta_rep,participation_rate
+FDRL,123,0,Art,val,fdrl,0,0.01,False,,0,0.6502057613168725,0.6378600823045267,-0.012345679012345734,100,1,0.01,0.0001,1.0
+FDRL,123,1,Clipart,val,fdrl,0,0.01,False,,0,0.6422018348623854,0.6490825688073395,0.006880733944954143,100,1,0.01,0.0001,1.0
+FDRL,123,2,Product,val,fdrl,0,0.01,False,,0,0.831081081081081,0.8400900900900901,0.009009009009009028,100,1,0.01,0.0001,1.0
+FDRL,123,3,Real World,val,fdrl,0,0.01,False,,0,0.786697247706422,0.7706422018348624,-0.016055045871559592,100,1,0.01,0.0001,1.0

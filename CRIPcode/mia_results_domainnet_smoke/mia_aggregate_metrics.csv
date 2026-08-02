@@ -1,0 +1,2 @@
+﻿dataset,method,n_units,mean_attack_acc,std_attack_acc,mean_auc,std_auc,mean_tpr_at_1fpr,std_tpr_at_1fpr,mean_advantage,std_advantage
+domainnet,CRIP,1,0.5064102564102564,0.0,0.5331825657894737,0.0,0.0125,0.0,0.0663651315789473,0.0

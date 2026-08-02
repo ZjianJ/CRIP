@@ -1,0 +1,112 @@
+\begin{table*}[t]
+\centering
+\caption{
+Comparison between the Bottom 30% and Top 30% CKA regions.
+For each experimental unit, channel pairs are selected according to their CKA scores.
+Results are reported as mean $\pm$ standard deviation across experimental units.
+}
+\label{tab:cka_region_bottom30_top30}
+
+\setlength{\tabcolsep}{8pt}
+\renewcommand{\arraystretch}{1.12}
+
+\begin{tabular}{llcccc}
+\toprule
+\multirow{2}{*}{Dataset}
+& \multirow{2}{*}{Metric}
+& \multicolumn{2}{c}{CKA Region}
+& \multicolumn{2}{c}{Statistical Comparison} \\
+\cmidrule(lr){3-4}
+\cmidrule(lr){5-6}
+&
+& Bottom 30%
+& Top 30%
+& Top--Bottom
+& $p$-value \\
+\midrule
+
+\multirow{3}{*}{DomainNet}
+& Profile similarity
+& $-0.0017 \pm 0.0045$
+& $0.0181 \pm 0.0098$
+& $0.0198$
+& $3.51 \times 10^{-29}$ \\
+
+& Pearson $r$
+& $0.0014 \pm 0.0045$
+& $0.0694 \pm 0.0426$
+& $0.0679$
+& $5.86 \times 10^{-27}$ \\
+
+& Spearman $\rho$
+& $0.0013 \pm 0.0042$
+& $0.0445 \pm 0.0257$
+& $0.0432$
+& $3.33 \times 10^{-28}$ \\
+
+\midrule
+
+\multirow{3}{*}{PACS}
+& Profile similarity
+& $0.0020 \pm 0.0091$
+& $0.0174 \pm 0.0147$
+& $0.0154$
+& $6.65 \times 10^{-8}$ \\
+
+& Pearson $r$
+& $-0.0002 \pm 0.0041$
+& $0.0584 \pm 0.0465$
+& $0.0586$
+& $1.85 \times 10^{-9}$ \\
+
+& Spearman $\rho$
+& $-0.0002 \pm 0.0039$
+& $0.0329 \pm 0.0247$
+& $0.0331$
+& $2.64 \times 10^{-10}$ \\
+
+\midrule
+
+\multirow{3}{*}{OfficeHome}
+& Profile similarity
+& $-0.0056 \pm 0.0020$
+& $0.0367 \pm 0.0063$
+& $0.0423$
+& $4.46 \times 10^{-30}$ \\
+
+& Pearson $r$
+& $0.0037 \pm 0.0041$
+& $0.2647 \pm 0.0220$
+& $0.2610$
+& $2.08 \times 10^{-39}$ \\
+
+& Spearman $\rho$
+& $0.0025 \pm 0.0043$
+& $0.1514 \pm 0.0236$
+& $0.1488$
+& $7.86 \times 10^{-30}$ \\
+
+\midrule
+
+\multirow{3}{*}{Overall}
+& Profile similarity
+& $-0.0017 \pm 0.0061$
+& $0.0221 \pm 0.0131$
+& $0.0238$
+& $2.87 \times 10^{-46}$ \\
+
+& Pearson $r$
+& $0.0016 \pm 0.0045$
+& $0.1103 \pm 0.0919$
+& $0.1088$
+& $1.91 \times 10^{-33}$ \\
+
+& Spearman $\rho$
+& $0.0012 \pm 0.0042$
+& $0.0657 \pm 0.0525$
+& $0.0644$
+& $5.22 \times 10^{-35}$ \\
+
+\bottomrule
+\end{tabular}
+\end{table*}

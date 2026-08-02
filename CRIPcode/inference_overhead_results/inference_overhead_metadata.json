@@ -1,0 +1,12 @@
+{
+  "datasets": "domainnet,pacs,officehome",
+  "seeds": "42,123,456",
+  "ckpt_root": "./multiseed_results/checkpoints",
+  "out_dir": "./inference_overhead_results",
+  "device": "cuda",
+  "batch_size_latency": "1",
+  "batch_size_batch": "128",
+  "inject_layers": "layer4.1.conv2",
+  "alpha": "0.8",
+  "calibrate_batches": "4"
+}

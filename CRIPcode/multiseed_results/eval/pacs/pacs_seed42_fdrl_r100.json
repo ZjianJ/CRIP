@@ -1,0 +1,2209 @@
+{
+  "dataset": "pacs",
+  "method": "FDRL",
+  "seed": 42,
+  "ckpt_dir": "./multiseed_results\\checkpoints\\pacs\\seed_42",
+  "init_from_ckpt": false,
+  "pretrained": true,
+  "rounds": 100,
+  "local_epochs": 1,
+  "local_lr": 0.003,
+  "lr_decay": 0.99,
+  "weight_decay": 0.0001,
+  "alpha_model": 0.01,
+  "beta_rep": 0.0001,
+  "model_sigma": 1.0,
+  "participation_rate": 1.0,
+  "aggregation_weighting": "uniform",
+  "train_classifier_only": false,
+  "round_history": [
+    {
+      "round": 1,
+      "lr": 0.003,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 2,
+      "lr": 0.00297,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 3,
+      "lr": 0.0029403,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 4,
+      "lr": 0.002910897,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 5,
+      "lr": 0.00288178803,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 6,
+      "lr": 0.0028529701496999996,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 7,
+      "lr": 0.002824440448203,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 8,
+      "lr": 0.00279619604372097,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 9,
+      "lr": 0.00276823408328376,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 10,
+      "lr": 0.0027405517424509227,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 11,
+      "lr": 0.0027131462250264133,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 12,
+      "lr": 0.002686014762776149,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 13,
+      "lr": 0.002659154615148388,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 14,
+      "lr": 0.0026325630689969038,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 15,
+      "lr": 0.0026062374383069345,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 16,
+      "lr": 0.0025801750639238654,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 17,
+      "lr": 0.0025543733132846265,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 18,
+      "lr": 0.00252882958015178,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 19,
+      "lr": 0.0025035412843502627,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 20,
+      "lr": 0.00247850587150676,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 21,
+      "lr": 0.0024537208127916924,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 22,
+      "lr": 0.0024291836046637753,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 23,
+      "lr": 0.0024048917686171375,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 24,
+      "lr": 0.002380842850930966,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 25,
+      "lr": 0.0023570344224216563,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 26,
+      "lr": 0.00233346407819744,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 27,
+      "lr": 0.002310129437415465,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 28,
+      "lr": 0.0022870281430413105,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 29,
+      "lr": 0.002264157861610898,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 30,
+      "lr": 0.0022415162829947884,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 31,
+      "lr": 0.0022191011201648406,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 32,
+      "lr": 0.0021969101089631925,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 33,
+      "lr": 0.00217494100787356,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 34,
+      "lr": 0.002153191597794825,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 35,
+      "lr": 0.002131659681816876,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 36,
+      "lr": 0.0021103430849987075,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 37,
+      "lr": 0.0020892396541487205,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 38,
+      "lr": 0.002068347257607233,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 39,
+      "lr": 0.002047663785031161,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 40,
+      "lr": 0.0020271871471808493,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 41,
+      "lr": 0.002006915275709041,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 42,
+      "lr": 0.0019868461229519503,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 43,
+      "lr": 0.0019669776617224307,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 44,
+      "lr": 0.0019473078851052065,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 45,
+      "lr": 0.0019278348062541544,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 46,
+      "lr": 0.0019085564581916127,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 47,
+      "lr": 0.0018894708936096967,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 48,
+      "lr": 0.0018705761846735999,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 49,
+      "lr": 0.0018518704228268638,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 50,
+      "lr": 0.0018333517185985951,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 51,
+      "lr": 0.001815018201412609,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 52,
+      "lr": 0.001796868019398483,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 53,
+      "lr": 0.0017788993392044983,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 54,
+      "lr": 0.0017611103458124533,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 55,
+      "lr": 0.0017434992423543286,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 56,
+      "lr": 0.0017260642499307855,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 57,
+      "lr": 0.0017088036074314776,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 58,
+      "lr": 0.0016917155713571626,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 59,
+      "lr": 0.001674798415643591,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 60,
+      "lr": 0.0016580504314871554,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 61,
+      "lr": 0.0016414699271722836,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 62,
+      "lr": 0.0016250552279005607,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 63,
+      "lr": 0.001608804675621555,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 64,
+      "lr": 0.0015927166288653395,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 65,
+      "lr": 0.001576789462576686,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 66,
+      "lr": 0.0015610215679509193,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 67,
+      "lr": 0.00154541135227141,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 68,
+      "lr": 0.001529957238748696,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 69,
+      "lr": 0.001514657666361209,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 70,
+      "lr": 0.0014995110896975968,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 71,
+      "lr": 0.001484515978800621,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 72,
+      "lr": 0.0014696708190126146,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 73,
+      "lr": 0.0014549741108224885,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 74,
+      "lr": 0.0014404243697142636,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 75,
+      "lr": 0.0014260201260171208,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 76,
+      "lr": 0.0014117599247569497,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 77,
+      "lr": 0.0013976423255093802,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 78,
+      "lr": 0.0013836659022542863,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 79,
+      "lr": 0.0013698292432317435,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 80,
+      "lr": 0.001356130950799426,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 81,
+      "lr": 0.001342569641291432,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 82,
+      "lr": 0.0013291439448785175,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 83,
+      "lr": 0.0013158525054297323,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 84,
+      "lr": 0.0013026939803754349,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 85,
+      "lr": 0.0012896670405716805,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 86,
+      "lr": 0.0012767703701659638,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 87,
+      "lr": 0.001264002666464304,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 88,
+      "lr": 0.001251362639799661,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 89,
+      "lr": 0.0012388490134016645,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 90,
+      "lr": 0.0012264605232676477,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 91,
+      "lr": 0.0012141959180349713,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 92,
+      "lr": 0.0012020539588546216,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 93,
+      "lr": 0.0011900334192660753,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 94,
+      "lr": 0.0011781330850734145,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 95,
+      "lr": 0.0011663517542226803,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 96,
+      "lr": 0.0011546882366804537,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 97,
+      "lr": 0.001143141354313649,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 98,
+      "lr": 0.0011317099407705125,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 99,
+      "lr": 0.0011203928413628076,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    },
+    {
+      "round": 100,
+      "lr": 0.0011091889129491792,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_domains": [
+        "art_painting",
+        "cartoon",
+        "photo",
+        "sketch"
+      ]
+    }
+  ],
+  "round_metrics": [
+    {
+      "round": 5,
+      "domain": "art_painting",
+      "acc": 0.3974609375
+    },
+    {
+      "round": 5,
+      "domain": "cartoon",
+      "acc": 0.46928327645051193
+    },
+    {
+      "round": 5,
+      "domain": "photo",
+      "acc": 0.8179640718562874
+    },
+    {
+      "round": 5,
+      "domain": "sketch",
+      "acc": 0.2982947314838381
+    },
+    {
+      "round": 5,
+      "domain": "OVERALL",
+      "acc": 0.49575075432265936
+    },
+    {
+      "round": 10,
+      "domain": "art_painting",
+      "acc": 0.52734375
+    },
+    {
+      "round": 10,
+      "domain": "cartoon",
+      "acc": 0.6156143344709898
+    },
+    {
+      "round": 10,
+      "domain": "photo",
+      "acc": 0.9077844311377246
+    },
+    {
+      "round": 10,
+      "domain": "sketch",
+      "acc": 0.4339526597098498
+    },
+    {
+      "round": 10,
+      "domain": "OVERALL",
+      "acc": 0.6211737938296411
+    },
+    {
+      "round": 15,
+      "domain": "art_painting",
+      "acc": 0.587890625
+    },
+    {
+      "round": 15,
+      "domain": "cartoon",
+      "acc": 0.6706484641638225
+    },
+    {
+      "round": 15,
+      "domain": "photo",
+      "acc": 0.9203592814371258
+    },
+    {
+      "round": 15,
+      "domain": "sketch",
+      "acc": 0.4856197505726648
+    },
+    {
+      "round": 15,
+      "domain": "OVERALL",
+      "acc": 0.6661295302934033
+    },
+    {
+      "round": 20,
+      "domain": "art_painting",
+      "acc": 0.6240234375
+    },
+    {
+      "round": 20,
+      "domain": "cartoon",
+      "acc": 0.7017918088737202
+    },
+    {
+      "round": 20,
+      "domain": "photo",
+      "acc": 0.9347305389221557
+    },
+    {
+      "round": 20,
+      "domain": "sketch",
+      "acc": 0.516925426317129
+    },
+    {
+      "round": 20,
+      "domain": "OVERALL",
+      "acc": 0.6943678029032512
+    },
+    {
+      "round": 25,
+      "domain": "art_painting",
+      "acc": 0.6455078125
+    },
+    {
+      "round": 25,
+      "domain": "cartoon",
+      "acc": 0.7222696245733788
+    },
+    {
+      "round": 25,
+      "domain": "photo",
+      "acc": 0.9365269461077844
+    },
+    {
+      "round": 25,
+      "domain": "sketch",
+      "acc": 0.5507762789513871
+    },
+    {
+      "round": 25,
+      "domain": "OVERALL",
+      "acc": 0.7137701655331377
+    },
+    {
+      "round": 30,
+      "domain": "art_painting",
+      "acc": 0.6591796875
+    },
+    {
+      "round": 30,
+      "domain": "cartoon",
+      "acc": 0.735494880546075
+    },
+    {
+      "round": 30,
+      "domain": "photo",
+      "acc": 0.9425149700598803
+    },
+    {
+      "round": 30,
+      "domain": "sketch",
+      "acc": 0.5655383049121914
+    },
+    {
+      "round": 30,
+      "domain": "OVERALL",
+      "acc": 0.7256819607545366
+    },
+    {
+      "round": 35,
+      "domain": "art_painting",
+      "acc": 0.67431640625
+    },
+    {
+      "round": 35,
+      "domain": "cartoon",
+      "acc": 0.7389078498293515
+    },
+    {
+      "round": 35,
+      "domain": "photo",
+      "acc": 0.9437125748502994
+    },
+    {
+      "round": 35,
+      "domain": "sketch",
+      "acc": 0.5841180962076864
+    },
+    {
+      "round": 35,
+      "domain": "OVERALL",
+      "acc": 0.7352637317843344
+    },
+    {
+      "round": 40,
+      "domain": "art_painting",
+      "acc": 0.68212890625
+    },
+    {
+      "round": 40,
+      "domain": "cartoon",
+      "acc": 0.7474402730375427
+    },
+    {
+      "round": 40,
+      "domain": "photo",
+      "acc": 0.9455089820359281
+    },
+    {
+      "round": 40,
+      "domain": "sketch",
+      "acc": 0.603715958259099
+    },
+    {
+      "round": 40,
+      "domain": "OVERALL",
+      "acc": 0.7446985298956424
+    },
+    {
+      "round": 45,
+      "domain": "art_painting",
+      "acc": 0.68994140625
+    },
+    {
+      "round": 45,
+      "domain": "cartoon",
+      "acc": 0.7521331058020477
+    },
+    {
+      "round": 45,
+      "domain": "photo",
+      "acc": 0.9473053892215569
+    },
+    {
+      "round": 45,
+      "domain": "sketch",
+      "acc": 0.6100789004835836
+    },
+    {
+      "round": 45,
+      "domain": "OVERALL",
+      "acc": 0.7498647004392971
+    },
+    {
+      "round": 50,
+      "domain": "art_painting",
+      "acc": 0.69580078125
+    },
+    {
+      "round": 50,
+      "domain": "cartoon",
+      "acc": 0.7563993174061433
+    },
+    {
+      "round": 50,
+      "domain": "photo",
+      "acc": 0.9479041916167664
+    },
+    {
+      "round": 50,
+      "domain": "sketch",
+      "acc": 0.6161873250190888
+    },
+    {
+      "round": 50,
+      "domain": "OVERALL",
+      "acc": 0.7540729038229996
+    },
+    {
+      "round": 55,
+      "domain": "art_painting",
+      "acc": 0.70068359375
+    },
+    {
+      "round": 55,
+      "domain": "cartoon",
+      "acc": 0.7602389078498294
+    },
+    {
+      "round": 55,
+      "domain": "photo",
+      "acc": 0.9497005988023952
+    },
+    {
+      "round": 55,
+      "domain": "sketch",
+      "acc": 0.6215321964876559
+    },
+    {
+      "round": 55,
+      "domain": "OVERALL",
+      "acc": 0.75803882422247
+    },
+    {
+      "round": 60,
+      "domain": "art_painting",
+      "acc": 0.70751953125
+    },
+    {
+      "round": 60,
+      "domain": "cartoon",
+      "acc": 0.7627986348122867
+    },
+    {
+      "round": 60,
+      "domain": "photo",
+      "acc": 0.9508982035928144
+    },
+    {
+      "round": 60,
+      "domain": "sketch",
+      "acc": 0.6263680325782642
+    },
+    {
+      "round": 60,
+      "domain": "OVERALL",
+      "acc": 0.7618961005583414
+    },
+    {
+      "round": 65,
+      "domain": "art_painting",
+      "acc": 0.70947265625
+    },
+    {
+      "round": 65,
+      "domain": "cartoon",
+      "acc": 0.7670648464163823
+    },
+    {
+      "round": 65,
+      "domain": "photo",
+      "acc": 0.951497005988024
+    },
+    {
+      "round": 65,
+      "domain": "sketch",
+      "acc": 0.6294222448460168
+    },
+    {
+      "round": 65,
+      "domain": "OVERALL",
+      "acc": 0.7643641883751058
+    },
+    {
+      "round": 70,
+      "domain": "art_painting",
+      "acc": 0.71337890625
+    },
+    {
+      "round": 70,
+      "domain": "cartoon",
+      "acc": 0.7687713310580204
+    },
+    {
+      "round": 70,
+      "domain": "photo",
+      "acc": 0.9526946107784431
+    },
+    {
+      "round": 70,
+      "domain": "sketch",
+      "acc": 0.6324764571137694
+    },
+    {
+      "round": 70,
+      "domain": "OVERALL",
+      "acc": 0.7668303263000582
+    },
+    {
+      "round": 75,
+      "domain": "art_painting",
+      "acc": 0.71484375
+    },
+    {
+      "round": 75,
+      "domain": "cartoon",
+      "acc": 0.7709044368600683
+    },
+    {
+      "round": 75,
+      "domain": "photo",
+      "acc": 0.9526946107784431
+    },
+    {
+      "round": 75,
+      "domain": "sketch",
+      "acc": 0.6360397047594808
+    },
+    {
+      "round": 75,
+      "domain": "OVERALL",
+      "acc": 0.7686206255994981
+    },
+    {
+      "round": 80,
+      "domain": "art_painting",
+      "acc": 0.7177734375
+    },
+    {
+      "round": 80,
+      "domain": "cartoon",
+      "acc": 0.7709044368600683
+    },
+    {
+      "round": 80,
+      "domain": "photo",
+      "acc": 0.9526946107784431
+    },
+    {
+      "round": 80,
+      "domain": "sketch",
+      "acc": 0.6370577755153983
+    },
+    {
+      "round": 80,
+      "domain": "OVERALL",
+      "acc": 0.7696075651634775
+    },
+    {
+      "round": 85,
+      "domain": "art_painting",
+      "acc": 0.7197265625
+    },
+    {
+      "round": 85,
+      "domain": "cartoon",
+      "acc": 0.7721843003412969
+    },
+    {
+      "round": 85,
+      "domain": "photo",
+      "acc": 0.9526946107784431
+    },
+    {
+      "round": 85,
+      "domain": "sketch",
+      "acc": 0.6398574700941716
+    },
+    {
+      "round": 85,
+      "domain": "OVERALL",
+      "acc": 0.7711157359284779
+    },
+    {
+      "round": 90,
+      "domain": "art_painting",
+      "acc": 0.7216796875
+    },
+    {
+      "round": 90,
+      "domain": "cartoon",
+      "acc": 0.7760238907849829
+    },
+    {
+      "round": 90,
+      "domain": "photo",
+      "acc": 0.9526946107784431
+    },
+    {
+      "round": 90,
+      "domain": "sketch",
+      "acc": 0.6408755408500891
+    },
+    {
+      "round": 90,
+      "domain": "OVERALL",
+      "acc": 0.7728184324783788
+    },
+    {
+      "round": 95,
+      "domain": "art_painting",
+      "acc": 0.72265625
+    },
+    {
+      "round": 95,
+      "domain": "cartoon",
+      "acc": 0.7768771331058021
+    },
+    {
+      "round": 95,
+      "domain": "photo",
+      "acc": 0.9526946107784431
+    },
+    {
+      "round": 95,
+      "domain": "sketch",
+      "acc": 0.6424026469839654
+    },
+    {
+      "round": 95,
+      "domain": "OVERALL",
+      "acc": 0.7736576602170526
+    },
+    {
+      "round": 100,
+      "domain": "art_painting",
+      "acc": 0.72265625
+    },
+    {
+      "round": 100,
+      "domain": "cartoon",
+      "acc": 0.7773037542662116
+    },
+    {
+      "round": 100,
+      "domain": "photo",
+      "acc": 0.9520958083832335
+    },
+    {
+      "round": 100,
+      "domain": "sketch",
+      "acc": 0.6436752354288623
+    },
+    {
+      "round": 100,
+      "domain": "OVERALL",
+      "acc": 0.7739327620195768
+    }
+  ],
+  "results": [
+    {
+      "method": "FDRL",
+      "seed": 42,
+      "target_id": 0,
+      "domain": "art_painting",
+      "split": "test",
+      "match_mode": "fdrl",
+      "topk": 0,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.8154296875,
+      "acc_fused": 0.72265625,
+      "delta": -0.0927734375,
+      "rounds": 100,
+      "local_epochs": 1,
+      "alpha_model": 0.01,
+      "beta_rep": 0.0001,
+      "participation_rate": 1.0
+    },
+    {
+      "method": "FDRL",
+      "seed": 42,
+      "target_id": 1,
+      "domain": "cartoon",
+      "split": "test",
+      "match_mode": "fdrl",
+      "topk": 0,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.7794368600682594,
+      "acc_fused": 0.7773037542662116,
+      "delta": -0.002133105802047841,
+      "rounds": 100,
+      "local_epochs": 1,
+      "alpha_model": 0.01,
+      "beta_rep": 0.0001,
+      "participation_rate": 1.0
+    },
+    {
+      "method": "FDRL",
+      "seed": 42,
+      "target_id": 2,
+      "domain": "photo",
+      "split": "test",
+      "match_mode": "fdrl",
+      "topk": 0,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.9706586826347305,
+      "acc_fused": 0.9520958083832335,
+      "delta": -0.018562874251497052,
+      "rounds": 100,
+      "local_epochs": 1,
+      "alpha_model": 0.01,
+      "beta_rep": 0.0001,
+      "participation_rate": 1.0
+    },
+    {
+      "method": "FDRL",
+      "seed": 42,
+      "target_id": 3,
+      "domain": "sketch",
+      "split": "test",
+      "match_mode": "fdrl",
+      "topk": 0,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.7966403665054721,
+      "acc_fused": 0.6436752354288623,
+      "delta": -0.1529651310766098,
+      "rounds": 100,
+      "local_epochs": 1,
+      "alpha_model": 0.01,
+      "beta_rep": 0.0001,
+      "participation_rate": 1.0
+    }
+  ]
+}

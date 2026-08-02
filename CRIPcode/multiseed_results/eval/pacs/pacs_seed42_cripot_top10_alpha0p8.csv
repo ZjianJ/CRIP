@@ -1,0 +1,5 @@
+﻿method,seed,target_id,domain,split,match_mode,topk,alpha,align_mean_std,inject_layers,planned_bn_layers,acc_base,acc_fused,delta
+CRIPot,42,0,art_painting,test,ot,10,0.8,True,layer4.1.conv2,1,0.8154296875,0.96240234375,0.14697265625
+CRIPot,42,1,cartoon,test,ot,10,0.8,True,layer4.1.conv2,1,0.7794368600682594,0.9680034129692833,0.18856655290102387
+CRIPot,42,2,photo,test,ot,10,0.8,True,layer4.1.conv2,1,0.9706586826347305,0.9508982035928144,-0.019760479041916135
+CRIPot,42,3,sketch,test,ot,10,0.8,True,layer4.1.conv2,1,0.7966403665054721,0.9666581827437006,0.17001781623822854

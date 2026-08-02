@@ -1,0 +1,104 @@
+\subsection{Empirical Validation of CKA-based Channel Selection}
+\label{sec:cka_class_selectivity_validation}
+
+\paragraph{Motivation.}
+CRIP relies on CKA to identify source channels that can provide useful semantic cues for a target model. A potential concern is whether a high CKA score merely reflects statistical similarity of feature activations, rather than semantically meaningful channel alignment. To examine this assumption, we conduct an additional validation experiment that directly asks: \emph{do high-CKA source--target channel pairs exhibit more similar class-selectivity profiles?}
+
+\paragraph{Experimental protocol.}
+For each dataset, random seed, target domain, and source domain, we evaluate the layer \texttt{layer4.1.conv2} of the locally trained ResNet-18 models. The experiment is conducted on DomainNet, PACS, and OfficeHome using three random seeds, i.e., 42, 123, and 456. Each experimental unit corresponds to one dataset--seed--target--source tuple. This gives 90 units on DomainNet, 36 units on PACS, and 36 units on OfficeHome.
+
+To avoid coupling the CKA computation and the semantic evaluation, we split held-out target-domain samples into two disjoint subsets. Set A is used only for computing CKA, while Set B is used only for computing class-selectivity profiles. In both subsets, the same target-domain images are fed into both the target model and the source model. Therefore, the comparison isolates model/channel behavior under identical inputs, rather than mixing input-domain differences with model differences. We use the held-out pool obtained by removing the $K$-shot local training samples from the target-domain training split. Unless otherwise specified, Set A contains up to 4 images per class and Set B contains up to 8 images per class, with a minimum requirement of 4 profile images per valid class.
+
+\paragraph{Class-selectivity profile.}
+Let $F^{m}_{n,k,h,w}$ denote the activation of model $m$ for image $n$, channel $k$, and spatial location $(h,w)$. We first average spatially:
+\begin{equation}
+    a^{m}_{n,k} = \frac{1}{HW}\sum_{h=1}^{H}\sum_{w=1}^{W} F^{m}_{n,k,h,w}.
+\end{equation}
+For class $c$, the class-wise mean response of channel $k$ is then:
+\begin{equation}
+    p^{m}_{k}(c) = \frac{1}{|\mathcal{D}_{c}|}\sum_{n:y_n=c} a^{m}_{n,k}.
+\end{equation}
+The vector
+\begin{equation}
+    \mathbf{p}^{m}_{k} = [p^{m}_{k}(1), p^{m}_{k}(2), \ldots, p^{m}_{k}(C)]
+\end{equation}
+is the class-selectivity profile of channel $k$. For a target channel $i$ and a source channel $j$, we compute their profile similarity as:
+\begin{equation}
+    S_{ij}^{\mathrm{profile}} =
+    \mathrm{Pearson}\left(\mathbf{p}^{t}_{i}, \mathbf{p}^{s}_{j}\right).
+\end{equation}
+We also compute Spearman profile similarity as a robustness metric.
+
+\paragraph{CKA and channel-pair analysis.}
+For each experimental unit, we compute the CKA matrix
+\begin{equation}
+    C \in \mathbb{R}^{512 \times 512},
+\end{equation}
+where $C_{ij}$ is the CKA similarity between target channel $i$ and source channel $j$. We also compute the profile similarity matrix
+\begin{equation}
+    S \in \mathbb{R}^{512 \times 512}.
+\end{equation}
+We then perform two analyses. First, we measure the correlation between $\mathrm{vec}(C)$ and $\mathrm{vec}(S)$ over all channel pairs. Second, and more importantly, we evaluate the channel pairs that CRIP would actually prefer. For each target channel $i$, we compare:
+\begin{align}
+    j_i^{\mathrm{top}} &= \arg\max_j C_{ij}, \\
+    j_i^{\mathrm{bottom}} &= \arg\min_j C_{ij},
+\end{align}
+against a random source-channel baseline. The random baseline is repeated 100 times and averaged to reduce sampling noise. If CKA-based selection is semantically meaningful, the expected pattern is:
+\begin{equation}
+    S_{i,j_i^{\mathrm{top}}}^{\mathrm{profile}}
+    >
+    S_{i,j_i^{\mathrm{random}}}^{\mathrm{profile}}
+    >
+    S_{i,j_i^{\mathrm{bottom}}}^{\mathrm{profile}}.
+\end{equation}
+
+\paragraph{Results.}
+Table~\ref{tab:cka_profile_validation} reports the main validation results. The all-pair correlation is positive but relatively small, which is expected because most of the $512 \times 512$ channel pairs are not used by CRIP. More importantly, Top-CKA channel pairs consistently have much higher profile similarity than both random and Bottom-CKA pairs. Overall, the mean profile similarity is 0.4209 for Top-CKA matching, compared with 0.0059 for random matching and -0.0008 for Bottom-CKA matching.
+
+\begin{table*}[t]
+\centering
+\caption{Validation of CKA-based channel selection. ``Outer'' correlations are computed between CKA scores and profile similarities over all $512 \times 512$ channel pairs. Top, Random, and Bottom report the class-selectivity profile similarity of Top-CKA, random, and Bottom-CKA channel matching, respectively.}
+\label{tab:cka_profile_validation}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Dataset & Units & Pearson $r$ & Spearman $\rho$ & Top & Random & Bottom & Top--Random \\
+\midrule
+DomainNet  & 90 & $0.0432 \pm 0.0275$ & $0.0221 \pm 0.0126$ & 0.2882 & 0.0048 & -0.0020 & 0.2833 \\
+PACS       & 36 & $0.0313 \pm 0.0264$ & $0.0164 \pm 0.0144$ & 0.3469 & 0.0069 &  0.0065 & 0.3400 \\
+OfficeHome & 36 & $0.2155 \pm 0.0261$ & $0.0684 \pm 0.0104$ & 0.8267 & 0.0076 & -0.0053 & 0.8191 \\
+\midrule
+Overall    & 162 & $0.0789 \pm 0.0782$ & $0.0311 \pm 0.0237$ & 0.4209 & 0.0059 & -0.0008 & 0.4150 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+The improvement of Top-CKA over the random baseline is highly significant under a one-sample $t$-test ($p=1.59\times10^{-38}$). The improvement over Bottom-CKA is also highly significant ($p=1.49\times10^{-38}$). A sign test further confirms the consistency of the effect: Top-CKA outperforms random matching in 161 out of 162 experimental units ($p=2.79\times10^{-47}$), and outperforms Bottom-CKA in 158 out of 162 units ($p=4.85\times10^{-42}$).
+
+\paragraph{High-CKA region.}
+Since CRIP uses high-CKA channel matches rather than arbitrary channel pairs, we further analyze the high-CKA region. Table~\ref{tab:high_cka_profile} reports the profile similarity of sampled channel pairs after retaining only the top 10\%, top 5\%, and top 1\% CKA pairs. The mean profile similarity increases monotonically as the CKA threshold becomes stricter. In the top 1\% CKA region, the mean profile similarity reaches 0.1548 and the median reaches 0.3797, compared with a near-zero mean of 0.0055 over all sampled pairs.
+
+\begin{table}[t]
+\centering
+\caption{Profile similarity in high-CKA regions over sampled channel pairs.}
+\label{tab:high_cka_profile}
+\begin{tabular}{lrrrr}
+\toprule
+Subset & CKA threshold & Pairs & Mean & Median \\
+\midrule
+All sampled & 0.0017 & 162000 & 0.0055 & 0.0018 \\
+Top 10\%   & 0.1704 & 16200  & 0.0420 & 0.0710 \\
+Top 5\%    & 0.2139 & 8100   & 0.0630 & 0.1258 \\
+Top 1\%    & 0.3201 & 1620   & 0.1548 & 0.3797 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\linewidth]{class_selectivity_profile_validation/figures/cka_vs_profile_similarity_by_dataset_pearson.pdf}
+\caption{CKA similarity versus class-selectivity profile similarity. Each point denotes a sampled source--target channel pair. The red curve shows the binned mean with a 95\% confidence interval.}
+\label{fig:cka_profile_scatter}
+\end{figure*}
+
+\paragraph{Discussion.}
+These results provide empirical support for the key assumption behind CRIP. The all-pair correlation indicates a weak but positive global association between CKA and semantic profile similarity. More importantly, the channel pairs selected by the Top-CKA rule, which directly corresponds to CRIP's channel matching mechanism, exhibit substantially stronger class-selectivity alignment than random or low-CKA pairs. Thus, CKA-based channel matching does not merely select statistically similar activations; it tends to identify source channels whose class preference patterns are consistent with those of the target channels.

@@ -1,0 +1,60 @@
+{
+  "results": [
+    {
+      "target_id": 0,
+      "domain": "Art",
+      "split": "test",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.5802469135802469,
+      "acc_fused": 0.5967078189300411,
+      "delta": 0.016460905349794164
+    },
+    {
+      "target_id": 1,
+      "domain": "Clipart",
+      "split": "test",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.6613272311212814,
+      "acc_fused": 0.5789473684210527,
+      "delta": -0.08237986270022879
+    },
+    {
+      "target_id": 2,
+      "domain": "Product",
+      "split": "test",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.8378378378378378,
+      "acc_fused": 0.8063063063063063,
+      "delta": -0.03153153153153154
+    },
+    {
+      "target_id": 3,
+      "domain": "Real World",
+      "split": "test",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.7339449541284404,
+      "acc_fused": 0.7477064220183486,
+      "delta": 0.013761467889908174
+    }
+  ]
+}

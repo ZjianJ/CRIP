@@ -1,0 +1,5 @@
+﻿seed,target_id,domain,split,match_mode,topk,alpha,align_mean_std,inject_layers,planned_bn_layers,acc_base,acc_fused,delta
+456,0,Art,val,top1,1,0.8,True,layer4.1.conv2,1,0.6502057613168725,0.6255144032921811,-0.024691358024691357
+456,1,Clipart,val,top1,1,0.8,True,layer4.1.conv2,1,0.6811926605504587,0.6284403669724771,-0.05275229357798161
+456,2,Product,val,top1,1,0.8,True,layer4.1.conv2,1,0.8513513513513513,0.8220720720720721,-0.029279279279279202
+456,3,Real World,val,top1,1,0.8,True,layer4.1.conv2,1,0.7844036697247706,0.7798165137614679,-0.004587155963302725

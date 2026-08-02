@@ -1,0 +1,112 @@
+\begin{table*}[t]
+\centering
+\caption{
+Comparison between the Bottom 10% and Top 10% CKA regions.
+For each experimental unit, channel pairs are selected according to their CKA scores.
+Results are reported as mean $\pm$ standard deviation across experimental units.
+}
+\label{tab:cka_region_bottom10_top10}
+
+\setlength{\tabcolsep}{8pt}
+\renewcommand{\arraystretch}{1.12}
+
+\begin{tabular}{llcccc}
+\toprule
+\multirow{2}{*}{Dataset}
+& \multirow{2}{*}{Metric}
+& \multicolumn{2}{c}{CKA Region}
+& \multicolumn{2}{c}{Statistical Comparison} \\
+\cmidrule(lr){3-4}
+\cmidrule(lr){5-6}
+&
+& Bottom 10%
+& Top 10%
+& Top--Bottom
+& $p$-value \\
+\midrule
+
+\multirow{3}{*}{DomainNet}
+& Profile similarity
+& $-0.0021 \pm 0.0053$
+& $0.0428 \pm 0.0233$
+& $0.0450$
+& $1.97 \times 10^{-29}$ \\
+
+& Pearson $r$
+& $0.0019 \pm 0.0067$
+& $0.0974 \pm 0.0610$
+& $0.0956$
+& $2.80 \times 10^{-26}$ \\
+
+& Spearman $\rho$
+& $0.0018 \pm 0.0063$
+& $0.0727 \pm 0.0445$
+& $0.0710$
+& $1.08 \times 10^{-26}$ \\
+
+\midrule
+
+\multirow{3}{*}{PACS}
+& Profile similarity
+& $0.0023 \pm 0.0102$
+& $0.0366 \pm 0.0280$
+& $0.0344$
+& $1.32 \times 10^{-8}$ \\
+
+& Pearson $r$
+& $0.0007 \pm 0.0066$
+& $0.0923 \pm 0.0745$
+& $0.0916$
+& $3.91 \times 10^{-9}$ \\
+
+& Spearman $\rho$
+& $0.0013 \pm 0.0066$
+& $0.0566 \pm 0.0436$
+& $0.0553$
+& $1.31 \times 10^{-9}$ \\
+
+\midrule
+
+\multirow{3}{*}{OfficeHome}
+& Profile similarity
+& $-0.0062 \pm 0.0023$
+& $0.0970 \pm 0.0149$
+& $0.1032$
+& $6.60 \times 10^{-31}$ \\
+
+& Pearson $r$
+& $0.0032 \pm 0.0053$
+& $0.3198 \pm 0.0196$
+& $0.3166$
+& $4.44 \times 10^{-43}$ \\
+
+& Spearman $\rho$
+& $0.0029 \pm 0.0056$
+& $0.2532 \pm 0.0415$
+& $0.2503$
+& $6.35 \times 10^{-29}$ \\
+
+\midrule
+
+\multirow{3}{*}{Overall}
+& Profile similarity
+& $-0.0021 \pm 0.0069$
+& $0.0535 \pm 0.0327$
+& $0.0556$
+& $1.89 \times 10^{-45}$ \\
+
+& Pearson $r$
+& $0.0019 \pm 0.0064$
+& $0.1457 \pm 0.1098$
+& $0.1438$
+& $1.59 \times 10^{-37}$ \\
+
+& Spearman $\rho$
+& $0.0019 \pm 0.0062$
+& $0.1093 \pm 0.0888$
+& $0.1073$
+& $5.84 \times 10^{-34}$ \\
+
+\bottomrule
+\end{tabular}
+\end{table*}

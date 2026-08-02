@@ -1,0 +1,5 @@
+﻿target_id,domain,split,match_mode,topk,alpha,align_mean_std,inject_layers,planned_bn_layers,acc_base,acc_fused,delta
+0,art_painting,test,top1,1,0.8,True,layer4.1.conv2,1,0.74267578125,0.88525390625,0.142578125
+1,cartoon,test,top1,1,0.8,True,layer4.1.conv2,1,0.6241467576791809,0.6049488054607508,-0.019197952218430125
+2,photo,test,top1,1,0.8,True,layer4.1.conv2,1,0.9,0.9598802395209581,0.05988023952095811
+3,sketch,test,top1,1,0.8,True,layer4.1.conv2,1,0.6049885467039959,0.6357851870705014,0.030796640366505423

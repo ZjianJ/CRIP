@@ -1,0 +1,7 @@
+﻿seed,target_id,domain,split,match_mode,topk,alpha,align_mean_std,inject_layers,planned_bn_layers,acc_base,acc_fused,delta
+42,0,clipart,test,top1,1,0.8,True,layer4.1.conv2,1,0.8051948051948052,0.8116883116883117,0.00649350649350644
+42,1,infograph,test,top1,1,0.8,True,layer4.1.conv2,1,0.6551724137931034,0.7011494252873564,0.04597701149425293
+42,2,painting,test,top1,1,0.8,True,layer4.1.conv2,1,0.7494199535962877,0.8433874709976799,0.0939675174013922
+42,3,quickdraw,test,top1,1,0.8,True,layer4.1.conv2,1,0.792,0.946,0.15399999999999991
+42,4,real,test,top1,1,0.8,True,layer4.1.conv2,1,0.9743326488706365,0.9866529774127311,0.012320328542094527
+42,5,sketch,test,top1,1,0.8,True,layer4.1.conv2,1,0.7584905660377359,0.8,0.04150943396226414

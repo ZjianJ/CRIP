@@ -1,0 +1,5 @@
+﻿method,seed,target_id,domain,split,match_mode,topk,alpha,align_mean_std,inject_layers,planned_bn_layers,acc_base,acc_fused,delta,n_gmms,synthetic_samples
+FedPFT,42,0,art_painting,test,fedpft,0,0.0,False,,0,0.8154296875,0.6708984375,-0.14453125,28,448
+FedPFT,42,1,cartoon,test,fedpft,0,0.0,False,,0,0.7794368600682594,0.6727815699658704,-0.10665529010238906,28,448
+FedPFT,42,2,photo,test,fedpft,0,0.0,False,,0,0.9706586826347305,0.9347305389221557,-0.0359281437125748,28,448
+FedPFT,42,3,sketch,test,fedpft,0,0.0,False,,0,0.7966403665054721,0.568592517179944,-0.22804784932552813,28,448

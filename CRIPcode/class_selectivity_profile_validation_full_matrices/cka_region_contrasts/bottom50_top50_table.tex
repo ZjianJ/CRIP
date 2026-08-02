@@ -1,0 +1,112 @@
+\begin{table*}[t]
+\centering
+\caption{
+Comparison between the Bottom 50% and Top 50% CKA regions.
+For each experimental unit, channel pairs are selected according to their CKA scores.
+Results are reported as mean $\pm$ standard deviation across experimental units.
+}
+\label{tab:cka_region_bottom50_top50}
+
+\setlength{\tabcolsep}{8pt}
+\renewcommand{\arraystretch}{1.12}
+
+\begin{tabular}{llcccc}
+\toprule
+\multirow{2}{*}{Dataset}
+& \multirow{2}{*}{Metric}
+& \multicolumn{2}{c}{CKA Region}
+& \multicolumn{2}{c}{Statistical Comparison} \\
+\cmidrule(lr){3-4}
+\cmidrule(lr){5-6}
+&
+& Bottom 50%
+& Top 50%
+& Top--Bottom
+& $p$-value \\
+\midrule
+
+\multirow{3}{*}{DomainNet}
+& Profile similarity
+& $-0.0013 \pm 0.0042$
+& $0.0113 \pm 0.0064$
+& $0.0125$
+& $1.24 \times 10^{-29}$ \\
+
+& Pearson $r$
+& $0.0020 \pm 0.0042$
+& $0.0576 \pm 0.0357$
+& $0.0556$
+& $1.35 \times 10^{-26}$ \\
+
+& Spearman $\rho$
+& $0.0017 \pm 0.0041$
+& $0.0334 \pm 0.0193$
+& $0.0317$
+& $3.40 \times 10^{-28}$ \\
+
+\midrule
+
+\multirow{3}{*}{PACS}
+& Profile similarity
+& $0.0021 \pm 0.0086$
+& $0.0121 \pm 0.0115$
+& $0.0100$
+& $8.20 \times 10^{-8}$ \\
+
+& Pearson $r$
+& $0.0001 \pm 0.0041$
+& $0.0458 \pm 0.0366$
+& $0.0457$
+& $1.21 \times 10^{-9}$ \\
+
+& Spearman $\rho$
+& $0.0003 \pm 0.0041$
+& $0.0246 \pm 0.0189$
+& $0.0243$
+& $1.49 \times 10^{-10}$ \\
+
+\midrule
+
+\multirow{3}{*}{OfficeHome}
+& Profile similarity
+& $-0.0053 \pm 0.0020$
+& $0.0207 \pm 0.0040$
+& $0.0260$
+& $3.78 \times 10^{-30}$ \\
+
+& Pearson $r$
+& $0.0027 \pm 0.0044$
+& $0.2430 \pm 0.0237$
+& $0.2402$
+& $1.06 \times 10^{-36}$ \\
+
+& Spearman $\rho$
+& $0.0009 \pm 0.0049$
+& $0.1126 \pm 0.0171$
+& $0.1117$
+& $1.12 \times 10^{-29}$ \\
+
+\midrule
+
+\multirow{3}{*}{Overall}
+& Profile similarity
+& $-0.0014 \pm 0.0057$
+& $0.0135 \pm 0.0084$
+& $0.0150$
+& $4.04 \times 10^{-47}$ \\
+
+& Pearson $r$
+& $0.0017 \pm 0.0043$
+& $0.0962 \pm 0.0856$
+& $0.0944$
+& $2.06 \times 10^{-30}$ \\
+
+& Spearman $\rho$
+& $0.0012 \pm 0.0043$
+& $0.0490 \pm 0.0390$
+& $0.0478$
+& $1.84 \times 10^{-34}$ \\
+
+\bottomrule
+\end{tabular}
+\end{table*}

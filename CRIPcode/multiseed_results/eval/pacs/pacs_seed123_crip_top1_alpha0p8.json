@@ -1,0 +1,68 @@
+{
+  "dataset": "PACS",
+  "seed": 123,
+  "ckpt_dir": "./multiseed_results\\checkpoints\\pacs\\seed_123",
+  "out_name": "pacs_seed123_crip_top1_alpha0p8",
+  "results": [
+    {
+      "seed": 123,
+      "target_id": 0,
+      "domain": "art_painting",
+      "split": "test",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.80419921875,
+      "acc_fused": 0.93359375,
+      "delta": 0.12939453125
+    },
+    {
+      "seed": 123,
+      "target_id": 1,
+      "domain": "cartoon",
+      "split": "test",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.806740614334471,
+      "acc_fused": 0.9360068259385665,
+      "delta": 0.12926621160409557
+    },
+    {
+      "seed": 123,
+      "target_id": 2,
+      "domain": "photo",
+      "split": "test",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.9712574850299401,
+      "acc_fused": 0.9850299401197605,
+      "delta": 0.01377245508982039
+    },
+    {
+      "seed": 123,
+      "target_id": 3,
+      "domain": "sketch",
+      "split": "test",
+      "match_mode": "top1",
+      "topk": 1,
+      "alpha": 0.8,
+      "align_mean_std": true,
+      "inject_layers": "layer4.1.conv2",
+      "planned_bn_layers": 1,
+      "acc_base": 0.7414100279969458,
+      "acc_fused": 0.8775769916009163,
+      "delta": 0.13616696360397051
+    }
+  ]
+}

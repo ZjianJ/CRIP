@@ -1,0 +1,57 @@
+# Checkpoints and model weights
+*.pth
+*.pt
+*.h5
+*.hdf5
+*.bin
+*.safetensors
+multiseed_results/checkpoints/
+saved_local_models*/
+dumped_feature_maps*/
+
+# CKA matrices and large NPZ files
+class_selectivity_profile_validation_full_matrices/full_matrices/
+*.npz
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# External baselines (cloned repos)
+external_baselines/
+
+# Server bundle staging
+server_bundle_staging/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results figures (can be regenerated)
+mia_results*/figures/
+inference_overhead_results/figures/
+
+# Conda env
+.env/
+venv/
+
+# Binary archives and PDFs
+*.zip
+*.pdf
+*.docx
+*.pptx

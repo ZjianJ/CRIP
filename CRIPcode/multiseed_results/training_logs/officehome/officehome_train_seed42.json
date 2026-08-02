@@ -1,0 +1,57 @@
+{
+  "dataset": "OfficeHome",
+  "seed": 42,
+  "num_clients": 4,
+  "num_classes": 65,
+  "batch_size": 64,
+  "max_epochs": 300,
+  "patience": 30,
+  "k_shot": 16,
+  "save_dir": "./multiseed_results\\checkpoints\\officehome\\seed_42",
+  "results": [
+    {
+      "seed": 42,
+      "client_id": 0,
+      "domain": "Art",
+      "best_val_acc": 0.6584362139917695,
+      "test_local_acc": 0.5843621399176955,
+      "test_global_acc": 0.49743589743589745,
+      "epochs_trained": 65,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\officehome\\seed_42"
+    },
+    {
+      "seed": 42,
+      "client_id": 1,
+      "domain": "Clipart",
+      "best_val_acc": 0.6605504587155964,
+      "test_local_acc": 0.6567505720823799,
+      "test_global_acc": 0.5237179487179487,
+      "epochs_trained": 91,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\officehome\\seed_42"
+    },
+    {
+      "seed": 42,
+      "client_id": 2,
+      "domain": "Product",
+      "best_val_acc": 0.8333333333333334,
+      "test_local_acc": 0.8400900900900901,
+      "test_global_acc": 0.5429487179487179,
+      "epochs_trained": 110,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\officehome\\seed_42"
+    },
+    {
+      "seed": 42,
+      "client_id": 3,
+      "domain": "Real World",
+      "best_val_acc": 0.8027522935779816,
+      "test_local_acc": 0.7339449541284404,
+      "test_global_acc": 0.5641025641025641,
+      "epochs_trained": 72,
+      "k_shot": 16,
+      "save_dir": "./multiseed_results\\checkpoints\\officehome\\seed_42"
+    }
+  ]
+}

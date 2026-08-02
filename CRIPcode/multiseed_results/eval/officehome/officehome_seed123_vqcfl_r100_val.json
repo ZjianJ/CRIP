@@ -1,0 +1,2014 @@
+{
+  "dataset": "officehome",
+  "method": "VQCFL",
+  "seed": 123,
+  "ckpt_dir": "./multiseed_results\\checkpoints\\officehome\\seed_123",
+  "init_from_ckpt": false,
+  "rounds": 100,
+  "local_epochs": 1,
+  "num_clusters": 2,
+  "num_codewords": 16,
+  "feature_fusion": "mean",
+  "cluster_interval": 10,
+  "vq_beta": 0.25,
+  "vq_loss_weight": 0.03,
+  "vq_loss_decay": 0.99,
+  "quant_loss_gamma": 1.0,
+  "dictionary_loss_zeta": 1.0,
+  "anchor_loss_weight": 0.003,
+  "anchor_loss_decay": 0.99,
+  "anchor_delta": 0.1,
+  "anchor_momentum": 0.9,
+  "anchor_align_alpha": 0.1,
+  "normalize_classifier_weights": true,
+  "round_history": [
+    {
+      "round": 1,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 3,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 4,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 5,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 6,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 7,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 8,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 9,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 10,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 11,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 12,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 13,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 14,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 15,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 16,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 17,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 18,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 19,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 20,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 21,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 22,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 23,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 24,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 25,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 26,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 27,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 28,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 29,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 30,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 31,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 32,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 33,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 34,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 35,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 36,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 37,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 38,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 39,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 40,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 41,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 42,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 43,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 44,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 45,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 46,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 47,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 48,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 49,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 50,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 51,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 52,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 53,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 54,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 55,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 56,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 57,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 58,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 59,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 60,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 61,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 62,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 63,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 64,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 65,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 66,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 67,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 68,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 69,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 70,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 71,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 72,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 73,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 74,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 75,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 76,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 77,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 78,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 79,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 80,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 81,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 82,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 83,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 84,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 85,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 86,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 87,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 88,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 89,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 90,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 91,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 92,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 93,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 94,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 95,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 96,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 97,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 98,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 99,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    },
+    {
+      "round": 100,
+      "clusters": {
+        "0": [
+          "Art",
+          "Clipart"
+        ],
+        "1": [
+          "Product",
+          "Real World"
+        ]
+      }
+    }
+  ],
+  "round_metrics": [
+    {
+      "round": 5,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.37448559670781895
+    },
+    {
+      "round": 5,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.34174311926605505
+    },
+    {
+      "round": 5,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.5337837837837838
+    },
+    {
+      "round": 5,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.5252293577981652
+    },
+    {
+      "round": 5,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.44381046438895577
+    },
+    {
+      "round": 10,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.448559670781893
+    },
+    {
+      "round": 10,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.4243119266055046
+    },
+    {
+      "round": 10,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.6013513513513513
+    },
+    {
+      "round": 10,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.6100917431192661
+    },
+    {
+      "round": 10,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.5210786729645038
+    },
+    {
+      "round": 15,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.51440329218107
+    },
+    {
+      "round": 15,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.5045871559633027
+    },
+    {
+      "round": 15,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.6824324324324325
+    },
+    {
+      "round": 15,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.6513761467889908
+    },
+    {
+      "round": 15,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.588199756841449
+    },
+    {
+      "round": 20,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.5967078189300411
+    },
+    {
+      "round": 20,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.5573394495412844
+    },
+    {
+      "round": 20,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.7297297297297297
+    },
+    {
+      "round": 20,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.6926605504587156
+    },
+    {
+      "round": 20,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.6441093871649427
+    },
+    {
+      "round": 25,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.6049382716049383
+    },
+    {
+      "round": 25,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.5963302752293578
+    },
+    {
+      "round": 25,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.7680180180180181
+    },
+    {
+      "round": 25,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.7087155963302753
+    },
+    {
+      "round": 25,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.6695005402956473
+    },
+    {
+      "round": 30,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.6172839506172839
+    },
+    {
+      "round": 30,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.6123853211009175
+    },
+    {
+      "round": 30,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.7905405405405406
+    },
+    {
+      "round": 30,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.7224770642201835
+    },
+    {
+      "round": 30,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.6856717191197313
+    },
+    {
+      "round": 35,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.5967078189300411
+    },
+    {
+      "round": 35,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.6123853211009175
+    },
+    {
+      "round": 35,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.777027027027027
+    },
+    {
+      "round": 35,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.731651376146789
+    },
+    {
+      "round": 35,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.6794428858011936
+    },
+    {
+      "round": 40,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.6049382716049383
+    },
+    {
+      "round": 40,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.6330275229357798
+    },
+    {
+      "round": 40,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.7927927927927928
+    },
+    {
+      "round": 40,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.7339449541284404
+    },
+    {
+      "round": 40,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.6911758853654878
+    },
+    {
+      "round": 45,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.6090534979423868
+    },
+    {
+      "round": 45,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.6536697247706422
+    },
+    {
+      "round": 45,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.8130630630630631
+    },
+    {
+      "round": 45,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.7362385321100917
+    },
+    {
+      "round": 45,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.703006204471546
+    },
+    {
+      "round": 50,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.6049382716049383
+    },
+    {
+      "round": 50,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.658256880733945
+    },
+    {
+      "round": 50,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.8085585585585585
+    },
+    {
+      "round": 50,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.7408256880733946
+    },
+    {
+      "round": 50,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.7031448497427091
+    },
+    {
+      "round": 55,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.5967078189300411
+    },
+    {
+      "round": 55,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.6536697247706422
+    },
+    {
+      "round": 55,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.8063063063063063
+    },
+    {
+      "round": 55,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.7431192660550459
+    },
+    {
+      "round": 55,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.6999507790155088
+    },
+    {
+      "round": 60,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.5925925925925926
+    },
+    {
+      "round": 60,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.658256880733945
+    },
+    {
+      "round": 60,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.8085585585585585
+    },
+    {
+      "round": 60,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.7454128440366973
+    },
+    {
+      "round": 60,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.7012052189804484
+    },
+    {
+      "round": 65,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.5967078189300411
+    },
+    {
+      "round": 65,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.6605504587155964
+    },
+    {
+      "round": 65,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.8085585585585585
+    },
+    {
+      "round": 65,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.7408256880733946
+    },
+    {
+      "round": 65,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.7016606310693976
+    },
+    {
+      "round": 70,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.5967078189300411
+    },
+    {
+      "round": 70,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.6605504587155964
+    },
+    {
+      "round": 70,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.8085585585585585
+    },
+    {
+      "round": 70,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.7408256880733946
+    },
+    {
+      "round": 70,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.7016606310693976
+    },
+    {
+      "round": 75,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.6090534979423868
+    },
+    {
+      "round": 75,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.6651376146788991
+    },
+    {
+      "round": 75,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.8108108108108109
+    },
+    {
+      "round": 75,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.75
+    },
+    {
+      "round": 75,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.7087504808580242
+    },
+    {
+      "round": 80,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.6049382716049383
+    },
+    {
+      "round": 80,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.6651376146788991
+    },
+    {
+      "round": 80,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.8085585585585585
+    },
+    {
+      "round": 80,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.7522935779816514
+    },
+    {
+      "round": 80,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.7077320057060118
+    },
+    {
+      "round": 85,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.6008230452674898
+    },
+    {
+      "round": 85,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.6651376146788991
+    },
+    {
+      "round": 85,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.8085585585585585
+    },
+    {
+      "round": 85,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.7522935779816514
+    },
+    {
+      "round": 85,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.7067031991216497
+    },
+    {
+      "round": 90,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.6049382716049383
+    },
+    {
+      "round": 90,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.6720183486238532
+    },
+    {
+      "round": 90,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.8085585585585585
+    },
+    {
+      "round": 90,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.7522935779816514
+    },
+    {
+      "round": 90,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.7094521891922504
+    },
+    {
+      "round": 95,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.6090534979423868
+    },
+    {
+      "round": 95,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.6720183486238532
+    },
+    {
+      "round": 95,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.8085585585585585
+    },
+    {
+      "round": 95,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.7522935779816514
+    },
+    {
+      "round": 95,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.7104809957766125
+    },
+    {
+      "round": 100,
+      "domain": "Art",
+      "cluster_id": 0,
+      "acc": 0.6008230452674898
+    },
+    {
+      "round": 100,
+      "domain": "Clipart",
+      "cluster_id": 0,
+      "acc": 0.6720183486238532
+    },
+    {
+      "round": 100,
+      "domain": "Product",
+      "cluster_id": 1,
+      "acc": 0.8085585585585585
+    },
+    {
+      "round": 100,
+      "domain": "Real World",
+      "cluster_id": 1,
+      "acc": 0.7522935779816514
+    },
+    {
+      "round": 100,
+      "domain": "OVERALL",
+      "cluster_id": -1,
+      "acc": 0.7084233826078882
+    }
+  ],
+  "results": [
+    {
+      "method": "VQCFL",
+      "seed": 123,
+      "target_id": 0,
+      "domain": "Art",
+      "split": "val",
+      "match_mode": "vqcfl",
+      "topk": 0,
+      "alpha": 0.1,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.6502057613168725,
+      "acc_fused": 0.6008230452674898,
+      "delta": -0.04938271604938271,
+      "rounds": 100,
+      "local_epochs": 1,
+      "num_clusters": 2,
+      "num_codewords": 16,
+      "cluster_id": 0
+    },
+    {
+      "method": "VQCFL",
+      "seed": 123,
+      "target_id": 1,
+      "domain": "Clipart",
+      "split": "val",
+      "match_mode": "vqcfl",
+      "topk": 0,
+      "alpha": 0.1,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.6422018348623854,
+      "acc_fused": 0.6720183486238532,
+      "delta": 0.029816513761467878,
+      "rounds": 100,
+      "local_epochs": 1,
+      "num_clusters": 2,
+      "num_codewords": 16,
+      "cluster_id": 0
+    },
+    {
+      "method": "VQCFL",
+      "seed": 123,
+      "target_id": 2,
+      "domain": "Product",
+      "split": "val",
+      "match_mode": "vqcfl",
+      "topk": 0,
+      "alpha": 0.1,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.831081081081081,
+      "acc_fused": 0.8085585585585585,
+      "delta": -0.022522522522522515,
+      "rounds": 100,
+      "local_epochs": 1,
+      "num_clusters": 2,
+      "num_codewords": 16,
+      "cluster_id": 1
+    },
+    {
+      "method": "VQCFL",
+      "seed": 123,
+      "target_id": 3,
+      "domain": "Real World",
+      "split": "val",
+      "match_mode": "vqcfl",
+      "topk": 0,
+      "alpha": 0.1,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.786697247706422,
+      "acc_fused": 0.7522935779816514,
+      "delta": -0.0344036697247706,
+      "rounds": 100,
+      "local_epochs": 1,
+      "num_clusters": 2,
+      "num_codewords": 16,
+      "cluster_id": 1
+    }
+  ]
+}

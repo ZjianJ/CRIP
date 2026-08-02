@@ -1,0 +1,2 @@
+﻿dataset,target_domain,seed,client_id,method,layer,target_member_samples,target_nonmember_samples,proxy_in_samples,proxy_out_samples,attack_acc,auc,tpr_at_1fpr,advantage
+domainnet,clipart,42,0,CRIP,layer4.1.conv2,160,152,146,131,0.5064102564102564,0.5331825657894737,0.0125,0.0663651315789473

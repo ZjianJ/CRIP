@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Per-component latency breakdown of CRIP inference (batch size 1, ms).  ``Feat.~Extract'' is the cumulative time of $K$ source-model forward passes; ``Inject'' is the target forward pass with residual injection.  ``FLOPs'' measured over the full CRIP forward pass (source + target).}
+\label{tab:inference_breakdown}
+\begin{tabular}{lcccc}
+\toprule
+Dataset & $K$ & Feat. Extract (ms) & Inject (ms) & FLOPs (G) \\
+\midrule
+    domainnet & 1 & $3.4 \pm 1.2$ & $3.8 \pm 1.3$ & $7.25 \pm 0.00$ \\
+    domainnet & 2 & $6.1 \pm 2.4$ & $4.1 \pm 1.5$ & $10.88 \pm 0.00$ \\
+    domainnet & 3 & $9.8 \pm 3.6$ & $4.3 \pm 1.5$ & $14.51 \pm 0.00$ \\
+    domainnet & 4 & $12.3 \pm 5.2$ & $4.3 \pm 1.6$ & $18.14 \pm 0.00$ \\
+    domainnet & 5 & $15.2 \pm 5.7$ & $4.6 \pm 1.5$ & $21.76 \pm 0.00$ \\
+    officehome & 1 & $2.5 \pm 0.6$ & $3.1 \pm 0.9$ & $7.25 \pm 0.00$ \\
+    officehome & 2 & $5.2 \pm 1.6$ & $3.1 \pm 0.6$ & $10.88 \pm 0.00$ \\
+    officehome & 3 & $7.1 \pm 1.4$ & $3.3 \pm 0.9$ & $14.51 \pm 0.00$ \\
+    pacs & 1 & $2.1 \pm 0.2$ & $2.7 \pm 0.3$ & $7.25 \pm 0.00$ \\
+    pacs & 2 & $4.3 \pm 0.3$ & $2.9 \pm 0.3$ & $10.88 \pm 0.00$ \\
+    pacs & 3 & $6.7 \pm 1.3$ & $3.1 \pm 0.5$ & $14.51 \pm 0.00$ \\
+\bottomrule
+\end{tabular}
+\end{table}

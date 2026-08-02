@@ -1,0 +1,112 @@
+\begin{table*}[t]
+\centering
+\caption{
+Comparison between the Bottom 70% and Top 30% CKA regions.
+For each experimental unit, channel pairs are selected according to their CKA scores.
+Results are reported as mean $\pm$ standard deviation across experimental units.
+}
+\label{tab:cka_region_bottom70_top30}
+
+\setlength{\tabcolsep}{8pt}
+\renewcommand{\arraystretch}{1.12}
+
+\begin{tabular}{llcccc}
+\toprule
+\multirow{2}{*}{Dataset}
+& \multirow{2}{*}{Metric}
+& \multicolumn{2}{c}{CKA Region}
+& \multicolumn{2}{c}{Statistical Comparison} \\
+\cmidrule(lr){3-4}
+\cmidrule(lr){5-6}
+&
+& Bottom 70%
+& Top 30%
+& Top--Bottom
+& $p$-value \\
+\midrule
+
+\multirow{3}{*}{DomainNet}
+& Profile similarity
+& $-0.0006 \pm 0.0041$
+& $0.0181 \pm 0.0098$
+& $0.0187$
+& $1.79 \times 10^{-29}$ \\
+
+& Pearson $r$
+& $0.0034 \pm 0.0041$
+& $0.0694 \pm 0.0426$
+& $0.0660$
+& $1.00 \times 10^{-26}$ \\
+
+& Spearman $\rho$
+& $0.0029 \pm 0.0039$
+& $0.0445 \pm 0.0257$
+& $0.0416$
+& $6.75 \times 10^{-28}$ \\
+
+\midrule
+
+\multirow{3}{*}{PACS}
+& Profile similarity
+& $0.0027 \pm 0.0084$
+& $0.0174 \pm 0.0147$
+& $0.0147$
+& $1.31 \times 10^{-8}$ \\
+
+& Pearson $r$
+& $0.0020 \pm 0.0046$
+& $0.0584 \pm 0.0465$
+& $0.0563$
+& $1.59 \times 10^{-9}$ \\
+
+& Spearman $\rho$
+& $0.0022 \pm 0.0045$
+& $0.0329 \pm 0.0247$
+& $0.0307$
+& $1.46 \times 10^{-10}$ \\
+
+\midrule
+
+\multirow{3}{*}{OfficeHome}
+& Profile similarity
+& $-0.0048 \pm 0.0021$
+& $0.0367 \pm 0.0063$
+& $0.0415$
+& $3.52 \times 10^{-30}$ \\
+
+& Pearson $r$
+& $0.0063 \pm 0.0054$
+& $0.2647 \pm 0.0220$
+& $0.2584$
+& $3.07 \times 10^{-38}$ \\
+
+& Spearman $\rho$
+& $0.0020 \pm 0.0065$
+& $0.1514 \pm 0.0236$
+& $0.1494$
+& $2.13 \times 10^{-28}$ \\
+
+\midrule
+
+\multirow{3}{*}{Overall}
+& Profile similarity
+& $-0.0008 \pm 0.0056$
+& $0.0221 \pm 0.0131$
+& $0.0229$
+& $2.28 \times 10^{-46}$ \\
+
+& Pearson $r$
+& $0.0037 \pm 0.0047$
+& $0.1103 \pm 0.0919$
+& $0.1066$
+& $7.23 \times 10^{-33}$ \\
+
+& Spearman $\rho$
+& $0.0025 \pm 0.0047$
+& $0.0657 \pm 0.0525$
+& $0.0631$
+& $1.63 \times 10^{-33}$ \\
+
+\bottomrule
+\end{tabular}
+\end{table*}

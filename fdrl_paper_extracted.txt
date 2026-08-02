@@ -1,0 +1,1549 @@
+
+
+===== PAGE 1 =====
+3204 IEEE TRANSACTIONS ON NEURAL NETWORKS AND LEARNING SYSTEMS, VOL. 36, NO. 2, FEBRUARY 2025
+Federated Discriminative Representation Learning
+for Image Classification
+Yupei Zhang
+ , Member, IEEE, Yifei Wang
+ , Yuxin Li
+ , Yunan Xu
+ , Shuangshuang Wei,
+Shuhui Liu
+ , and Xuequn Shang
+Abstract— Acquiring big-size datasets to raise the performance
+of deep models has become one of the most critical problems
+in representation learning (RL) techniques, which is the core
+potential of the emerging paradigm of federated learning (FL).
+However, most current FL models concentrate on seeking an
+identical model for isolated clients and thus fail to make full use of
+the data specificity between clients. To enhance the classification
+performance of each client, this study introduces the FDRL,
+a federated discriminative RL model, by partitioning the data
+features of each client into a global subspace and a local subspace.
+More specifically, FDRL learns the global representation for
+federated communication between those isolated clients, which is
+to capture common features from all protected datasets via model
+sharing, and local representations for personalization in each
+client, which is to preserve specific features of clients via model
+differentiating. Toward this goal, FDRL in each client trains a
+shared submodel for federated communication and, meanwhile,
+a not-shared submodel for locality preservation, in which the two
+models partition client-feature space by maximizing their differ-
+ences, followed by a linear model fed with combined features for
+image classification. The proposed model is implemented with
+neural networks and optimized in an iterative manner between
+the server of computing the global model and the clients of
+learning the local classifiers. Thanks to the powerful capability
+of local feature preservation, FDRL leads to more discriminative
+data representations than the compared FL models. Experimental
+results on public datasets demonstrate that our FDRL benefits
+from the subspace partition and achieves better performance
+on federated image classification than the state-of-the-art FL
+models.
+Index Terms — Dataset privacy, deep representation learn-
+ing (RL), federated learning (FL), image classification, neural
+networks.
+I. I NTRODUCTION
+R
+REPRESENTATION learning (RL) has attracted a great
+amount of attention in image processing [1], [2], [3],
+Manuscript received 10 February 2023; revised 7 October 2023; accepted 22
+November 2023. Date of publication 6 December 2023; date of current version
+6 February 2025. This work was supported in part by the National Natural
+Science Foundation of China under Grant 62272392, Grant U1811262, and
+Grant 61802313; in part by the Key Research and Development Program of
+China under Grant 2020AAA0108504; and in part by the Research Funding
+on International Talent Cultivation at Northwestern Polytechnical University
+(NPU) under Grant GJGZZD202202. (Corresponding authors: Yupei Zhang;
+Xuequn Shang.)
+The authors are with the School of Computer Science, Northwestern
+Polytechnical University, Xi’an 710129, China, and also with the Big Data
+Storage and Management MIIT Laboratory, Xi’an 710129, China (e-mail:
+ypzhaang@nwpu.edu.cn; shang@nwpu.edu.cn).
+This article has supplementary downloadable material available at
+https://doi.org/10.1109/TNNLS.2023.3336957, provided by the authors.
+Digital Object Identifier 10.1109/TNNLS.2023.3336957
+natural language processing [4], deep and machine learning
+[5], [6], [7] in the past decades. Therein, deep feature learning
+is considered the most promising technique and has become
+the benchmark for a wide range of applications [5]. Despite the
+significant advancements in deep models and their increasingly
+powerful performance, the size of data and the associated large
+number of parameters pose a bottleneck [8]. This bottleneck
+limits the application of deep models in situations where
+data acquisition is high-cost, rare-event, or rigid-condition,
+e.g., disease therapy [9], astronomical observation [10], and
+behavior analysis [11].
+There are two main solutions to the aforementioned bottle-
+neck: reducing the parameter space and acquiring more data.
+The former approach aims to shrink the feature-spanned space
+in which the learning algorithm of a model seeks the optimal
+solution with the given empirical data. Feature engineering
+is a typical method utilized here, including feature selection,
+e.g., LassoNet [12] and feature extraction, e.g., autoencoder
+[13]. Although these approaches could enhance the per-
+formance of downstream tasks, they suffer from the rigid
+situations caused by their use of small datasets, which can
+result in models that are insufficient for dealing with real-
+world complexity. To feed models with more experience,
+the latter method is to acquire more data and has attracted
+growing attention in recent years, such as data augmentation
+[14], crowd annotation [15], data fusion [16], and contrastive
+learning [17]. Nevertheless, these methods often incur high
+labor costs, introduce agnostic feature noises, and warp raw
+data distributions. Besides, transfer learning [18] has likewise
+achieved promising results in natural language processing [19]
+and visual recognition [20], while it suffers from heterogeneity
+between source and target datasets, and may inundate the
+small-size target data. Currently, efforts are devoted to seeking
+inspiring ways to acquire data [21].
+Acquiring a large dataset for improving deep models incurs
+three significant challenges. 1) Data heterogeneity, where
+discrepant data generators position many datasets into different
+feature spaces, e.g., multimodel or multiview data, making it
+challenging to fully utilize data-specific features [22]. 2) Data
+non-IID distribution, where datasets are sampled from different
+distributions and potentially mislead the model training [23].
+3) Data privacy protection, where data properties are sensitive
+and data sharing is prohibited, e.g., patient information, bank
+records, and personal behaviors [9], [24]. To fuse multi-
+source data, the study of multimodel data analytics attracts
+intensive consideration, giving rise to substantial models for
+deep multiview/model learning and cross-model learning [25].
+2162-237X © 2023 IEEE. Personal use is permitted, but republication/redistribution requires IEEE permission.
+See https://www.ieee.org/publications/rights/index.html for more information.
+Authorized licensed use limited to: University of Surrey. Downloaded on July 01,2026 at 15:39:23 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+===== PAGE 2 =====
+ZHANG et al.: FEDERATED DISCRIMINATIVE REPRESENTATION LEARNING FOR IMAGE CLASSIFICATION 3205
+Nevertheless, the fusion methods usually centralize all data
+into a single server, ignoring the problem of data privacy in
+challenge 3). Toward this issue, the newly emerging federated
+learning (FL) allows us to handle all the above challenges and
+rapidly grasps the eyes in various machine-learning studies
+and a lot of real-world applications [9], [24], [26], [27], [28].
+FL is to train machine-learning models by enabling many
+clients to collaborate in parameter learning and communicating
+with each other in the server, where the clients hold their
+private datasets without sharing [24], [26]. The FL strategy
+was first introduced to train a high-quality centralized model
+for all the tasks of both participants and new clients [29].
+While some works have focused on model-sharing strategies
+to improve the global model [30], [31], [32], personalized
+FL (pFL) has emerged as a popular approach to achieve
+better performance in individual clients [33], [34]. Recent
+pFL studies can be grouped into three categories: 1) fine-
+tuning the single global model for each client, e.g., FedRep
+[35] learning a local head; 2) balancing between the global
+and local models, e.g., Ditto introducing a regularization for
+personalization [36]; and 3) aggregating the global model
+and local models, e.g., Fedala learning weights for the com-
+bination [34]. Besides, clustered FL (CFL) [37], [38], [39]
+divides clients into groups based on their similarity for FL
+communications.
+However, there is still a lack of models that can fully retain
+the local features of clients for pFL. Methods in category
+1) often consider personalization after the global model train-
+ing, resulting in the big loss of local feature information of
+clients [40]. Methods in category 2) usually seek a tradeoff
+between the global and local features, which can lead to the
+cancellation of many discriminative features for clients [41].
+Methods in category 3) are usually to integrate the global
+model and local models through weights [42], but fail to
+explicitly consider the personalization in FL at the feature
+level. Finally, CFL cannot provide sufficient personalization
+for individual clients. These works demonstrate that both the
+features transferred from other clients by the global model
+and the features extracted from the local client are necessary
+to improve FL performance.
+A. Our Method and Contribution
+In the FL paradigm, discriminative features stem from two
+sources: the client and other clients [33]. On the one hand, the
+global model captures shared features that are discriminative
+for all clients, in which the features personalized to individual
+clients are eliminated. On the other hand, local training aims
+to capture discriminative features that are specific to the client,
+where these features are less useful for other clients but quite
+valuable for local classification. Therefore, it is necessary to
+learn shared and nonshared features separately to reduce the
+missing of specific discriminative features and achieve a fully
+discriminative representation for each client.
+The approach of learning the shared and specific rep-
+resentations has been exploited in various fields, including
+transfer learning [43], where prior knowledge from a source
+domain is integrated to improve classification performance in a
+target domain, and discriminative subspace learning [44], [45],
+where both global and local data structures are considered to
+learn discriminative features. These studies demonstrate the
+effectiveness of considering both shared and specific features
+in enhancing discriminative RL. Toward pFL, FedRep attempts
+this approach, but it just learns a local head for each client
+based on the shared representation [35].
+To this end, this article puts forth FDRL, a novel federated
+discriminative RL model. FDRL is composed of three modules
+for an individual client, i.e., a shared model, a not-shared
+model, and a local head. The shared model aims to capture the
+discriminative features shared between all clients through FL
+communications. The not-shared model is designed to extract
+the specific discriminative features that can not participate in
+FL communications. The local head aims to learn a classifier
+based on the combination of shared and not-shared representa-
+tions. In particular, FDRL integrates a model-difference term
+and a representation-difference term to reduce the overlapping
+between the shared and not-shared models. By learning these
+features separately, FDRL enriches the overall discriminative
+power of the learned representations.
+In the task of federated image classification, FDRL benefits
+from the discriminative representation and thus results in better
+performance in clients than the state-of-the-art FL models. Our
+major contributions lie in the following threefold aspects.
+1) Our article introduces a novel framework for FL called
+FDRL, which focuses on discriminative RL. In contrast
+to existing pFL models, FDRL learns an individual
+nonshared model in each client, thereby retaining all
+local discriminative features relevant to each client-
+specific task.
+2) This study develops two network-based implementations
+by using fully connected networks (FCNs) and convolu-
+tional neural networks (CNNs) for FDRL. With the two
+implementations, FDRL can handle both structured and
+unstructured data, even multimodel data, via combining
+the two network architectures.
+3) Our proposal introduces a representation distance and a
+model distance to encourage the difference between the
+globally shared model and those nonshared models. By
+using this approach, FDRL achieves better performance
+in image classification experiments with a slightly addi-
+tional time cost. In addition, we provided a convergence
+analysis for theoretical guarantees.
+The rest of the article is structured as follows. In Section II,
+we provide an introduction to FL and related works. Section III
+outlines the proposed framework, FDRL. The two implemen-
+tations using deep networks are described in Section IV.
+In Section V, we present the evaluations conducted on four
+commonly used image datasets along with the encouraging
+results. Finally, Section VI concludes the article.
+II. R ELATED WORK
+In this section, we review two research fields, i.e., the long-
+standing RL [5], [6] and the recently emerging FL [24], [27].
+To be coincident, this article uses italic lowercase letters for
+variables (e.g., x), bold lowercase letters for vectors (e.g., x),
+bold capital letters for matrices (e.g., X), italic capital letters
+for sets (e.g., X), and calligraphic letters for mappings or
+functions (e.g., X ).
+A. Representation Learning
+Data representation has been studied for a long history,
+from principal components analysis [46] to deep feature
+Authorized licensed use limited to: University of Surrey. Downloaded on July 01,2026 at 15:39:23 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+===== PAGE 3 =====
+3206 IEEE TRANSACTIONS ON NEURAL NETWORKS AND LEARNING SYSTEMS, VOL. 36, NO. 2, FEBRUARY 2025
+Fig. 1. Typical FL framework (left) and our motivation from the average operator in the server (middle) and the feature representation in clients (right). The
+framework includes four steps: 1⃝ training local models, 2⃝ submitting to communication, 3⃝ calculating the global model, and 4⃝ updating local models.
+C1, C2, and C3 are three clients.
+learning [5], with the aim of seeking a latent representation
+space where data distribution is more friendly with the target
+task than the raw ambient space, e.g., dictionary learning [3],
+[47], manifold learning [48], and matrix factorization [49].
+Denote a dataset by X = { (x1, y1), (x2, y2), . . . , (xn, yn)},
+where xi ∈ Rd is a d-dimensional data sample and yi is its
+label. Let R be the representation function with a parameter
+matrix W. Then, RL can usually be formulated into
+arg min
+W
+n∑
+i=1
+Lt (RW(xi )) + λE(W) (1)
+where Lt (·) is the loss function of the task indicated by t, E is
+a regularization imposed on the model parameters W, and λ
+is the tradeoff parameter between loss and its regularization.
+Usually, Lt = ∥ RW(xi ) − xi ∥2
+2 for unsupervised cases [13],
+[46], and Lt = ∥RW(xi ) − yi ∥2
+2 for supervised cases [2], [3],
+[6]. To introduce the priors of parameter structures, E(W) is
+often set to ∥W∥2 for isotropic decay [50], ∥W∥1 for sparsity
+[3], and ∥W∥⋆ for low-rank structure [51].
+Deep feature learning is one of the most popular RL, which
+develops artificial neural networks (ANNs) to fit the unknown
+representation mapping since a multilayer ANN is capable of
+approximating arbitrary nonlinear functions [5]. Autoencoder
+is a typical unsupervised deep model that learns RW(xi ) =
+RWd (RWe (xi )) where RWe (·) is an encoder and RWd (·) is
+a decoder [13]. While for supervised cases, CNNs show their
+powers in a wide range of fields by performing the convolution
+operations to implement RW(xi ) capturing the local structure
+of the data [5], [52]. To extract latent features from graph data,
+graph neural network (GNN) and graph convolution network
+(GCN) were both proposed by using the normalized graph
+Laplacian for convolutions [53]. However, current deep models
+often struggle with their large parameter spaces, which demand
+a significant amount of data samples, although various data
+amplifications [14] have been studied in recent years.
+Multimodel deep feature learning allows networks to learn
+from richer features and more data by incorporating many data
+distributions into a whole for classification [25]. By combining
+data from different modalities/sources/views, deep models can
+learn more robust and discriminative features and thus achieve
+better performance on clustering [54] and classification [52].
+However, this strategy frequently faces challenges in scenarios
+where datasets cannot be centralized due to privacy concerns.
+B. Federated Learning
+A promising approach to addressing the requirements of
+big data is allowing privacy-protected data sources to jointly
+train their models, which is able to potentially leverage the
+strengths of each participant and yield enhanced performance
+[16], [21]. This approach has already been achieved by the
+novel schema of FL [24], [27], [29]. Given privacy-protected
+datasets, i.e., subtasks or clients, {X 1, X 2, . . . ,X m}, denote
+the m local model parameters by W = { W1, W2, . . . ,Wm},
+the current FL can be formulated in mathematics into
+arg min
+W∗,W
+m∑
+t=1
+GW∗
+( nt∑
+i=1
+Lt (MWt (xi )) + λE
+(
+Wt )
+)
+(2)
+where GW∗(·) indicates the global model with parameter W∗,
+nt is the number of samples in the tth dataset, and M(·) is the
+local model. FedAvg [55] simply lets W∗ = ∑m
+t=1 Wt /m in
+the server and then employs W∗ to update the local model
+for each client [30]. While FedAvg is known to struggle
+with non-IID data, FedProx [56] introduces E(Wt ) = ∥Wt −
+W∗∥2
+2 to restrict the difference between the local model and
+the global model, which is also adopted in Ditto [36]. Besides,
+many FL models have been developed to pursue a better global
+model W∗, e.g., FedNova [57], SCAFFOLD [58], and MOON
+[26]. To train FL models, the iterative manner is usually
+employed, as shown in Fig. 1(left). During a communication
+round, each user trains their client models MWi on the
+respective datasets and then submits them to calculate the
+server model, followed by distributing MW∗ to update all
+client models.
+The goal of FL is to actually learn powerful representation
+by means of a large number of isolated clients. Collins et al.
+[35] introduced FedRep to learn a shared data representation
+across clients, followed by a local head for classification.
+Zhang et al. [59] proposed a federated unsupervised RL
+approach by using a dictionary module to aggregate data
+representations from clients and an alignment module to align
+each client’s representation with a base model trained on
+public data. Bui et al. [60] split the client model into federated
+parameters for character representation and private parameters
+for user representation. Zhang et al. [61] presented a dou-
+bly contrastive RL model by reforming the FL framework.
+Countless works have been reviewed in [24], [27], [28], and
+[33]. Among these works, most studies contribute to pFL by
+maintaining more client-specific features in addition to the
+shared representation [33], [34], [35], [36], [59], [60], [61].
+However, the current pFL models often learn the specific
+features based on shared features [35], or seek a balance
+between them [36], or integrate them by weights [34]. Thus,
+they fail to consider the specific features with respect to
+Authorized licensed use limited to: University of Surrey. Downloaded on July 01,2026 at 15:39:23 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+===== PAGE 4 =====
+ZHANG et al.: FEDERATED DISCRIMINATIVE REPRESENTATION LEARNING FOR IMAGE CLASSIFICATION 3207
+the client task, which may be eliminated due to the model
+aggregation in the server.
+III. P ROPOSED FDRL
+This section presents our motivation, the objective function
+of FDRL, the proposed iterative optimization algorithm, and
+the convergence analysis in theory.
+A. Motivation
+In general, the canonical schema used in current FL models
+is to achieve an average global model in the central server.
+To have an intuition, Fig. 1(middle) shows the relationship
+between the global model and local models during FL com-
+munication, taking a typical FL model with five clients as an
+example. Assume that optimal classifiers have been achieved
+for the five clients, denoted by MWi , i ∈ { 1, 2, 3, 4, 5}. Let
+the model of MW∗ be the global model. It can usually be
+W∗ =
+5∑
+i=1
+pi × Wi (3)
+where pi is the weight assigned to the model MWi depended
+on the local data, e.g., pi = 1/5 here. Hence, there exists a
+model bias between MWi and MW∗, which can be defined in
+this study as
+ˆWi = dist
+(
+W∗, Wi )
+(4)
+where dist (A, B) is to measure the difference between A
+and B. This bias in (4) leads to the fact that the global model
+is generally hard to be the optimal classifier for a client. Ditto
+adjusts the global model toward local ideal models [36], while
+Fedala achieves the average between the global model and the
+local model in an individual client [34]. However, they fail to
+capture full discriminative information specific to each client.
+From the perspective of RL, in the FL, the global model
+mainly captures the common subspace while potentially ignor-
+ing those personalized features. Fig. 1(right) shows the feature
+spaces resulting from three local datasets, where g is the shared
+feature and si depends on the local data. For this case, an FL
+method has the potential of encouraging the global model
+MW∗ to fit the feature g more and more in an iterative manner.
+As showed in (4), si is pushed into the biased ˆWi in client i.
+To mitigate this issue, FedRep trains the local head for each
+client. Nevertheless, it trains the local head in the subspace
+of g [35], resulting in the discarding of local discriminative
+features of clients.
+Inspired by this drawback, an intuitive strategy is to append
+another mapping function, i.e., a not-shared model ˆM ˆWi ,
+to learn the dist(·) and the Wi shown in (4). With this strategy,
+our FDRL not only learns the shareable representation by the
+global model but also captures the specific representation by
+local models, yielding informative data representation.
+B. Objective Function
+The proposed FDRL introduces the strategy of partitioning
+the local data features into a shared subspace and a not-shared
+subspace. Let M ˜Wt and M ˆWt be the shared model and the
+not-shared model in client t, respectively. Then, we can have
+MWt = Ft
+(
+M ˜Wt , M ˆWt
+)
+(5)
+where Ft (·) is an integration function. We substitute (5)
+into (2) and arrive at the following FL objective :
+arg min
+W∗,W
+m∑
+t=1
+GW∗
+( nt∑
+i=1
+Lt
+(
+Ft
+(
+M ˜Wt (xi ), M ˆWt (xi )
+))
+)
+(6)
+where W = {{ ˜W1, ˆW1}, { ˜W2, ˆW2}, . . . ,{ ˜Wm, ˆWm}}.
+To enlarge the separation between the two submodels of a
+local model, we here introduce a regularization term into (6),
+which can be expressed as
+E
+(
+Wt )
+= S
+(
+M ˜Wt , M ˆWt
+)
+(7)
+where S(A, B) measures the similarity between A and B.
+This similarity often involves differences in model and rep-
+resentation [47], [61]. Model differences refer to differences
+in the architecture or parameters, which can prevent overfitting
+and improve generalization. Representation differences refer to
+differences in the data features that the models capture for the
+task at hand, which can boost representation discrimination
+and improve classification performance. This study integrates
+both of them to regularize the model training of our FDRL in
+light of their complementary effects.
+The model difference in FDRL aims to achieve the distance
+between the two parameter matrixes of these submodels. By
+using the famous exponential kernel, the similarity function is
+defined as
+Sm
+(
+M ˜Wt , M ˆWt
+)
+= exp
+(
+− ∥ ˜Wt − ˆWt ∥F
+2σ 2
+)
+(8)
+where σ is the width parameter, ∥A∥F is the Fibonacci norm
+of the matrix A, and exp (·) is the exponential function.
+The representation difference aims to sum distances between
+all data representations from the two submodels. The distance
+function is here defined as
+Sr
+(
+M ˜Wt , M ˆWt
+)
+=
+nt∑
+i=1
+1
+C0
+∥M ˜Wt (xi )T · M ˆWt (xi )∥ (9)
+where C0 > 0 is a normalization parameter. Meanwhile, Sr
+measures the overlap between global and local representations.
+Therefore, the objective function in FDRL is then achieved
+by combining (8) and (9) with (6), i.e.,
+arg min
+W∗,W
+m∑
+t=1
+GW∗
+( nt∑
+i=1
+Lt
+(
+Ft
+(
+M ˜Wt (xi ), M ˆWt (xi )
+))
++αSm
+(
+M ˜Wt , M ˆWt
+)
++ βSr
+(
+M ˜Wt , M ˆWt
+))
+(10)
+where α ≥ 0 and β ≥ 0 are two balance parameters. When
+α = 0, FDRL considers representation difference only while
+model difference only if β = 0. Note that σ in Sm is removed
+as it leads to a constant term in the minimization (10), while
+C0 in Sr can be absorbed by redefining β ≜ β/C0.
+C. Federated Optimization
+To tackle the optimization problem in (10), we adopt the
+usual iterative strategy of alternately optimizing the parameter
+set W and the matrix W∗. Like many FL frameworks, FDRL
+learns local models in clients and calculates the global model
+in the server. This major process can be shown as follows.
+Authorized licensed use limited to: University of Surrey. Downloaded on July 01,2026 at 15:39:23 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+===== PAGE 5 =====
+3208 IEEE TRANSACTIONS ON NEURAL NETWORKS AND LEARNING SYSTEMS, VOL. 36, NO. 2, FEBRUARY 2025
+1) Local Model Optimization in Clients: With fixing W∗,
+the problem in (10) degrades into
+arg min
+W
+m∑
+t=1
+( nt∑
+i=1
+Lt
+(
+Ft
+(
+M ˜Wt (xi ), M ˆWt (xi )
+))
++αSm
+(
+M ˜Wt , M ˆWt
+)
++ βSr
+(
+M ˜Wt , M ˆWt
+))
+. (11)
+To protect data privacy, FDRL optimizes W in (11) in the
+separated clients without any communications, i.e.,
+arg min
+Wt
+nt∑
+i=1
+Lt
+(
+Ft
+(
+M ˜Wt (xi ), M ˆWt (xi )
+))
++ αSm
+(
+M ˜Wt , M ˆWt
+)
++ βSr
+(
+M ˜Wt , M ˆWt
+)
+(12)
+which is the optimization subproblem in the tth client. Thus,
+Wt is updated by a gradient descent (GD) step as
+Wt
+j+1 = Wt
+j − η∇Wt
+j Lt
+(
+Wt
+j
+)
+− α∇(
+˜Wt
+j , ˆWt
+j
+)Sm
+(˜Wt
+j , ˆWt
+j
+)
+− β∇(
+˜Wt
+j , ˆWt
+j
+)Sr
+(˜Wt
+j , ˆWt
+j
+)
+(13)
+where ∇L is to compute the gradient wrt the parameters, η is
+the learning rate and j indicates the jth training epoch in the
+tth local model. After τ GD steps, FDRL submits ˜Wt
+τ to the
+server in one communication round.
+2) Global Model Optimization in Server: With fixing W,
+the problem in (10) then degrades into
+arg min
+W∗
+m∑
+t=1
+GW∗(et ) (14)
+where et is a constant that results in the FL privacy protection
+as there are no samples uploaded to the server. Since the global
+model is expected to capture the common pattern from all the
+clients, FDRL delivers all shared submodels ˜Wts to the server
+and then achieves
+W∗
+k =
+m∑
+t=1
+pt ˜Wt
+k (15)
+where k is the kth iteration and pt = 1/m for simplicity.
+By (15), FDRL returns the global model W∗ to update local
+models Wt in clients, respectively.
+With (13) and (15), FDRL implements a communication
+round between the server and clients. After K rounds, it con-
+verges to a stable model. Fig. 2 shows the proposed FDRL,
+where M ˜Wt , M ˆWt , t ∈ { 1, . . . ,m} and Ft are achieved by
+utilizing the shared model, the not-shared model and the local
+head, respectively. Algorithm 1 shows the proposed alternative
+optimization method that selects a random subset of clients to
+participate in the FL training in a communication round, where
+FDRL employs the stochastic GD (sgd).
+D. Convergence Analysis
+This section provides insights into the convergence analysis
+of the FDRL algorithm and our motivation in theory. To seek
+a convergence bound, we make the following assumptions as
+those used in previous works [23], [62].
+At first, we here denote by Gt the local objective function
+of client t, i.e., the function in (12), and G the global objective
+function, i.e., the function in (14). Besides, let G+ be the
+minimum value of G and G+
+t be the minimum value of Gt.
+To be convenient, we abuse Wt
+k to represent the parameter of
+the tth local model in the kth iteration.
+Assumption 1: Each local function Gt of the tth client,
+where t ∈ { 1, 2, . . . ,m}, is L-Lipschitz smooth. For
+∀k1, k2 > 0
+Gt
+(
+Wt
+k1
+)
+− Gt
+(
+Wt
+k2
+)
+≤ ⟨
+(
+Wt
+k1 − Wt
+k2
+)
+, ∇Gt
+(
+Wt
+k2
+)
+⟩
++ L
+2 ∥Wt
+k1 − Wt
+k2 ∥2 (16)
+where ⟨A, B⟩ = ATB.
+Assumption 2: Each local objective function Gt of client t
+is µ-strongly convex. For ∀k1, k2 > 0
+Gt
+(
+Wt
+k1
+)
+− Gt
+(
+Wt
+k2
+)
+≥ ⟨
+(
+Wt
+k1 − Wt
+k2
+)
+, ∇Gt
+(
+Wt
+k2
+)
+⟩
++ µ
+2 ∥Wt
+k1 − Wt
+k2∥2. (17)
+Assumption 3: Let ξ t
+k be a batch of data uniformly sampled
+from the tth client. For any k ∈ {1, 2, . . . ,K }, the variance of
+stochastic gradients in each client is bounded by
+E∥∇Gt
+(
+Wt
+k; ξ t
+k
+)
+− ∇Gt
+(
+Wt
+k
+)
+∥2 ≤ σ 2
+t (18)
+where E is the expectation and σ 2
+t is a constant for client t.
+Assumption 4: For any client, the expectation of the
+squared norm of stochastic gradients is uniformly bounded
+by
+E∥∇Gt
+(
+Wt
+k; ξ t
+k
+)
+∥2 ≤ G2 (19)
+where G2 is a constant for all clients.
+Assumption 5: For partial client participation, denote by Sk
+the subset that contains T activate clients in the kth commu-
+nication round. Assume the T clients are uniformly sampled
+from {1, 2, . . . ,m} without replacement. Let pt = 1/m for all
+clients. The update of FDRL in the server performs
+W∗
+k =
+∑
+t∈Sk
+m
+T pt ˜Wt
+k (20)
+where m/T is imposed to normalize all pt’s in Sk.
+For the FDRL model, we let [ ˜Wk, ˆWk, Hk] be the model
+parameters after k rounds, where Hk is added as the parameter
+of the integration function in (5). Specifically, we denote the
+expectation of the variance between our FDRL model and the
+optimal solution after the first communication round by
+ϵ1 = E∥
+[
+W∗
+1, ˆW1, H1
+]
+−
+[˜W+, ˆW+, H+]
+∥2
+where ( ˜W+, ˆW+, H+) is the optimal parameter of FDRL.
+Theorem 1: (All m clients participate in each communica-
+tion round). Let Assumptions 1–4 all hold. When choosing
+κ = L/µ, γ = max{8κ, τ } and ηk = 2/(µ(γ + k)), we have
+E
+[
+G
+([
+W∗
+K , ˆWK , HK
+])]
+− G+ ≤ κ
+(
+4B + µ2γ ϵ1
+)
+2µ(γ + K − 1) (21)
+where K is the number of communication rounds and
+B =
+m∑
+t=1
+p2
+t σ 2
+t + 6L0 + 8(τ − 1)2G2
+where 0 = G+ − ∑m
+t=1 pt G+
+t .
+proof. See Appendix C in the supplement materials. □
+Authorized licensed use limited to: University of Surrey. Downloaded on July 01,2026 at 15:39:23 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+===== PAGE 6 =====
+ZHANG et al.: FEDERATED DISCRIMINATIVE REPRESENTATION LEARNING FOR IMAGE CLASSIFICATION 3209
+Fig. 2. Proposed FDRL framework. The server calculates the global model by the average operator, while each client calculates a local model composed of
+a shared submodel, a not-shared submodel, and a local head.
+Algorithm 1 FDRL
+Parameters: Participation rate r, learning rate η, α, β; number
+of local updates τ; number of communication rounds K .
+Initialization W ∗
+0, ˆW0
+0, · · · , ˆWm
+0
+for k = 1, 2, . . . ,K do
+Server chooses a random subset of clients Tk of size rm
+Server sends global model W∗
+k−1 to these clients
+for each client t in T k in parallel do
+Client t initializes ˜Wt
+k = W∗
+k−1, ˆWt
+k = ˆWt
+k−1
+Client t makes τ updates to training local model
+for j = 1 to τ do
+˜Wt
+k, j , ˆWt
+k, j = sgd( ˜Wt
+k, j−1, ˆWt
+k, j−1) as Eq. (13)
+end
+Client t sends the submodel ˜Wt
+k,τ to the server
+end
+for each client t not in T k do
+Set ˆWt
+k,τ = ˆWt
+k−1,τ
+end
+The server computes the new global model by Eq. (15).
+end
+Theorem 2: (Partial clients participate in each communica-
+tion round). Let Assumptions 1–5 all hold. Then
+E
+[
+G
+([
+W∗
+K , ˆWK , HK
+])]
+− G+ ≤ κ
+(
+4(B + C) + µ2γ ϵ1
+)
+2µ(γ + K − 1)
+(22)
+where C = ((4(m − T ))/(T (m − 1)))τ 2G2.
+proof. See Appendix D in the supplement materials. □
+As shown in the two theorems, ϵ1 contributes to the scale of
+the convergence bound. If local models in clients are trained
+with appropriate epochs τ, keeping ˆWK and HK out of FL
+communication can effectively reduce ϵ1. That can be achieved
+when checking on each client. Note that this key observation
+is actually our motivation shown in Fig. 1(middle).
+IV. M ODEL IMPLEMENTATION
+This section presents two implementation approaches for
+the FDRL algorithm by utilizing deep models, i.e., FCNs and
+CNNs.
+A. FDRL With FCNs
+This implementation adopts FCNs to learn all mentioned
+functions in (10). To be specific, we used fully connected
+layers for both shared models M ˜Wt and not-shared models
+M ˆWt in clients. Simply, we also employed a fully connected
+layer for the integration function Ft (·). Finally, this model
+computes Lt (·) on data point (xi , yi ) by employing the cross
+entropy (CE) for each client, i.e.,
+Lt (xi ) = − 1
+nb
+ct∑
+j=1
+log exp
+(
+oi, j
+)
+∑ct
+h=1 exp
+(
+oi,h
+)I(yi = j) (23)
+where nb is the batch size in model training, ct is the total
+number of labels in client t, oi, j is the output of the ith data
+point belonging to label j, and I(·) is the indicator function,
+i.e., I(yi = j) = 1, otherwise 0. More details of the models
+in experiments are shown in Table I. In addition, we named
+the network parameters for the shared model or the not-shared
+model in each client to avoid confusion in FL communications.
+B. FDRL With CNNs
+This implementation adopts CNNs to approximate the
+objective function in (10). Specifically, we used a network
+Authorized licensed use limited to: University of Surrey. Downloaded on July 01,2026 at 15:39:23 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+===== PAGE 7 =====
+3210 IEEE TRANSACTIONS ON NEURAL NETWORKS AND LEARNING SYSTEMS, VOL. 36, NO. 2, FEBRUARY 2025
+TABLE I
+TWO NETWORK ARCHITECTURES FOR FDRL IN EXPERIMENTS
+composed of convolutional layers and FCNs for both shared
+models M ˜Wt and not-shared models M ˆWt in clients. Like
+FDRL with FCN, FDRL with CNN also uses a fully connected
+layer for the integration function Ft (·). Finally, the classifi-
+cation error Lt (·) is computed by (23). More details of the
+models used in experiments are shown in Table I. Note that
+the shared and not-shared models can utilize different network
+architectures, which we left in future work.
+V. E XPERIMENTS
+This section shows our experiments on four publicly
+available image datasets. We first visualized the achieved
+representations in different layers to investigate the benefits
+of the subspace separation. Then, FDRL was evaluated in
+simulated situations of FL to classify natural images and
+compared with the state-of-the-art FL models. We finally made
+insights into the FDRL parameter effects on the classification
+performance. Our codes have already been made available at
+https://github.com/ypzhaang/FDRL.
+A. Used Datasets
+1) MNIST: This dataset is composed of fixed-size and
+centered images of handwritten digits 0–9, divided into 60 000
+examples for training and 10 000 examples for testing. Each
+image has 28 × 28 gray pixels. In experiments, we reshaped
+each image into a vector. The first row in Fig. 3 shows
+examples.
+2) Fashion-MNIST: This dataset consists of clothing prod-
+uct images, such as trousers and dresses. It has 60 000
+examples for training and 10 000 examples for testing. Every
+image with 28 × 28 gray pixels is reshaped into a vector
+for model training. The second row in Fig. 3 shows several
+example images.
+3) CIFAR10: This dataset is the color image dataset con-
+taining ten kinds of objects. Each class has 6000 images, while
+the whole dataset is divided into a training set of size 50 000
+and a test set of size 10 000. Each image with the size of
+32 × 32 is a three-channel color RGB image. Several example
+images are shown in the third row in Fig. 3.
+4) CIFAR100: This dataset contains 100 categories of
+object images of size 32 × 32. It has 60 000 images in total,
+where each object has 600 images divided into 500 for training
+and 100 for testing. The last row in Fig. 3 displays example
+images. Specifically, both CIFAR10 and CIFAR100 are labeled
+subsets of the tiny image dataset.
+B. Experimental Settings
+Toward the FL, we partitioned the training set in hands into
+m subsets, where per subset contains about n/m samples from
+randomly drawn 1 ≤ q ≤ c categories. In experiments, we set
+r = 0.1, K = 200, τ = 5, and η = 0.1.
+To setup the proposed FDRL model, we, respectively,
+evaluated α, β ∈ { 0, 0.2, 0.5, 1, 5, 10} on the training set by
+using fivefold cross-validation. With the same splitting strategy
+on the test datasets, we calculated evaluation metrics for each
+client, where the FL accuracy is
+ACCFL = 1
+n
+m∑
+t=1
+nt∑
+i=1
+I
+(
+yi = ˆyi
+)
+(24)
+where ˆyi is the predicted label to the data point xi.
+To investigate the superiority of FDRL, we compared it with
+the state-of-the-art FL methods, including FedAvg [55], Ditto
+[36], FedPer [63], FedProx [56], LG-FedAvg [64], FedRep
+[35], and FedALA [34]. In addition, we adopted FDRL with
+FCN on MNIST and Fashion-MNIST and adopted FDRL with
+CNN on CIFAR10 and CIFAR100.
+C. Representation Visualization
+This experiment aims to have deep insights into the impacts
+of the introduced strategy of federated RL. We used MNIST
+and CIFAR10 to train FDRL with FCN and FDRL with CNN,
+respectively. In FDRL, m = 80, q = 2, α = 1, and β = 1. The
+proposed model was then trained on the training sets until the
+loss was convergent. To make feature visualizations, we pro-
+jected the 64-D representation into 2-D by performing the
+t-distributed stochastic neighbor embedding (t-SNE) method
+[65] on MNIST. For CIFAR10, we showed the deep image
+features of size 14 × 14 learned from the final convolution
+layer of the CNN part.
+Fig. 4 shows 2-D scatter plots for six clients that are
+randomly drawn from all 80 participants. The shared features,
+the not-shared features, and the combined features are therein
+given in the first, second, and third rows, respectively. As is
+shown, the shared features are weak in partitioning data points
+from different classes, while the not-shared features can yield
+better performance. Finally, the combination of the shared and
+not-shared features results in the biggest margin between dif-
+ferent classes of digit images among the three representations.
+More results can be found in the supplementary materials.
+Fig. 5(first) shows 2-D scatter plots for ten clients randomly
+drawn from all 80 participants. In this figure, the left scatter
+displays the shared representations of all mentioned samples,
+where colors indicate different clients. As is shown therein,
+there is a mass of overlaps between clients. On the other hand,
+the right scatter illustrates the not-shared representations that
+identify the ten clients exactly.
+Fig. 5(second) shows the deep features from CNN for an
+example image of “horse.” In this figure, the left image matrix
+lists the shared features that are mostly abstract with respect to
+Authorized licensed use limited to: University of Surrey. Downloaded on July 01,2026 at 15:39:23 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+===== PAGE 8 =====
+ZHANG et al.: FEDERATED DISCRIMINATIVE REPRESENTATION LEARNING FOR IMAGE CLASSIFICATION 3211
+Fig. 3. Example images from the different datasets. From the first row to the last row, the images are from MNIST, Fashion-MNIST, CIFAR10, and
+CIFAR100, respectively. Note that these images from different datasets are here rescaled into the same size for display.
+Fig. 4. Deep feature visualizations from the FDRL with FCN on MNIST. The first row, the second row, and the third row display the 2-D representations
+from the shared model, the not-shared model, and the combined features, respectively. The six columns, corresponding to different clients, aim to distinguish
+“0&9,” “0&5,” “5&6,” “0&6,” “2&7,” and “2&6,” respectively. Different colors indicate different digits in each client.
+Fig. 5. Visualizations of the learned separated features. The first one shows the shared features (left) and the not-shared features (right) by using FDRL with
+FCN on MNIST, where it displays ten clients randomly drawn from 80 clients, respectively. The second one shows the deep features learned by the shared
+submodel (left) and the not-shared submodel (right) from FDRL with CNN on CIFAR10.
+the input picture. As is shown therein, these features seem to
+be the common components for objects in images. On the other
+hand, the right image matrix lists those not-shared features that
+are mostly specific with respect to the input picture, containing
+many object details.
+From the results shown in Figs. 4 and 5, our proposed FDRL
+method learns the shared model and the not-shared model
+from different perspectives. The shared model captures global
+features from all clients, while the not-shared model focuses
+on local features within each client. By combining these two
+representations, our approach incorporates both client-between
+features, which is to transform common knowledge across all
+FL participants, and client-within features, which enhance the
+entire model to fit the specific task in each FL client.
+Authorized licensed use limited to: University of Surrey. Downloaded on July 01,2026 at 15:39:23 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+===== PAGE 9 =====
+3212 IEEE TRANSACTIONS ON NEURAL NETWORKS AND LEARNING SYSTEMS, VOL. 36, NO. 2, FEBRUARY 2025
+Fig. 6. Algorithm convergence of FDRL on CIFAR10 in terms of the training
+loss in the first row and the test accuracy in the second row. The two subplots
+in each column display the results with the identical parameters {α, β, m, q}.
+D. Federated Image Classification
+This experiment aims to test FDRL for image classification,
+where images are non-IID distributed across many clients,
+as compared to the state-of-the-art models. We selected the
+hyper-parameters α = 1, β = 1 for model optimization on
+the used training set. Subsequently, we computed the losses,
+confusion matrices, and classification accuracy on the test
+set for all the used datasets. We evaluated q in the set
+{2, 5, 7, 10, 20} while setting m = 80, according to the in-hand
+datasets.
+Fig. 6 shows the insights into the FDRL in terms of training
+losses and test accuracy on CIFAR10. The first row of Fig. 6
+illustrates ablation studies on the loss curves of our FDRL
+via setting α, β ∈ { 0, 1}. The four curves manifest that the
+overall loss is convergent, whether integrating either of the
+introduced regularization terms or not. Taking the curve of
+α = 0, β = 0 as the baseline, the loss curve of α =
+0, β = 1 corresponds to the representation difference (overlap)
+between the not-shared and shared representations, and the
+curve of α = 1, β = 0 can reflect the model difference,
+as in (9). Both curves show that representation overlaps and
+model differences are reduced gradually during the objective
+optimization. However, there is some redundancy between
+the shared and not-shared features left without completely
+vanishing due to the tradeoff.
+Meanwhile, the second row of Fig. 6 illustrates comparison
+studies on test accuracy against the number of communication
+rounds. The results indicate that all models achieve consistent
+convergence in classification accuracy. For q ∈ { 2, 5, 7},
+our FDRL converges to a steady state at nearly 121, 133,
+and 165 rounds, respectively. Specifically, FDRL achieves the
+highest accuracy among the eight FL models in all three cases.
+Table II shows ablation studies on the regularization terms
+of FDRL. From these results on all datasets, FDRL with either
+of the proposed regularization terms achieves higher accuracy
+than FDRL with neither of them, while FDRL with both terms
+reaches the highest accuracy by about 2%–3% improvements;
+FDRL enlarging model differences yields higher accuracy than
+enlarging representation differences. More results on MNIST
+can be found in Appendix B of the supplementary materials.
+TABLE II
+ABLATION STUDIES OF FDRL IN TERMS OF CLASSIFICATION ACCURACY
+ON THE FOUR DATASETS , WHERE m = 80 AND q ∈ {2, 5, 10}
+Fig. 7. Classification accuracy against the number of classes per client using
+different FL models on CIFAR100, where q ∈ {5, 10, 20, . . . ,80}.
+Table III summarizes image classification results using
+all the mentioned FL methods on the four datasets. Here,
+we trained all FL models for K = 200 communication
+rounds and then obtained accuracy values at the k0th round
+where the used model converges to a steady status. As is
+shown in these results, FL models all give rise to higher
+classification accuracy than the local that separately learns
+models in each client; compared to the typical models, FL with
+personalization results in an improved accuracy on all datasets;
+while FDRL consistently achieves the highest accuracy among
+all compared methods for various experimental settings. On
+the other hand, each of the FL models with a bigger q results
+in a greater k0 and a lower ACC F L; FDRL has a smaller
+k0 than others in most cases thanks to the regularization.
+Specifically, FDRL achieves higher accuracy improvements
+on CIFAR10 and CIFAR100 in comparison with MNIST and
+Fasion-MNIST. This is likely due to the fact that the images in
+two CIFAR datasets contain more specific details, as shown in
+Fig. 3, catering to the major advantage that FDRL maintains
+more fine features specific to each client than compared FL
+models. Besides, we investigated a broad range of q values
+on CIFAR100, shown in Fig. 7. The results show that FDRL
+achieves higher classification accuracy than other models for
+various data heterogeneity.
+Table IV lists the p-values by using two-sided Wilcoxon
+signed-rank tests on all pairs of the accuracy sequences of
+size 12. Almost all p-values are smaller than 0.05, showing
+that the model-between differences in classification accuracy
+in Table III are statistically significant. As is shown, FDRL
+thus results in significant improvements in federated image
+classification in comparison with other FL models.
+Fig. 8 shows the classification accuracy of each class in
+clients, compared to the typical FedAvg, FedRep from the FL
+category 1), FedProx from category 2), and FedALA from
+Authorized licensed use limited to: University of Surrey. Downloaded on July 01,2026 at 15:39:23 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+===== PAGE 10 =====
+ZHANG et al.: FEDERATED DISCRIMINATIVE REPRESENTATION LEARNING FOR IMAGE CLASSIFICATION 3213
+TABLE III
+RESULTS OF FEDERATED IMAGE CLASSIFICATION BY USING ALL MENTIONED FL M ODELS . ALL MODELS ARE TESTED BY SETTING m = 80,
+q = {5, 10, 20} FOR CIFAR100 AND q = {2, 5, 7} FOR OTHER DATASETS . L OCAL DENOTES THE CLASSIFICATION RESULTS BY
+PERFORMING FDRL W ITHOUT COMMUNICATIONS . k0 INDICATES THE NUMBER OF COMMUNICATION
+ROUNDS WHERE THE FL M ODEL CONVERGES TO A STABLE ACCURACY
+TABLE IV
+STATISTICAL TESTS ON MODEL -BETWEEN DIFFERENCES BY USING THE
+WILCOXON SIGNED -RANK TEST. A LL NUMBERS ARE THE P -VALUES
+SHOWING WHETHER THERE IS A SIGNIFICANT DIFFERENCE
+category 3), as well as FDRL without regularization. On each
+dataset, confusion matrixes from the six models are plotted
+for two clients. From these observations, the personalized
+models usually have higher accuracy for most classes in
+local clients; FDRL ( α, β = 0) achieves big improvements
+compared to FedAvg but no explicit gains with respect to
+FedRep; FDRL ( α, β = 1) obtains significant improvements
+on almost all classes of local data compared to both FDRL
+(α, β = 0) and other models. In addition, FDRL also gains
+more improvements on the difficult CIFAR100 than the simple
+MNIST. More comparisons can be found in Fig. S2 of the
+supplementary materials.
+From the results obtained in federated image classification,
+we can draw several conclusions. 1) FL effectively boosts
+image classification by parameter communication between
+many isolated clients. 2) pFL models that implement different
+classifiers for individual clients perform better than “one-fit-
+all” models. 3) FDRL benefits from learning two separate
+subspaces, a shared representation, and a nonshared represen-
+tation, which results in the best classification performance as
+compared to other state-of-the-art FL models. Besides, FDRL
+leads to more improvements in the cases where clients have
+more specific features.
+E. Parameter Discussion
+This experiment aims to gain more insights into the impacts
+of involved parameters on federated image classification.
+We evaluated the tradeoff parameters α and β of the proposed
+TABLE V
+EVALUATION RESULTS ON FASHION -MNIST, W HERE ACC IN INDICATES
+THE TEST ACCURACY ON ALL 50 C LIENTS IN FL W HILE ACC out
+INDICATES THE AVERAGE TEST ACCURACY ON
+ALL 30 N EW CLIENTS OUT OF FL
+objective function, the number of samples per client nc, the
+number of epochs for local updates τ for the models in clients,
+the number of clients m and the participation rate r for FL
+frameworks. We varied them in empirical ranges to check their
+impacts separately while setting q = 5 for all experiments and
+fixing other parameters accordingly.
+Fig. 9 shows grid searches of α, β ∈ { 0, 0.2, 0.5, 1, 5, 10},
+while nc = 1000, τ = 5, m = 50, and r = 0.1. From these
+results, FDRL with α ̸= 0 and/or β ̸= 0 can result in higher
+accuracy than FDRL with α = β = 0; there are wide ranges
+of α, β for selection; FDRL achieves the highest accuracy on
+the two datasets when α = 1, β = 1.
+Fig. 10 shows single parameter searches for nc while τ =
+5, m = 50, r = 0.1; for τ while nc = 1000, m = 50, r = 0.1;
+for m while nc = 500, τ = 5, r = 0.1; for r while nc =
+1000, τ = 5, m = 50. Note that we set α = 1 and β = 1 for all
+these experiments. As is shown, all FL models achieve higher
+accuracy when either one of nc, τ, m, r increases; among all
+models, FDRL consistently yields the highest accuracy in all
+cases with different parameters.
+In all, it comes to three conclusions: 1) FDRL benefits much
+from the two regularization terms in (8) and (9), resulting in
+the best performance; 2) FL can benefit from more data and
+Authorized licensed use limited to: University of Surrey. Downloaded on July 01,2026 at 15:39:23 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+===== PAGE 11 =====
+3214 IEEE TRANSACTIONS ON NEURAL NETWORKS AND LEARNING SYSTEMS, VOL. 36, NO. 2, FEBRUARY 2025
+Fig. 8. Confusion matrixes of classification results in clients by using FedAvg, FedRep, FedProx, FedALA, FDRL ( α = 0, β = 0), and FDRL (α = 1, β = 1).
+The first and second columns, the third and fourth columns, and the fifth and sixth columns display the results of two random clients on MNIST, Fashion-MNIST,
+and CIFAR100, respectively. For all experiments, m = 80 and q = 5.
+more training epochs in local clients; and 3) more participants
+in FL can enhance the classification performance.
+F . Computational Cost
+The computational costs in both global communications and
+local clients are crucial to the FL paradigm and attach broad
+attention in applications [21], [28]. We analyzed the running
+time and the relationship between local training epochs τ and
+converged rounds k0. The platform was simulated on a Linux
+server equipped with four 11G GPUs.
+Fig. 11 displays the local time cost and τ against k0 for the
+FL models on CIFAR10, where α = 1, β = 1, nc = 1000,
+q = 2, m = 50, r = 0.1. Note that all the time computations
+were terminated at the round of FL convergence on test
+accuracy. The left shows that FDRL takes a comparable cost
+per local epoch, which is slightly longer than FedRep caused
+by the introduced regularization terms. The right reveals there
+is a potential tradeoff where less or more training epochs τ
+incur more communication rounds k0. In particular, FDRL
+often leads to smaller k0 than other FL models. Therefore, the
+overall computation cost of FDRL, τk0, could be comparable
+to other FL models. Table S2 in supplementary materials
+lists the overall running time on MNIST and CIFAR10
+using the same settings, confirming the comparable compu-
+tational costs. More details can be found in the supplementary
+materials.
+There exist several approaches to constructing computation
+resource-friendly implementations for FDRL clients, including
+model compression and transfer learning. Model compression
+can reduce the size of client models via pruning, quantization,
+or knowledge distillation [66]. On the other hand, we can per-
+train the shared and not-shared models via transfer learning to
+reduce the required local training time and resources [67]. We
+left the potential implementations in future work to reduce the
+local computational cost, including time and sources.
+Authorized licensed use limited to: University of Surrey. Downloaded on July 01,2026 at 15:39:23 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+===== PAGE 12 =====
+ZHANG et al.: FEDERATED DISCRIMINATIVE REPRESENTATION LEARNING FOR IMAGE CLASSIFICATION 3215
+Fig. 9. Impacts of the parameters α and β in the FDRL Loss. The histograms
+show classification accuracy at each pair of parameters on Fashion-MNIST
+and CIFAR10 at the top and the bottom, respectively.
+Fig. 10. Impacts of the learning parameters on CIFAR10, where the first and
+second rows show nc and τ versus accuracy for the client-wise parameters
+and m and r versus accuracy for the framework-wise parameters, respectively.
+G. Generalization to New Clients
+Another consideration of the FL framework is transferring
+to new clients, also known as the client-wise generalization.
+To evaluate such performance, we trained all FL models
+of 50 clients and then evaluated the obtained models on
+30 new clients, by using Fashion-MNIST. In new clients,
+FDRL freezes the share model and additionally trains the
+not-shared model and the local head for 5 epochs. Table V lists
+Fig. 11. Computation cost of FL models on CIFAR10. (Left) Running time
+per local epoch. (Right) τ versus k0.
+the classification accuracy of FL participants and new clients
+varying q ∈ {2, 5, 7}, respectively. As is shown, FDRL yields
+the highest accuracy on both clients in FL and clients out of
+FL. Thanks to the not-shared model, FDRL suffers smaller
+reductions than other models on the task of federated image
+classification.
+VI. C ONCLUSION
+Data scarcity is a bottleneck limitation to take advantage
+of deep models in many real-world applications. This article
+introduces a federated RL framework, FDRL, by separately
+learning a shared model and a not-shared model in an indi-
+vidual client. The two models provide FDRL with a common
+representation and a specific representation into a local head
+to classify the images that are non-IID in a large number
+of clients. To broaden the difference between the two mod-
+els, FDRL integrates two regularization terms at the model
+and representation levels. The iterative federated optimization
+algorithm is finally introduced to tackle the objective problem,
+followed by its convergence analysis and conditions.
+With two network-based implementations, we finally evalu-
+ated our FDRL on four commonly used datasets for federated
+image classification in comparison with the state-of-the-art FL
+models. Experiment results show that FDRL can achieve bet-
+ter performance in representation visualizations, classification
+accuracy, and client-wise generalization for various settings. In
+addition, FDRL reaches convergence in fewer communication
+rounds and thus reduces its additional computation cost.
+In the future, we will attempt different architectures for the
+shared and not-shared models and then develop a computation
+resource-friendly implementation for clients. We will discuss
+the theory for federated subspace learning and investigate the
+untapped learning ability for feature redundancy reduction. In
+addition, real-world applications on medical image analysis in
+hospitals [3] and educational data mining in schools [52] will
+be both considered.
+REFERENCES
+[1] S. Minaee, Y . Boykov, F. Porikli, A. Plaza, N. Kehtarnavaz, and
+D. Terzopoulos, “Image segmentation using deep learning: A survey,”
+IEEE Trans. Pattern Anal. Mach. Intell. , vol. 44, no. 7, pp. 3523–3542,
+Jul. 2022.
+[2] Y . Zhang, M. Xiang, and B. Yang, “Graph regularized nonnegative
+sparse coding using incoherent dictionary for approximate nearest neigh-
+bor search,” Pattern Recognit., vol. 70, pp. 75–88, Oct. 2017.
+[3] Y . Zhang et al., “Multi-needle detection in 3D ultrasound images using
+unsupervised order-graph regularized sparse dictionary learning,” IEEE
+Trans. Med. Imag., vol. 39, no. 7, pp. 2302–2315, Jul. 2020.
+[4] D. W. Otter, J. R. Medina, and J. K. Kalita, “A survey of the usages
+of deep learning for natural language processing,” IEEE Trans. Neural
+Netw. Learn. Syst. , vol. 32, no. 2, pp. 604–624, Feb. 2021.
+Authorized licensed use limited to: University of Surrey. Downloaded on July 01,2026 at 15:39:23 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+===== PAGE 13 =====
+3216 IEEE TRANSACTIONS ON NEURAL NETWORKS AND LEARNING SYSTEMS, VOL. 36, NO. 2, FEBRUARY 2025
+[5] Y . LeCun, Y . Bengio, and G. Hinton, “Deep learning,”Nature, vol. 521,
+no. 7553, pp. 436–444, 2015.
+[6] Y . Bengio, A. Courville, and P. Vincent, “Representation learning:
+A review and new perspectives,”IEEE Trans. Pattern Anal. Mach. Intell.,
+vol. 35, no. 8, pp. 1798–1828, Aug. 2013.
+[7] A. Esteva et al., “A guide to deep learning in healthcare,” Nature Med.,
+vol. 25, no. 1, pp. 24–29, Jan. 2019.
+[8] Q. Zhang, L. T. Yang, Z. Chen, and P. Li, “A survey on deep learning
+for big data,” Inf. Fusion, vol. 42, pp. 146–157, Jul. 2018.
+[9] I. Dayan et al., “Federated learning for predicting clinical outcomes in
+patients with COVID-19,” Nature Med., vol. 27, no. 10, pp. 1735–1743,
+2021.
+[10] E. A. Huerta et al., “Enabling real-time multi-messenger astrophysics
+discoveries with deep learning,” Nature Rev. Phys. , vol. 1, no. 10,
+pp. 600–608, 2019.
+[11] J. C. Peterson, D. D. Bourgin, M. Agrawal, D. Reichman, and
+T. L. Griffiths, “Using large-scale experiments and machine learning
+to discover theories of human decision-making,” Science, vol. 372,
+no. 6547, pp. 1209–1214, Jun. 2021.
+[12] I. Lemhadri, F. Ruan, and R. Tibshirani, “LassoNet: Neural networks
+with feature sparsity,” in Proc. Int. Conf. Artif. Intell. Statist. , 2021,
+pp. 10–18.
+[13] G. E. Hinton and R. R. Salakhutdinov, “Reducing the dimensionality of
+data with neural networks,” Science, vol. 313, no. 5786, pp. 504–507,
+Jul. 2006.
+[14] C. Shorten and T. M. Khoshgoftaar, “A survey on image data augmenta-
+tion for deep learning,” J. Big Data, vol. 6, no. 1, pp. 1–48, Dec. 2019.
+[15] A. J. Hughes et al., “Quanti. us: A tool for rapid, flexible, crowd-
+based annotation of images,” Nature methods , vol. 15, no. 8,
+pp. 587–590, 2018.
+[16] T. Meng, X. Jing, Z. Yan, and W. Pedrycz, “A survey on machine
+learning for data fusion,” Inf. Fusion, vol. 57, pp. 115–129, May 2020.
+[17] T. Chen, S. Kornblith, M. Norouzi, and G. Hinton, “A simple framework
+for contrastive learning of visual representations,” in Proc. Int. Conf.
+Mach. Learn., 2020, pp. 1597–1607.
+[18] F. Zhuang et al., “A comprehensive survey on transfer learning,” Proc.
+IEEE, vol. 109, no. 1, pp. 43–76, Jan. 2021.
+[19] N. Houlsby et al., “Parameter-efficient transfer learning for NLP,” in
+Proc. Int. Conf. Mach. Learn. , 2019, pp. 2790–2799.
+[20] S. Wang, L. Zhang, W. Zuo, and B. Zhang, “Class-specific reconstruction
+transfer learning for visual recognition across domains,” IEEE Trans.
+Image Process., vol. 29, pp. 2424–2438, 2020.
+[21] M. Chen, N. Shlezinger, H. V . Poor, Y . C. Eldar, and S. Cui,
+“Communication-efficient federated learning,” Proc. Nat. Acad. Sci.
+USA, vol. 118, no. 17, 2021, Art. no. e2024789118.
+[22] Y . Shao, J. Wang, B. Wodlinger, and S. E. Salcudean, “Improving
+prostate cancer (PCa) classification performance by using three-player
+minimax game to reduce data source heterogeneity,” IEEE Trans. Med.
+Imag., vol. 39, no. 10, pp. 3148–3158, Oct. 2020.
+[23] X. Li, K. Huang, W. Yang, S. Wang, and Z. Zhang, “On the convergence
+of FedAvg on non-IID data,” in Proc. Int. Conf. Learn. Represent., 2019,
+pp. 1–12.
+[24] N. K. Ray, D. Puthal, and D. Ghai, “Federated learning,” IEEE Consum.
+Electron. Mag., vol. 10, no. 6, pp. 106–107, Nov. 2021.
+[25] Y . Wang, “Survey on deep multi-modal data analytics: Collaboration,
+rivalry, and fusion,” ACM Trans. Multimedia Comput., Commun., Appl. ,
+vol. 17, no. 1s, pp. 1–25, Jan. 2021.
+[26] Q. Li, B. He, and D. Song, “Model-contrastive federated learning,”
+in Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR) ,
+Jun. 2021, pp. 10708–10717.
+[27] V . Mothukuri, R. M. Parizi, S. Pouriyeh, Y . Huang, A. Dehghantanha,
+and G. Srivastava, “A survey on security and privacy of federated learn-
+ing,” Future Gener. Comput. Syst. , vol. 115, pp. 619–640, Feb. 2021.
+[28] P. Kairouz et al., “Advances and open problems in federated learning,”
+Found. Trends Mach. Learn., vol. 14, nos. 1–2, pp. 1–210, 2019.
+[29] J. Kone ˇcný, H. B. McMahan, F. X. Yu, P. Richtárik, A. T. Suresh, and
+D. Bacon, “Federated learning: Strategies for improving communication
+efficiency,” 2016, arXiv:1610.05492.
+[30] F. Sattler, S. Wiedemann, K.-R. Müller, and W. Samek, “Robust and
+communication-efficient federated learning from non-IID data,” IEEE
+Trans. Neural Netw. Learn. Syst. , vol. 31, no. 9, pp. 3400–3413,
+Sep. 2020.
+[31] H. Wang, M. Yurochkin, Y . Sun, D. Papailiopoulos, and Y . Khazaeni,
+“Federated learning with matched averaging,” in Proc. Int. Conf. Learn.
+Represent., 2020, pp. 1–14.
+[32] M. Yurochkin, M. Agarwal, S. Ghosh, K. Greenewald, N. Hoang,
+and Y . Khazaeni, “Bayesian nonparametric federated learning of neural
+networks,” in Proc. Int. Conf. Mach. Learn. , 2019, pp. 7252–7261.
+[33] A. Z. Tan, H. Yu, L. Cui, and Q. Yang, “Towards personalized fed-
+erated learning,” IEEE Trans. Neural Netw. Learn. Syst. , early access,
+Mar. 28, 2022, doi: 10.1109/TNNLS.2022.3160699.
+[34] J. Zhang et al., “FedALA: Adaptive local aggregation for personalized
+federated learning,” in Proc. AAAI Conf. Artif. Intell. , vol. 37, 2023,
+pp. 11237–11244.
+[35] L. Collins, H. Hassani, A. Mokhtari, and S. Shakkottai, “Exploiting
+shared representations for personalized federated learning,” in Proc. Int.
+Conf. Mach. Learn. , 2021, pp. 2089–2099.
+[36] T. Li, S. Hu, A. Beirami, and V . Smith, “Ditto: Fair and robust
+federated learning through personalization,” in Proc. Int. Conf. Mach.
+Learn., 2021, pp. 6357–6368.
+[37] A. Ghosh, J. Chung, D. Yin, and K. Ramchandran, “An efficient
+framework for clustered federated learning,” in Proc. Adv. Neural Inf.
+Process. Syst., vol. 33, 2020, pp. 19586–19597.
+[38] Z. Qin, L. Yang, Q. Wang, Y . Han, and Q. Hu, “Reliable and inter-
+pretable personalized federated learning,” in Proc. IEEE/CVF Conf.
+Comput. Vis. Pattern Recognit. , Jul. 2023, pp. 20422–20431.
+[39] L. Yang, J. Huang, W. Lin, and J. Cao, “Personalized federated learning
+on non-IID data via group-based meta-learning,” ACM Trans. Knowl.
+Discovery Data, vol. 17, no. 4, pp. 1–20, 2023.
+[40] O. Marfoq, G. Neglia, R. Vidal, and L. Kameni, “Personalized feder-
+ated learning through local memorization,” in Proc. Int. Conf. Mach.
+Learn., 2022, pp. 15070–15092.
+[41] J. Wu, W. Bao, E. Ainsworth, and J. He, “Personalized federated learning
+with parameter propagation,” in Proc. 29th ACM SIGKDD Conf. Knowl.
+Discovery Data Mining , Aug. 2023, pp. 2594–2605.
+[42] X. Ma, J. Zhang, S. Guo, and W. Xu, “Layer-wised model aggregation
+for personalized federated learning,” in Proc. IEEE/CVF Conf. Comput.
+Vis. Pattern Recognit. (CVPR) , Jun. 2022, pp. 10082–10091.
+[43] J. Tang, L. Jin, Z. Li, and S. Gao, “RGB-D object recognition via
+incorporating latent data structure and prior knowledge,” IEEE Trans.
+Multimedia, vol. 17, no. 11, pp. 1899–1908, Nov. 2015.
+[44] Z. Li, J. Liu, J. Tang, and H. Lu, “Robust structured subspace learning
+for data representation,”IEEE Trans. Pattern Anal. Mach. Intell., vol. 37,
+no. 10, pp. 2085–2098, Oct. 2015.
+[45] Z. Li, J. Tang, and T. Mei, “Deep collaborative embedding for social
+image understanding,” IEEE Trans. Pattern Anal. Mach. Intell. , vol. 41,
+no. 9, pp. 2070–2083, Sep. 2019.
+[46] S. X. Wu, H.-T. Wai, L. Li, and A. Scaglione, “A review of distributed
+algorithms for principal component analysis,” Proc. IEEE , vol. 106,
+no. 8, pp. 1321–1340, Aug. 2018.
+[47] Z. Zhang et al., “Jointly learning structured analysis discriminative
+dictionary and analysis multiclass classifier,” IEEE Trans. Neural Netw.
+Learn. Syst., vol. 29, no. 8, pp. 3798–3814, Aug. 2018.
+[48] B. Zhu, J. Z. Liu, S. F. Cauley, B. R. Rosen, and M. S. Rosen,
+“Image reconstruction by domain-transform manifold learning,” Nature,
+vol. 555, no. 7697, pp. 487–492, Mar. 2018.
+[49] X. Fu, K. Huang, N. D. Sidiropoulos, and W.-K. Ma, “Nonnegative
+matrix factorization for signal and data analytics: Identifiability, algo-
+rithms, and applications,” IEEE Signal Process. Mag. , vol. 36, no. 2,
+pp. 59–80, Mar. 2019.
+[50] I. Loshchilov and F. Hutter, “Decoupled weight decay regularization,”
+in Proc. Int. Conf. Learn. Represent. , 2018, pp. 1–18.
+[51] Y . Zhang, M. Xiang, and B. Yang, “Low-rank preserving embedding,”
+Pattern Recognit., vol. 70, pp. 112–125, Oct. 2017.
+[52] Y . Zhang, R. An, S. Liu, J. Cui, and X. Shang, “Predicting and
+understanding student learning performance using multi-source sparse
+attention convolutional neural networks,” IEEE Trans. Big Data , vol. 9,
+no. 1, pp. 118–132, Feb. 2023.
+[53] T. N. Kipf and M. Welling, “Semi-supervised classification with graph
+convolutional networks,” 2016, arXiv:1609.02907.
+[54] C. Zhang et al., “Generalized latent multi-view subspace clustering,”
+IEEE Trans. Pattern Anal. Mach. Intell. , vol. 42, no. 1, pp. 86–99,
+Jan. 2020.
+[55] B. McMahan, E. Moore, D. Ramage, S. Hampson, and B. A. y Arcas,
+“Communication-efficient learning of deep networks from decentral-
+ized data,” in Proc. Int. Conf. Artif. Intell. Statist. PMLR, 2017,
+pp. 1273–1282.
+[56] T. Li, A. K. Sahu, M. Zaheer, M. Sanjabi, A. Talwalkar, and V . Smith,
+“Federated optimization in heterogeneous networks,” in Proc. Mach.
+Learn. Syst., vol. 2, 2020, pp. 429–450.
+Authorized licensed use limited to: University of Surrey. Downloaded on July 01,2026 at 15:39:23 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+===== PAGE 14 =====
+ZHANG et al.: FEDERATED DISCRIMINATIVE REPRESENTATION LEARNING FOR IMAGE CLASSIFICATION 3217
+[57] J. Wang, Q. Liu, H. Liang, G. Joshi, and H. V . Poor, “Tackling the
+objective inconsistency problem in heterogeneous federated optimiza-
+tion,” in Proc. Adv. Neural Inf. Process. Syst. (NIPS), vol. 33, Dec. 2020,
+pp. 7611–7623.
+[58] S. P. Karimireddy, S. Kale, M. Mohri, S. Reddi, S. Stich, and
+A. T. Suresh, “Scaffold: Stochastic controlled averaging for federated
+learning,” in Proc. Int. Conf. Mach. Learn. , 2020, pp. 5132–5143.
+[59] F. Zhang et al., “Federated unsupervised representation learning,” Fron-
+tiers Inf. Technol. Electron. Eng. , vol. 24, no. 8, pp. 1181–1193, 2023.
+[60] D. Bui et al., “Federated user representation learning,” 2019,
+arXiv:1909.12535.
+[61] Y . Zhang, Y . Xu, S. Wei, Y . Wang, Y . Li, and X. Shang, “Doubly
+contrastive representation learning for federated image recognition,”
+Pattern Recognit., vol. 139, Jul. 2023, Art. no. 109507.
+[62] Y . Tan et al., “FedProto: Federated prototype learning across heteroge-
+neous clients,” in Proc. AAAI Conf. Artif. Intell. , vol. 1, 2022, p. 3.
+[63] M. G. Arivazhagan, V . Aggarwal, A. K. Singh, and S. Choudhary, “Fed-
+erated learning with personalization layers,” 2019, arXiv:1912.00818.
+[64] P. Pu Liang et al., “Think locally, act globally: Federated learning with
+local and global representations,” 2020, arXiv:2001.01523.
+[65] L. Van der Maaten and G. Hinton, “Visualizing data using t-SNE,”
+J. Mach. Learn. Res. , vol. 9, no. 11, pp. 1–12, 2008.
+[66] S. M. Shah and V . K. N. Lau, “Model compression for communication
+efficient federated learning,” IEEE Trans. Neural Netw. Learn. Syst. ,
+vol. 34, no. 9, pp. 5937–5951, Sep. 2021.
+[67] H.-Y . Chen, C.-H. Tu, Z. Li, H. W. Shen, and W.-L. Chao, “On the
+importance and applicability of pre-training for federated learning,” in
+Proc. Int. Conf. Learn. Represent. , 2022, pp. 1–25.
+Yupei Zhang (Member, IEEE) received the Ph.D.
+degree in computer science from Xi’an Jiaotong
+University, Xi’an, Shaanxi, China, in December
+2017.
+He worked as a Post-Doctoral Researcher at
+Emory University, Atlanta, GA, USA, from 2018
+to 2020, and at the University of Pennsylvania,
+Philadelphia, PA, USA, from 2020 to 2021. He is
+currently an Associate Professor with the School
+of Computer Science, Northwestern Polytechnical
+University, Xi’an. His research interests include
+statistics and machine learning, big data computation, educational data mining,
+medical image analysis, and bioinformatics.
+Dr. Zhang served on the committee of many international conferences and
+many international journals.
+Yifei Wang is currently pursuing the master’s degree
+with the School of Computer Science, Northwestern
+Polytechnical University, Xi’an, Shaanxi, China.
+Her research interests include machine learning,
+federated optimization, and educational data mining.
+Yuxin Li is currently pursuing the master’s degree
+with the School of Computer Science, Northwestern
+Polytechnical University, Xi’an, Shaanxi, China.
+Her research interests include machine learning
+and educational data mining.
+Yunan Xu is currently pursuing the master’s degree
+with the School of Computer Science, Northwestern
+Polytechnical University, Xi’an, Shaanxi, China.
+Her research interests include big data, contrastive
+learning, and educational data mining.
+Shuangshuang Wei is currently pursuing the mas-
+ter’s degree with the School of Computer Sci-
+ence, Northwestern Polytechnical University, Xi’an,
+Shaanxi, China.
+Her research interests include big data, brain cog-
+nitive, and educational data mining.
+Shuhui Liu received the B.S. degree from
+Zhengzhou University, Zhengzhou, China, in 2013,
+and the M.S. degree from Yunnan University,
+Kunming, China, in 2016. She is currently pursuing
+the Ph.D. degree with the School of Computer Sci-
+ence, Northwestern Polytechnical University, Xi’an,
+China.
+In addition, she was a Visiting Ph.D. Student at
+the Donnelly Centre for Cellular and Biomolecular
+Research, Toronto, ON, Canada, and at the School
+of Computer Science, the University of Toronto,
+Toronto, from 2018 to 2020. Her research interests include computational
+biology and machine learning.
+Xuequn Shang received the Ph.D. degree in com-
+puter science from Otto-von-Guericke-Universität
+Magdeburg, Magdeburg, Germany, in October
+2005.
+She is currently a Professor with the School of
+Computer Science, Northwestern Polytechnical Uni-
+versity, Xi’an, Shaanxi, China. She has published
+many academic articles in international journals,
+including nature methods, cell reports, and briefings
+in bioinformatics. Her research interests include data
+mining, bioinformatics, educational data mining, and
+data management.
+Dr. Shang served in many international journals as an editor and at many
+international conferences as a committee member.
+Authorized licensed use limited to: University of Surrey. Downloaded on July 01,2026 at 15:39:23 UTC from IEEE Xplore.  Restrictions apply. 

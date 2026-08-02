@@ -1,0 +1,597 @@
+{
+  "dataset": "officehome",
+  "method": "FOL",
+  "seed": 456,
+  "ckpt_dir": "./multiseed_results\\checkpoints\\officehome\\seed_456",
+  "top_k": 10,
+  "candidate_limit": 0,
+  "val_fraction": 0.2,
+  "ft_epochs": 200,
+  "ft_patience": 50,
+  "prune_epochs": 50,
+  "prune_lambda_reg": 0.1,
+  "prune_gamma_shared": 0.05,
+  "prune_gamma_unshared": 0.02,
+  "post_ft_epochs": 200,
+  "ensemble_epochs": 200,
+  "distill_epochs": 200,
+  "temperature": 2.0,
+  "distill_lambda_reg": 0.01,
+  "apply_gates": true,
+  "target_logs": [
+    {
+      "target_id": 0,
+      "target_domain": "Art",
+      "candidate_logs": [
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 70
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 248.1230010986328
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 75
+          },
+          "candidate": "adapted_1_to_0",
+          "source_id": 1,
+          "source_domain": "Clipart",
+          "val_acc": 0.5699481865284974,
+          "cosine_to_local": 0.9948946833610535
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 85
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 244.83060128348214
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 72
+          },
+          "candidate": "adapted_2_to_0",
+          "source_id": 2,
+          "source_domain": "Product",
+          "val_acc": 0.6010362694300518,
+          "cosine_to_local": 0.9951659440994263
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 88
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 244.73055376325334
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 100
+          },
+          "candidate": "adapted_3_to_0",
+          "source_id": 3,
+          "source_domain": "Real World",
+          "val_acc": 0.6010362694300518,
+          "cosine_to_local": 0.9953619837760925
+        }
+      ],
+      "local_val_acc": 0.9067357512953368,
+      "selected": [
+        {
+          "name": "local_0",
+          "source_id": 0,
+          "source_domain": "Art",
+          "val_acc": 0.9067357512953368,
+          "cosine_to_local": 1.0,
+          "is_local": true
+        },
+        {
+          "name": "adapted_3_to_0",
+          "source_id": 3,
+          "source_domain": "Real World",
+          "val_acc": 0.6010362694300518,
+          "cosine_to_local": 0.9953619837760925,
+          "is_local": false
+        },
+        {
+          "name": "adapted_2_to_0",
+          "source_id": 2,
+          "source_domain": "Product",
+          "val_acc": 0.6010362694300518,
+          "cosine_to_local": 0.9951659440994263,
+          "is_local": false
+        },
+        {
+          "name": "adapted_1_to_0",
+          "source_id": 1,
+          "source_domain": "Clipart",
+          "val_acc": 0.5699481865284974,
+          "cosine_to_local": 0.9948946833610535,
+          "is_local": false
+        }
+      ],
+      "ensemble": {
+        "best_acc": 0.9987834549878345,
+        "epochs_run": 21,
+        "weights": [
+          0.24936123192310333,
+          0.2502879798412323,
+          0.25016582012176514,
+          0.25018495321273804
+        ]
+      },
+      "distillation": {
+        "best_acc": 0.9987834549878345,
+        "epochs_run": 24
+      }
+    },
+    {
+      "target_id": 1,
+      "target_domain": "Clipart",
+      "candidate_logs": [
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 78
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 246.88022940499442
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 57
+          },
+          "candidate": "adapted_0_to_1",
+          "source_id": 0,
+          "source_domain": "Art",
+          "val_acc": 0.6564102564102564,
+          "cosine_to_local": 0.9950737357139587
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 86
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 244.50406537737166
+          },
+          "post_ft": {
+            "best_acc": 0.9988165680473373,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_2_to_1",
+          "source_id": 2,
+          "source_domain": "Product",
+          "val_acc": 0.5230769230769231,
+          "cosine_to_local": 0.9951707124710083
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 60
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 250.32621329171317
+          },
+          "post_ft": {
+            "best_acc": 0.9988165680473373,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_3_to_1",
+          "source_id": 3,
+          "source_domain": "Real World",
+          "val_acc": 0.5025641025641026,
+          "cosine_to_local": 0.9957929849624634
+        }
+      ],
+      "local_val_acc": 0.8,
+      "selected": [
+        {
+          "name": "local_1",
+          "source_id": 1,
+          "source_domain": "Clipart",
+          "val_acc": 0.8,
+          "cosine_to_local": 1.0,
+          "is_local": true
+        },
+        {
+          "name": "adapted_0_to_1",
+          "source_id": 0,
+          "source_domain": "Art",
+          "val_acc": 0.6564102564102564,
+          "cosine_to_local": 0.9950737357139587,
+          "is_local": false
+        },
+        {
+          "name": "adapted_2_to_1",
+          "source_id": 2,
+          "source_domain": "Product",
+          "val_acc": 0.5230769230769231,
+          "cosine_to_local": 0.9951707124710083,
+          "is_local": false
+        },
+        {
+          "name": "adapted_3_to_1",
+          "source_id": 3,
+          "source_domain": "Real World",
+          "val_acc": 0.5025641025641026,
+          "cosine_to_local": 0.9957929849624634,
+          "is_local": false
+        }
+      ],
+      "ensemble": {
+        "best_acc": 0.9988165680473373,
+        "epochs_run": 25,
+        "weights": [
+          0.21099112927913666,
+          0.39048099517822266,
+          0.20531705021858215,
+          0.19321085512638092
+        ]
+      },
+      "distillation": {
+        "best_acc": 0.9988165680473373,
+        "epochs_run": 25
+      }
+    },
+    {
+      "target_id": 2,
+      "target_domain": "Product",
+      "candidate_logs": [
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 57
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 251.0699702671596
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_0_to_2",
+          "source_id": 0,
+          "source_domain": "Art",
+          "val_acc": 0.6102564102564103,
+          "cosine_to_local": 0.9961764812469482
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 57
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 250.5796857561384
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_1_to_2",
+          "source_id": 1,
+          "source_domain": "Clipart",
+          "val_acc": 0.6051282051282051,
+          "cosine_to_local": 0.995728075504303
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 57
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 250.67938668387276
+          },
+          "post_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 51
+          },
+          "candidate": "adapted_3_to_2",
+          "source_id": 3,
+          "source_domain": "Real World",
+          "val_acc": 0.6256410256410256,
+          "cosine_to_local": 0.9966280460357666
+        }
+      ],
+      "local_val_acc": 0.8871794871794871,
+      "selected": [
+        {
+          "name": "local_2",
+          "source_id": 2,
+          "source_domain": "Product",
+          "val_acc": 0.8871794871794871,
+          "cosine_to_local": 1.0,
+          "is_local": true
+        },
+        {
+          "name": "adapted_3_to_2",
+          "source_id": 3,
+          "source_domain": "Real World",
+          "val_acc": 0.6256410256410256,
+          "cosine_to_local": 0.9966280460357666,
+          "is_local": false
+        },
+        {
+          "name": "adapted_0_to_2",
+          "source_id": 0,
+          "source_domain": "Art",
+          "val_acc": 0.6102564102564103,
+          "cosine_to_local": 0.9961764812469482,
+          "is_local": false
+        },
+        {
+          "name": "adapted_1_to_2",
+          "source_id": 1,
+          "source_domain": "Clipart",
+          "val_acc": 0.6051282051282051,
+          "cosine_to_local": 0.995728075504303,
+          "is_local": false
+        }
+      ],
+      "ensemble": {
+        "best_acc": 0.9775147928994082,
+        "epochs_run": 21,
+        "weights": [
+          0.2612183094024658,
+          0.24607838690280914,
+          0.24609452486038208,
+          0.24660873413085938
+        ]
+      },
+      "distillation": {
+        "best_acc": 1.0,
+        "epochs_run": 26
+      }
+    },
+    {
+      "target_id": 3,
+      "target_domain": "Real World",
+      "candidate_logs": [
+        {
+          "initial_ft": {
+            "best_acc": 0.9988165680473373,
+            "epochs_run": 61
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 250.35077776227678
+          },
+          "post_ft": {
+            "best_acc": 0.9988165680473373,
+            "epochs_run": 66
+          },
+          "candidate": "adapted_0_to_3",
+          "source_id": 0,
+          "source_domain": "Art",
+          "val_acc": 0.7333333333333333,
+          "cosine_to_local": 0.9960601925849915
+        },
+        {
+          "initial_ft": {
+            "best_acc": 1.0,
+            "epochs_run": 93
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 243.27081080845423
+          },
+          "post_ft": {
+            "best_acc": 0.9988165680473373,
+            "epochs_run": 75
+          },
+          "candidate": "adapted_1_to_3",
+          "source_id": 1,
+          "source_domain": "Clipart",
+          "val_acc": 0.6923076923076923,
+          "cosine_to_local": 0.9950041770935059
+        },
+        {
+          "initial_ft": {
+            "best_acc": 0.9988165680473373,
+            "epochs_run": 79
+          },
+          "shared_layers": 41,
+          "unshared_layers": 0,
+          "pruning": {
+            "epochs_run": 50,
+            "last_loss": 245.7752445765904
+          },
+          "post_ft": {
+            "best_acc": 0.9988165680473373,
+            "epochs_run": 63
+          },
+          "candidate": "adapted_2_to_3",
+          "source_id": 2,
+          "source_domain": "Product",
+          "val_acc": 0.6974358974358974,
+          "cosine_to_local": 0.9959794282913208
+        }
+      ],
+      "local_val_acc": 0.8358974358974359,
+      "selected": [
+        {
+          "name": "local_3",
+          "source_id": 3,
+          "source_domain": "Real World",
+          "val_acc": 0.8358974358974359,
+          "cosine_to_local": 1.0,
+          "is_local": true
+        },
+        {
+          "name": "adapted_0_to_3",
+          "source_id": 0,
+          "source_domain": "Art",
+          "val_acc": 0.7333333333333333,
+          "cosine_to_local": 0.9960601925849915,
+          "is_local": false
+        },
+        {
+          "name": "adapted_2_to_3",
+          "source_id": 2,
+          "source_domain": "Product",
+          "val_acc": 0.6974358974358974,
+          "cosine_to_local": 0.9959794282913208,
+          "is_local": false
+        },
+        {
+          "name": "adapted_1_to_3",
+          "source_id": 1,
+          "source_domain": "Clipart",
+          "val_acc": 0.6923076923076923,
+          "cosine_to_local": 0.9950041770935059,
+          "is_local": false
+        }
+      ],
+      "ensemble": {
+        "best_acc": 0.9976331360946745,
+        "epochs_run": 21,
+        "weights": [
+          0.24909749627113342,
+          0.25024881958961487,
+          0.25025105476379395,
+          0.25040265917778015
+        ]
+      },
+      "distillation": {
+        "best_acc": 0.9988165680473373,
+        "epochs_run": 29
+      }
+    }
+  ],
+  "results": [
+    {
+      "method": "FOL",
+      "seed": 456,
+      "target_id": 0,
+      "domain": "Art",
+      "split": "val",
+      "match_mode": "fol",
+      "topk": 4,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.6502057613168725,
+      "acc_fused": 0.6460905349794238,
+      "delta": -0.004115226337448652,
+      "selected_models": "local_0;adapted_3_to_0;adapted_2_to_0;adapted_1_to_0",
+      "selected_domains": "Art;Real World;Product;Clipart",
+      "ensemble_weights": "0.24936123;0.25028798;0.25016582;0.25018495",
+      "ft_epochs": 200,
+      "prune_epochs": 50,
+      "post_ft_epochs": 200,
+      "ensemble_epochs": 200,
+      "distill_epochs": 200,
+      "temperature": 2.0
+    },
+    {
+      "method": "FOL",
+      "seed": 456,
+      "target_id": 1,
+      "domain": "Clipart",
+      "split": "val",
+      "match_mode": "fol",
+      "topk": 4,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.6811926605504587,
+      "acc_fused": 0.7362385321100917,
+      "delta": 0.05504587155963303,
+      "selected_models": "local_1;adapted_0_to_1;adapted_2_to_1;adapted_3_to_1",
+      "selected_domains": "Clipart;Art;Product;Real World",
+      "ensemble_weights": "0.21099113;0.39048100;0.20531705;0.19321086",
+      "ft_epochs": 200,
+      "prune_epochs": 50,
+      "post_ft_epochs": 200,
+      "ensemble_epochs": 200,
+      "distill_epochs": 200,
+      "temperature": 2.0
+    },
+    {
+      "method": "FOL",
+      "seed": 456,
+      "target_id": 2,
+      "domain": "Product",
+      "split": "val",
+      "match_mode": "fol",
+      "topk": 4,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.8513513513513513,
+      "acc_fused": 0.8603603603603603,
+      "delta": 0.009009009009009028,
+      "selected_models": "local_2;adapted_3_to_2;adapted_0_to_2;adapted_1_to_2",
+      "selected_domains": "Product;Real World;Art;Clipart",
+      "ensemble_weights": "0.26121831;0.24607839;0.24609452;0.24660873",
+      "ft_epochs": 200,
+      "prune_epochs": 50,
+      "post_ft_epochs": 200,
+      "ensemble_epochs": 200,
+      "distill_epochs": 200,
+      "temperature": 2.0
+    },
+    {
+      "method": "FOL",
+      "seed": 456,
+      "target_id": 3,
+      "domain": "Real World",
+      "split": "val",
+      "match_mode": "fol",
+      "topk": 4,
+      "alpha": 0.01,
+      "align_mean_std": false,
+      "inject_layers": "",
+      "planned_bn_layers": 0,
+      "acc_base": 0.7844036697247706,
+      "acc_fused": 0.7912844036697247,
+      "delta": 0.006880733944954143,
+      "selected_models": "local_3;adapted_0_to_3;adapted_2_to_3;adapted_1_to_3",
+      "selected_domains": "Real World;Art;Product;Clipart",
+      "ensemble_weights": "0.24909750;0.25024882;0.25025105;0.25040266",
+      "ft_epochs": 200,
+      "prune_epochs": 50,
+      "post_ft_epochs": 200,
+      "ensemble_epochs": 200,
+      "distill_epochs": 200,
+      "temperature": 2.0
+    }
+  ]
+}
