@@ -261,7 +261,7 @@ If you use this code, please cite:
 ```bibtex
 @article{crip2025,
   title   = {CRIP: Channel-level Representation Injection for Personalized One-Shot Federated Learning},
-  author  = {Zhang, Jian and ...},
+  author  = {Zijian Jiang and ...},
   journal = {IEEE Transactions on Neural Networks and Learning Systems},
   year    = {2025},
 }
