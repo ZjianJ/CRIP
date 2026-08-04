@@ -259,11 +259,11 @@ low-CKA pairs across all datasets and selection ratios ($p < 10^{-8}$ for all).
 If you use this code, please cite:
 
 ```bibtex
-@article{crip2025,
-  title   = {CRIP: Channel-level Representation Injection for Personalized One-Shot Federated Learning},
-  author  = {Zijian Jiang and ...},
-  journal = {IEEE Transactions on Neural Networks and Learning Systems},
-  year    = {2025},
+@article{jiang2026CRIP,
+  title   = {{CRIP}: Channel Level Representation Injection for Personalized One-Shot Federated Learning},
+  author  = {Jiang, Zijian and Sun, Chaoli and Wang, Handing and Wang, Xilu},
+  journal = {arXiv preprint arXiv:2608.02222},
+  year    = {2026}
 }
 ```
 
